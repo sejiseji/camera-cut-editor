@@ -1,0 +1,8 @@
+runtime/
+artifacts/
+.codex/
+*.log
+*.tmp
+.DS_Store
+.godot/
+__pycache__/

@@ -1,0 +1,196 @@
+{
+  "schema": "kamito-composition-presets/1",
+  "coordinate_system": "top-left normalized frame, uv anchor before manual angle offsets",
+  "presets": [
+    {
+      "index": 0,
+      "id": "center",
+      "label": "中央（日の丸）",
+      "group": "center",
+      "uv": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "index": 1,
+      "id": "thirds-left",
+      "label": "三分割・左",
+      "group": "thirds",
+      "uv": [
+        0.3333333333333333,
+        0.5
+      ]
+    },
+    {
+      "index": 2,
+      "id": "thirds-right",
+      "label": "三分割・右",
+      "group": "thirds",
+      "uv": [
+        0.6666666666666666,
+        0.5
+      ]
+    },
+    {
+      "index": 3,
+      "id": "thirds-upper",
+      "label": "三分割・上",
+      "group": "thirds",
+      "uv": [
+        0.5,
+        0.3333333333333333
+      ]
+    },
+    {
+      "index": 4,
+      "id": "thirds-lower",
+      "label": "三分割・下",
+      "group": "thirds",
+      "uv": [
+        0.5,
+        0.6666666666666666
+      ]
+    },
+    {
+      "index": 5,
+      "id": "thirds-upper-left",
+      "label": "三分割・左上",
+      "group": "thirds",
+      "uv": [
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "index": 6,
+      "id": "thirds-upper-right",
+      "label": "三分割・右上",
+      "group": "thirds",
+      "uv": [
+        0.6666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "index": 7,
+      "id": "thirds-lower-left",
+      "label": "三分割・左下",
+      "group": "thirds",
+      "uv": [
+        0.3333333333333333,
+        0.6666666666666666
+      ]
+    },
+    {
+      "index": 8,
+      "id": "thirds-lower-right",
+      "label": "三分割・右下",
+      "group": "thirds",
+      "uv": [
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    {
+      "index": 9,
+      "id": "golden-left",
+      "label": "黄金比・左",
+      "group": "golden",
+      "uv": [
+        0.3819660112501051,
+        0.5
+      ]
+    },
+    {
+      "index": 10,
+      "id": "golden-right",
+      "label": "黄金比・右",
+      "group": "golden",
+      "uv": [
+        0.6180339887498949,
+        0.5
+      ]
+    },
+    {
+      "index": 11,
+      "id": "golden-upper",
+      "label": "黄金比・上",
+      "group": "golden",
+      "uv": [
+        0.5,
+        0.3819660112501051
+      ]
+    },
+    {
+      "index": 12,
+      "id": "golden-lower",
+      "label": "黄金比・下",
+      "group": "golden",
+      "uv": [
+        0.5,
+        0.6180339887498949
+      ]
+    },
+    {
+      "index": 13,
+      "id": "golden-upper-left",
+      "label": "黄金比・左上",
+      "group": "golden",
+      "uv": [
+        0.3819660112501051,
+        0.3819660112501051
+      ]
+    },
+    {
+      "index": 14,
+      "id": "golden-upper-right",
+      "label": "黄金比・右上",
+      "group": "golden",
+      "uv": [
+        0.6180339887498949,
+        0.3819660112501051
+      ]
+    },
+    {
+      "index": 15,
+      "id": "golden-lower-left",
+      "label": "黄金比・左下",
+      "group": "golden",
+      "uv": [
+        0.3819660112501051,
+        0.6180339887498949
+      ]
+    },
+    {
+      "index": 16,
+      "id": "golden-lower-right",
+      "label": "黄金比・右下",
+      "group": "golden",
+      "uv": [
+        0.6180339887498949,
+        0.6180339887498949
+      ]
+    },
+    {
+      "index": 17,
+      "id": "off-center-left",
+      "label": "左寄せ（1/4）",
+      "group": "off-center",
+      "uv": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "index": 18,
+      "id": "off-center-right",
+      "label": "右寄せ（3/4）",
+      "group": "off-center",
+      "uv": [
+        0.75,
+        0.5
+      ]
+    }
+  ]
+}

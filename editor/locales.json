@@ -1,0 +1,5357 @@
+{
+  "\n元の候補: ": {
+    "en": "\nOriginal candidate: ",
+    "es": "\nOpción original: ",
+    "pt_BR": "\nOpção original: ",
+    "ru": "\nИсходный вариант: ",
+    "zh_CN": "\n原始候选："
+  },
+  "\n未保存: ": {
+    "en": "\nUnsaved: ",
+    "es": "\nSin guardar: ",
+    "pt_BR": "\nNão salvo: ",
+    "ru": "\nНе сохранено: ",
+    "zh_CN": "\n未保存："
+  },
+  "\n関連する切替領域・追従案も閉じます。保存済みファイルは残ります。": {
+    "en": "\nLinked region/follow drafts will also close. Saved files remain.",
+    "es": "\nRegiones y seguimiento también se cerrarán. Los archivos guardados permanecen.",
+    "pt_BR": "\nRegiões e seguimento também serão fechados. Arquivos salvos permanecem.",
+    "ru": "\nСвязанные зоны и слежение тоже закроются. Сохранённые файлы останутся.",
+    "zh_CN": "\n相关区域及跟随草稿也将关闭。已保存文件保留。"
+  },
+  " / 地上高%.2fm": {
+    "en": " / Height above ground %.2fm",
+    "es": " / Altura sobre suelo %.2fm",
+    "pt_BR": " / Altura do solo %.2fm",
+    "ru": " / Высота над землёй %.2fm",
+    "zh_CN": " ／ 离地高度 %.2fm"
+  },
+  " / 待機%.1f秒": {
+    "en": " / hold %.1f s",
+    "es": " / pausa %.1f s",
+    "pt_BR": " / pausa %.1f s",
+    "ru": " / пауза %.1f с",
+    "zh_CN": " / 停留%.1f秒"
+  },
+  " / 距離%.2fm": {
+    "en": " / Distance %.2fm",
+    "es": " / Distancia %.2fm",
+    "pt_BR": " / Distância %.2fm",
+    "ru": " / Дистанция %.2fm",
+    "zh_CN": " ／ 距离 %.2fm"
+  },
+  " / 進行 ": {
+    "en": " / Progress ",
+    "es": " / Avance ",
+    "pt_BR": " / Avanço ",
+    "ru": " / Прогресс ",
+    "zh_CN": " / 进度 "
+  },
+  " 1人 一人 single shot": {
+    "en": " 1 person single shot",
+    "es": " 1 persona plano individual single shot",
+    "pt_BR": " 1 pessoa plano individual single shot",
+    "ru": " 1 человек одиночный кадр single shot",
+    "zh_CN": " 1人 单人 single shot"
+  },
+  " 2人 二人 two shot": {
+    "en": " 2 people two shot",
+    "es": " 2 personas plano doble two shot",
+    "pt_BR": " 2 pessoas plano duplo two shot",
+    "ru": " 2 человека двойной кадр two shot",
+    "zh_CN": " 2人 双人 two shot"
+  },
+  " 3人 三人 three shot": {
+    "en": " 3 people three shot",
+    "es": " 3 personas plano triple three shot",
+    "pt_BR": " 3 pessoas plano triplo three shot",
+    "ru": " 3 человека тройной кадр three shot",
+    "zh_CN": " 3人 三人 three shot"
+  },
+  " · %.1f秒 · %.0f°": {
+    "en": " · %.1fs · %.0f°",
+    "es": " · %.1fs · %.0f°",
+    "pt_BR": " · %.1fs · %.0f°",
+    "ru": " · %.1f с · %.0f°",
+    "zh_CN": " · %.1f 秒 · %.0f°"
+  },
+  " · キー%d待機": {
+    "en": " · Holding at key %d",
+    "es": " · Pausa en clave %d",
+    "pt_BR": " · Pausa na chave %d",
+    "ru": " · Пауза на ключе %d",
+    "zh_CN": " · 关键帧%d停留"
+  },
+  " · 描画不可（headless）": {
+    "en": " · No rendering (headless)",
+    "es": " · Sin renderizado (headless)",
+    "pt_BR": " · Sem renderização (headless)",
+    "ru": " · Без рендера (headless)",
+    "zh_CN": " · 无法渲染（无头模式）"
+  },
+  " · 無効%d点を非表示": {
+    "en": " · Hide %d invalid points",
+    "es": " · Ocultar %d puntos no válidos",
+    "pt_BR": " · Ocultar %d pontos inválidos",
+    "ru": " · Скрыть недопустимых точек: %d",
+    "zh_CN": " · 隐藏%d个无效点"
+  },
+  " ✓ 設定済": {
+    "en": " ✓ Set",
+    "es": " ✓ Configurado",
+    "pt_BR": " ✓ Definido",
+    "ru": " ✓ Задано",
+    "zh_CN": " ✓ 已设置"
+  },
+  " は追従設定なし・元のカット表示": {
+    "en": " has no tracking · original shot",
+    "es": " sin seguimiento · plano original",
+    "pt_BR": " sem seguimento · plano original",
+    "ru": " без слежения · исходный план",
+    "zh_CN": " 无跟随设置·显示原镜头"
+  },
+  " を編集中": {
+    "en": " editing",
+    "es": " en edición",
+    "pt_BR": " em edição",
+    "ru": " редактируется",
+    "zh_CN": " 编辑中"
+  },
+  " ハイアングル high angle": {
+    "en": " High angle",
+    "es": " Ángulo alto high angle",
+    "pt_BR": " Ângulo alto high angle",
+    "ru": " Верхний ракурс high angle",
+    "zh_CN": " 高角度 high angle"
+  },
+  " ローアングル low angle": {
+    "en": " Low angle",
+    "es": " Ángulo bajo low angle",
+    "pt_BR": " Ângulo baixo low angle",
+    "ru": " Нижний ракурс low angle",
+    "zh_CN": " 低角度 low angle"
+  },
+  " ・ 確定動線は変更なし": {
+    "en": " · Committed path unchanged",
+    "es": " · Trayectoria confirmada sin cambios",
+    "pt_BR": " · Trajetória confirmada inalterada",
+    "ru": " · Утверждённая траектория без изменений",
+    "zh_CN": " · 已确定路径不变"
+  },
+  " ・選択済み%d件": {
+    "en": " · %d selected",
+    "es": " · %d seleccionados",
+    "pt_BR": " · %d selecionados",
+    "ru": " · выбрано %d",
+    "zh_CN": " · 已选择 %d 项"
+  },
+  " ・選択済みを表示": {
+    "en": " · Show selected",
+    "es": " · Mostrar seleccionados",
+    "pt_BR": " · Mostrar selecionados",
+    "ru": " · Показать выбранные",
+    "zh_CN": " · 显示所选项"
+  },
+  " 不成立": {
+    "en": " Invalid",
+    "es": " No válido",
+    "pt_BR": " Inválido",
+    "ru": " Недопустимо",
+    "zh_CN": " 无效"
+  },
+  " 動線": {
+    "en": " Path",
+    "es": " Trayectoria",
+    "pt_BR": " Trajeto",
+    "ru": " Траектория",
+    "zh_CN": " 路径"
+  },
+  " 未設定／要更新・元のカット": {
+    "en": " Not set/update needed · original shot",
+    "es": " Sin configurar/actualizar · original",
+    "pt_BR": " Não definido/atualizar · original",
+    "ru": " Не задано/обновить · исходный",
+    "zh_CN": " 未设置／需更新·原镜头"
+  },
+  " 静止": {
+    "en": " Static",
+    "es": " Estático",
+    "pt_BR": " Estático",
+    "ru": " Статично",
+    "zh_CN": " 静止"
+  },
+  " ／ エディタ試作・本番未反映": {
+    "en": " / Editor draft · not applied",
+    "es": " / Borrador · sin aplicar",
+    "pt_BR": " / Rascunho · não aplicado",
+    "ru": " / Черновик · не применён",
+    "zh_CN": " ／ 编辑草案·未应用"
+  },
+  " ／ 編集中 ": {
+    "en": " / Editing ",
+    "es": " / Editando ",
+    "pt_BR": " / Editando ",
+    "ru": " / Редактирование ",
+    "zh_CN": " ／ 编辑中 "
+  },
+  " ／ 領域案・本番未反映": {
+    "en": " / Region draft · not applied",
+    "es": " / Borrador · sin aplicar",
+    "pt_BR": " / Rascunho · não aplicado",
+    "ru": " / Черновик областей · не применён",
+    "zh_CN": " ／ 区域草案·未应用"
+  },
+  "%02d  %s  %.1f秒": {
+    "en": "%02d  %s  %.1fs",
+    "es": "%02d  %s  %.1fs",
+    "pt_BR": "%02d  %s  %.1fs",
+    "ru": "%02d  %s  %.1f с",
+    "zh_CN": "%02d  %s  %.1f 秒"
+  },
+  "%d:%s・%.0f°/%.1fm%s": {
+    "en": "%d:%s · %.0f°/%.1f m%s",
+    "es": "%d:%s · %.0f°/%.1f m%s",
+    "pt_BR": "%d:%s · %.0f°/%.1f m%s",
+    "ru": "%d:%s · %.0f°/%.1f м%s",
+    "zh_CN": "%d:%s · %.0f°/%.1f米%s"
+  },
+  "%d→%d 秒": {
+    "en": "%d→%d s",
+    "es": "%d→%d s",
+    "pt_BR": "%d→%d s",
+    "ru": "%d→%d с",
+    "zh_CN": "%d→%d 秒"
+  },
+  "%d件": {
+    "en": "%d items",
+    "es": "%d elementos",
+    "pt_BR": "%d itens",
+    "ru": "%d эл.",
+    "zh_CN": "%d 项"
+  },
+  "*.camera-tracking.json ; 追従案": {
+    "en": "*.camera-tracking.json ; Tracking draft",
+    "es": "*.camera-tracking.json ; Borrador de seguimiento",
+    "pt_BR": "*.camera-tracking.json ; Rascunho de seguimento",
+    "ru": "*.camera-tracking.json ; Черновик слежения",
+    "zh_CN": "*.camera-tracking.json ; 跟随草案"
+  },
+  "*.camera-triggers.json ; 切替領域案": {
+    "en": "*.camera-triggers.json ; Region draft",
+    "es": "*.camera-triggers.json ; Borrador de regiones",
+    "pt_BR": "*.camera-triggers.json ; Rascunho de regiões",
+    "ru": "*.camera-triggers.json ; Черновик областей",
+    "zh_CN": "*.camera-triggers.json ; 切换区域草案"
+  },
+  "*.json ; カット JSON": {
+    "en": "*.json ; Cut JSON",
+    "es": "*.json ; JSON de cortes",
+    "pt_BR": "*.json ; JSON de cortes",
+    "ru": "*.json ; JSON кадров",
+    "zh_CN": "*.json ; 镜头 JSON"
+  },
+  "*.mp4 ; MP4動画": {
+    "en": "*.mp4 ; MP4 video",
+    "es": "*.mp4 ; Vídeo MP4",
+    "pt_BR": "*.mp4 ; Vídeo MP4",
+    "ru": "*.mp4 ; Видео MP4",
+    "zh_CN": "*.mp4 ; MP4视频"
+  },
+  "0〜30の数値を入力": {
+    "en": "Enter a number from 0 to 30",
+    "es": "Introduce un número de 0 a 30",
+    "pt_BR": "Insira um número de 0 a 30",
+    "ru": "Введите число от 0 до 30",
+    "zh_CN": "输入0–30的数值"
+  },
+  "0〜30秒・0.1刻み・合計60秒": {
+    "en": "0–30 s · 0.1 increments · 60 s total",
+    "es": "0–30 s · paso 0,1 · total 60 s",
+    "pt_BR": "0–30 s · passo 0,1 · total 60 s",
+    "ru": "0–30 с · шаг 0,1 · всего 60 с",
+    "zh_CN": "0–30秒 · 步长0.1 · 总计60秒"
+  },
+  "0〜30（0.1秒刻み）": {
+    "en": "0–30 (0.1 s increments)",
+    "es": "0–30 (incrementos de 0,1 s)",
+    "pt_BR": "0–30 (passos de 0,1 s)",
+    "ru": "0–30 (с шагом 0,1 с)",
+    "zh_CN": "0–30（步长0.1秒）"
+  },
+  ": ゲーム用は矩形・領域内のみ": {
+    "en": ": gameplay requires rectangle and inside condition",
+    "es": ": el juego requiere rectángulo y condición interior",
+    "pt_BR": ": jogo exige retângulo e condição interna",
+    "ru": ": для игры нужны прямоугольник и условие «внутри»",
+    "zh_CN": "：游戏仅支持矩形与区域内条件"
+  },
+  ": 元画角が不成立: ": {
+    "en": ": source shot invalid: ",
+    "es": ": plano original no válido: ",
+    "pt_BR": ": plano de origem inválido: ",
+    "ru": ": исходный кадр недопустим: ",
+    "zh_CN": "：原始镜头无效："
+  },
+  ": 歩行可能な検査点なし": {
+    "en": ": no walkable sample points",
+    "es": ": sin puntos transitables",
+    "pt_BR": ": sem pontos navegáveis",
+    "ru": ": нет проходимых точек проверки",
+    "zh_CN": "：无可行走检查点"
+  },
+  ": 静止画角の固定または人物相対位置のみ": {
+    "en": ": only fixed static shot or actor-relative position",
+    "es": ": solo plano fijo o posición relativa al personaje",
+    "pt_BR": ": só plano fixo ou posição relativa ao personagem",
+    "ru": ": только статичный план или позиция относительно персонажа",
+    "zh_CN": "：仅支持固定静态镜头或人物相对位置"
+  },
+  "AI用にコピー": {
+    "en": "Copy for AI",
+    "es": "Copiar para IA",
+    "pt_BR": "Copiar para IA",
+    "ru": "Копировать для ИИ",
+    "zh_CN": "复制供 AI 使用"
+  },
+  "AI用カメラ指定JSONをコピーしました": {
+    "en": "Camera JSON copied for AI",
+    "es": "JSON de cámara copiado para IA",
+    "pt_BR": "JSON da câmera copiado para IA",
+    "ru": "JSON камеры скопирован для ИИ",
+    "zh_CN": "已复制供 AI 使用的摄像机 JSON"
+  },
+  "AI用追従案JSON": {
+    "en": "Tracking draft JSON for AI",
+    "es": "JSON de seguimiento para IA",
+    "pt_BR": "JSON de seguimento para IA",
+    "ru": "JSON слежения для ИИ",
+    "zh_CN": "供 AI 使用的跟随草案 JSON"
+  },
+  "AI用領域案JSON": {
+    "en": "Region draft JSON for AI",
+    "es": "JSON de regiones para IA",
+    "pt_BR": "JSON de regiões para IA",
+    "ru": "JSON областей для ИИ",
+    "zh_CN": "供 AI 使用的区域草案 JSON"
+  },
+  "BGMと波音（元ゲームの距離・音量調整）。OFFで停止。フォーカスを失うと一時停止。MP4は無音。": {
+    "en": "Music and waves (game distance and volume). OFF stops audio; losing focus pauses it. MP4 is silent.",
+    "es": "Música y olas (distancia y volumen del juego). OFF detiene; perder foco pausa. MP4 sin sonido.",
+    "pt_BR": "Música e ondas (distância e volume do jogo). OFF para; perder foco pausa. MP4 sem som.",
+    "ru": "Музыка и волны (дистанция и громкость игры). Выкл. останавливает; потеря фокуса приостанавливает. MP4 без звука.",
+    "zh_CN": "音乐与波浪声（游戏距离和音量）。关闭即停止，失焦即暂停。MP4 无声。"
+  },
+  "JSONの形式を確認してください（%d行目）: %s": {
+    "en": "Check JSON format (line %d): %s",
+    "es": "Comprueba el JSON (línea %d): %s",
+    "pt_BR": "Verifique o JSON (linha %d): %s",
+    "ru": "Проверьте JSON (строка %d): %s",
+    "zh_CN": "请检查JSON格式（第%d行）：%s"
+  },
+  "JSON形式が異なります": {
+    "en": "Wrong JSON format",
+    "es": "Formato JSON incorrecto",
+    "pt_BR": "Formato JSON diferente",
+    "ru": "Неверный формат JSON",
+    "zh_CN": "JSON格式不匹配"
+  },
+  "MP4をバックグラウンドで生成中…": {
+    "en": "Generating MP4 in background…",
+    "es": "Generando MP4 en segundo plano…",
+    "pt_BR": "Gerando MP4 em segundo plano…",
+    "ru": "Создание MP4 в фоновом режиме…",
+    "zh_CN": "正在后台生成MP4…"
+  },
+  "MP4保存失敗：録画は保持しています。": {
+    "en": "MP4 save failed: recording retained.",
+    "es": "No se pudo guardar el MP4: grabación conservada.",
+    "pt_BR": "Falha ao salvar MP4: gravação mantida.",
+    "ru": "Не удалось сохранить MP4: запись сохранена.",
+    "zh_CN": "MP4保存失败：录制内容已保留。"
+  },
+  "MP4書出しを開始できません": {
+    "en": "Cannot start MP4 export",
+    "es": "No se puede iniciar la exportación MP4",
+    "pt_BR": "Não é possível iniciar a exportação MP4",
+    "ru": "Не удалось запустить экспорт MP4",
+    "zh_CN": "无法开始MP4导出"
+  },
+  "OFF：実経路上の各画角キーの世界高さを結ぶ（足元の地面高に逐次追従しない）": {
+    "en": "OFF: Interpolate world heights between camera keys along the path, without tracking the terrain continuously.",
+    "es": "Desactivado: interpola las alturas globales de las claves en la trayectoria sin seguir continuamente el terreno.",
+    "pt_BR": "Desativado: interpola as alturas globais das chaves na trajetória, sem acompanhar continuamente o terreno.",
+    "ru": "Выкл.: интерполяция мировых высот ключей вдоль траектории без непрерывного учёта рельефа.",
+    "zh_CN": "关闭：连接实际路径上各镜头关键帧的世界高度，不连续跟随地面高度。"
+  },
+  "Python 3 と FFmpeg または macOS開発ツールを確認してください": {
+    "en": "Check Python 3 and FFmpeg, or macOS developer tools",
+    "es": "Comprueba Python 3 y FFmpeg o las herramientas de desarrollo de macOS",
+    "pt_BR": "Verifique Python 3 e FFmpeg ou as ferramentas de desenvolvimento do macOS",
+    "ru": "Проверьте Python 3 и FFmpeg или инструменты разработки macOS",
+    "zh_CN": "请检查Python 3与FFmpeg或macOS开发工具"
+  },
+  "WebではPython・Leanを実行できません。ローカルの書き出しCLIを使ってください": {
+    "en": "Python/Lean cannot run on Web. Use the local export CLI.",
+    "es": "Python/Lean no se ejecutan en Web. Usa la CLI local.",
+    "pt_BR": "Python/Lean não executa na Web. Use a CLI local.",
+    "ru": "Python/Lean не работают в Web. Используйте локальный CLI экспорта.",
+    "zh_CN": "Python／Lean 无法在网页运行。请使用本地导出 CLI。"
+  },
+  "→ 視線（光軸）・進行方向とは別": {
+    "en": "→ View direction (optical axis), independent of travel direction",
+    "es": "→ Dirección de cámara (eje óptico), independiente del movimiento",
+    "pt_BR": "→ Direção da câmera (eixo óptico), independente do movimento",
+    "ru": "→ Направление взгляда (оптическая ось), отдельно от направления движения",
+    "zh_CN": "→ 视线（光轴）与移动方向独立"
+  },
+  "→ 視線（光軸）：更新待ち": {
+    "en": "→ View direction (optical axis): awaiting update",
+    "es": "→ Dirección de cámara (eje óptico): pendiente de actualizar",
+    "pt_BR": "→ Direção da câmera (eixo óptico): aguardando atualização",
+    "ru": "→ Направление взгляда (оптическая ось): ожидание обновления",
+    "zh_CN": "→ 视线（光轴）：等待更新"
+  },
+  "→ 視線（光軸）：有効な動線なし": {
+    "en": "→ View direction (optical axis): no valid path",
+    "es": "→ Dirección de cámara (eje óptico): sin trayectoria válida",
+    "pt_BR": "→ Direção da câmera (eixo óptico): sem trajetória válida",
+    "ru": "→ Направление взгляда (оптическая ось): нет допустимой траектории",
+    "zh_CN": "→ 视线（光轴）：无有效路径"
+  },
+  "■ 停止": {
+    "en": "■ Stop",
+    "es": "■ Detener",
+    "pt_BR": "■ Parar",
+    "ru": "■ Стоп",
+    "zh_CN": "■ 停止"
+  },
+  "▶ 再生": {
+    "en": "▶ Play",
+    "es": "▶ Reproducir",
+    "pt_BR": "▶ Reproduzir",
+    "ru": "▶ Воспроизвести",
+    "zh_CN": "▶ 播放"
+  },
+  "○ 未設定": {
+    "en": "○ Not set",
+    "es": "○ Sin configurar",
+    "pt_BR": "○ Não definido",
+    "ru": "○ Не задано",
+    "zh_CN": "○ 未设置"
+  },
+  "● 仮人物": {
+    "en": "● Stand-in",
+    "es": "● Personaje provisional",
+    "pt_BR": "● Personagem provisório",
+    "ru": "● Манекен",
+    "zh_CN": "● 占位人物"
+  },
+  "✓ 設定済": {
+    "en": "✓ Set",
+    "es": "✓ Configurado",
+    "pt_BR": "✓ Definido",
+    "ru": "✓ Задано",
+    "zh_CN": "✓ 已设置"
+  },
+  "。人物のサイズ分類なし）": {
+    "en": "; no subject size class)",
+    "es": "; sin clase de tamaño)",
+    "pt_BR": "; sem classificação de tamanho)",
+    "ru": "; без масштаба персонажа)",
+    "zh_CN": "。无人物尺寸分类）"
+  },
+  "。続行すると破棄します。": {
+    "en": ". Continuing will discard changes.",
+    "es": ". Continuar descarta los cambios.",
+    "pt_BR": ". Continuar descarta as alterações.",
+    "ru": ". При продолжении изменения будут отброшены.",
+    "zh_CN": "。继续将丢弃更改。"
+  },
+  "「画角を登録」から静止画角を作る": {
+    "en": "Use Register shot to create a static shot",
+    "es": "Usa Registrar corte para crear un corte estático",
+    "pt_BR": "Use Registrar corte para criar um corte estático",
+    "ru": "Создайте статичный кадр через регистрацию",
+    "zh_CN": "使用“登记镜头”创建静态镜头"
+  },
+  "あと1件選択": {
+    "en": "Select 1 more",
+    "es": "Selecciona 1 más",
+    "pt_BR": "Selecione mais 1",
+    "ru": "Выберите ещё 1",
+    "zh_CN": "再选择1个"
+  },
+  "このサンプルには実キャラクター・音・固有演出・既存カメラ取込がありません。対応アダプタが必要です。": {
+    "en": "This sample has no real characters, audio, game effects or camera import. A matching adapter is required.",
+    "es": "Esta muestra no incluye personajes reales, audio, efectos ni importación de cámaras. Requiere adaptador compatible.",
+    "pt_BR": "Esta amostra não tem personagens reais, áudio, efeitos ou importação de câmeras. Requer adaptador compatível.",
+    "ru": "В примере нет реальных персонажей, звука, эффектов и импорта камер. Нужен соответствующий адаптер.",
+    "zh_CN": "此示例无实际角色、音频、游戏特效或相机导入，需要对应适配器。"
+  },
+  "すべての領域に固定または相対追従を設定してください": {
+    "en": "Set fixed or relative follow for all regions",
+    "es": "Configura cámara fija o relativa en todas las regiones",
+    "pt_BR": "Defina câmera fixa ou relativa para todas as regiões",
+    "ru": "Настройте фиксированную или относительную камеру для всех областей",
+    "zh_CN": "为所有区域设置固定或相对跟随"
+  },
+  "です。完了してから操作してください。": {
+    "en": ". Wait until it finishes.",
+    "es": ". Espera a que termine.",
+    "pt_BR": ". Aguarde a conclusão.",
+    "ru": ". Дождитесь завершения.",
+    "zh_CN": "。请等待完成后再操作。"
+  },
+  "なし": {
+    "en": "None",
+    "es": "Ninguno",
+    "pt_BR": "Nenhum",
+    "ru": "Нет",
+    "zh_CN": "无"
+  },
+  "をコピー": {
+    "en": " copied",
+    "es": " copiado",
+    "pt_BR": " copiado",
+    "ru": " скопировано",
+    "zh_CN": "已复制"
+  },
+  "アイレベル": {
+    "en": "Eye level",
+    "es": "A nivel de los ojos",
+    "pt_BR": "Ao nível dos olhos",
+    "ru": "Уровень глаз",
+    "zh_CN": "平视"
+  },
+  "アップ": {
+    "en": "Close",
+    "es": "Primer plano",
+    "pt_BR": "Close",
+    "ru": "Крупный",
+    "zh_CN": "特写"
+  },
+  "ウエスト": {
+    "en": "Waist",
+    "es": "Cintura",
+    "pt_BR": "Cintura",
+    "ru": "До пояса",
+    "zh_CN": "腰部"
+  },
+  "ウエストショット（MS）": {
+    "en": "Waist shot (MS)",
+    "es": "Plano medio (MS)",
+    "pt_BR": "Plano médio (MS)",
+    "ru": "Средний план (MS)",
+    "zh_CN": "腰部镜头（MS）"
+  },
+  "カット": {
+    "en": "Cut",
+    "es": "Corte",
+    "pt_BR": "Corte",
+    "ru": "Кадр",
+    "zh_CN": "镜头"
+  },
+  "カットIDが空または重複しています": {
+    "en": "Shot ID is empty or duplicated",
+    "es": "ID de plano vacío o duplicado",
+    "pt_BR": "ID de plano vazio ou duplicado",
+    "ru": "ID кадра пуст или повторяется",
+    "zh_CN": "镜头ID为空或重复"
+  },
+  "カットJSONを読込。切替領域・追従案は各タブで読み込めます。": {
+    "en": "Cut JSON loaded. Load regions and follow drafts in their tabs.",
+    "es": "JSON cargado. Carga regiones y seguimiento en sus pestañas.",
+    "pt_BR": "JSON carregado. Carregue regiões e seguimento nas abas.",
+    "ru": "JSON кадров загружен. Зоны и слежение загрузите в их вкладках.",
+    "zh_CN": "镜头 JSON 已加载。区域与跟随草稿在各自标签加载。"
+  },
+  "カットJSONを読込。関連する領域・追従案は別途読み込みます。": {
+    "en": "Load cut JSON. Load linked regions and follow drafts separately.",
+    "es": "Carga JSON de cortes. Las regiones y el seguimiento se cargan aparte.",
+    "pt_BR": "Carregar JSON dos cortes. Regiões e seguimento são carregados à parte.",
+    "ru": "Загрузить JSON кадров. Зоны и слежение загружаются отдельно.",
+    "zh_CN": "加载镜头 JSON。相关区域及跟随草稿需另行加载。"
+  },
+  "カットと注視点の座標が一致しません": {
+    "en": "Shot and focus coordinates mismatch",
+    "es": "Coordenadas de plano y foco no coinciden",
+    "pt_BR": "Coordenadas do plano e foco divergentes",
+    "ru": "Координаты кадра и точки не совпадают",
+    "zh_CN": "镜头与焦点坐标不一致"
+  },
+  "カットの元の注視点を維持": {
+    "en": "Keep original shot target",
+    "es": "Mantener objetivo original",
+    "pt_BR": "Manter alvo original",
+    "ru": "Сохранить исходную цель",
+    "zh_CN": "保持镜头原目标点"
+  },
+  "カットを追加しました。順序と尺を調整できます": {
+    "en": "Cut added. Adjust order and duration.",
+    "es": "Corte añadido. Ajusta orden y duración.",
+    "pt_BR": "Corte adicionado. Ajuste ordem e duração.",
+    "ru": "Кадр добавлен. Настройте порядок и длительность.",
+    "zh_CN": "已添加镜头。可调整顺序及时长。"
+  },
+  "カット・注視点・仮人物をJSON保存。切替領域タブの「領域保存」、追従タブの「追従保存」は別ファイルです。": {
+    "en": "Save cuts, focus points and stand-ins as JSON. Save regions and follow settings separately in their tabs.",
+    "es": "Guarda cortes, focos y personajes de prueba en JSON. Guarda regiones y seguimiento en sus pestañas.",
+    "pt_BR": "Salva cortes, focos e personagens de teste em JSON. Salve regiões e seguimento nas abas correspondentes.",
+    "ru": "Сохраняет кадры, фокус и тестовых персонажей в JSON. Зоны и слежение сохраняются в их вкладках.",
+    "zh_CN": "将镜头、注视点和替身保存为 JSON。区域与跟随设置在各自标签中另存。"
+  },
+  "カット文書保存": {
+    "en": "Save cuts",
+    "es": "Guardar",
+    "pt_BR": "Salvar",
+    "ru": "Сохранить",
+    "zh_CN": "保存镜头文档"
+  },
+  "カット新規": {
+    "en": "New cut",
+    "es": "Nuevo corte",
+    "pt_BR": "Novo corte",
+    "ru": "Новый кадр",
+    "zh_CN": "新建镜头"
+  },
+  "カット未登録": {
+    "en": "No registered cuts",
+    "es": "Sin cortes registrados",
+    "pt_BR": "Sem cortes registrados",
+    "ru": "Нет зарегистрированных кадров",
+    "zh_CN": "未登记镜头"
+  },
+  "カット読込": {
+    "en": "Open",
+    "es": "Abrir",
+    "pt_BR": "Abrir",
+    "ru": "Открыть",
+    "zh_CN": "加载镜头"
+  },
+  "カット順": {
+    "en": "Cut order",
+    "es": "Orden de cortes",
+    "pt_BR": "Ordem dos cortes",
+    "ru": "Порядок кадров",
+    "zh_CN": "镜头顺序"
+  },
+  "カット／領域参照を更新": {
+    "en": "Update shot/region references",
+    "es": "Actualiza referencias de plano/región",
+    "pt_BR": "Atualize referências de plano/região",
+    "ru": "Обновите ссылки на план/область",
+    "zh_CN": "更新镜头／区域引用"
+  },
+  "カメラの位置を固定します。解除すると高さを変更できます。": {
+    "en": "Lock camera position. Unlock to change height.",
+    "es": "Bloquea la cámara. Desbloquea para cambiar la altura.",
+    "pt_BR": "Bloqueia a câmera. Desbloqueie para alterar a altura.",
+    "ru": "Фиксирует камеру. Разблокируйте для изменения высоты.",
+    "zh_CN": "锁定摄像机位置。解锁后可更改高度。"
+  },
+  "カメラの高さを %.2fm に変更しました": {
+    "en": "Camera height changed to %.2fm",
+    "es": "Altura de cámara cambiada a %.2fm",
+    "pt_BR": "Altura da câmera alterada para %.2fm",
+    "ru": "Высота камеры изменена на %.2fm",
+    "zh_CN": "摄像机高度已更改为 %.2fm"
+  },
+  "カメラの高さを変更": {
+    "en": "Change camera height",
+    "es": "Cambiar altura de cámara",
+    "pt_BR": "Alterar altura da câmera",
+    "ru": "Изменить высоту камеры",
+    "zh_CN": "更改摄像机高度"
+  },
+  "カメラカット": {
+    "en": "Camera",
+    "es": "Cámara",
+    "pt_BR": "Câmera",
+    "ru": "Камера",
+    "zh_CN": "镜头剪辑"
+  },
+  "カメラ位置を固定": {
+    "en": "Lock camera position",
+    "es": "Fijar posición de cámara",
+    "pt_BR": "Fixar posição da câmera",
+    "ru": "Фиксировать камеру",
+    "zh_CN": "固定摄像机位置"
+  },
+  "カメラ位置を変更できません：地面を確認できません": {
+    "en": "Cannot move camera: ground unverified",
+    "es": "No se puede mover la cámara: suelo sin comprobar",
+    "pt_BR": "Não é possível mover a câmera: solo não verificado",
+    "ru": "Нельзя переместить камеру: поверхность не проверена",
+    "zh_CN": "无法移动摄像机：未确认地面"
+  },
+  "カメラ位置固定": {
+    "en": "Lock position",
+    "es": "Fijar cámara",
+    "pt_BR": "Fixar câmera",
+    "ru": "Фикс. позиция",
+    "zh_CN": "锁定摄像机位置"
+  },
+  "カメラ位置：X %.2f / Z %.2f ／ 地上高 %.2f m": {
+    "en": "Camera: X %.2f / Z %.2f / height above ground %.2f m",
+    "es": "Cámara: X %.2f / Z %.2f / altura sobre suelo %.2f m",
+    "pt_BR": "Câmera: X %.2f / Z %.2f / altura do solo %.2f m",
+    "ru": "Камера: X %.2f / Z %.2f / высота над землёй %.2f м",
+    "zh_CN": "摄像机：X %.2f／Z %.2f／离地高度 %.2f m"
+  },
+  "カメラ位置：左右・高さをドラッグ ／ クリックで元の位置へ": {
+    "en": "Camera: drag sideways/up-down; click to reset",
+    "es": "Cámara: arrastra en horizontal/vertical; clic para restablecer",
+    "pt_BR": "Câmera: arraste na horizontal/vertical; clique para restaurar",
+    "ru": "Камера: перетащите по горизонтали/вертикали; щелчок — сброс",
+    "zh_CN": "相机位置：拖动调整左右和高度，点击重置"
+  },
+  "カメラ基準で": {
+    "en": "Relative to camera",
+    "es": "Relativo a la cámara",
+    "pt_BR": "Relativo à câmera",
+    "ru": "Относительно камеры",
+    "zh_CN": "相机基准"
+  },
+  "カメラ基準で%sへ %.2fm移動": {
+    "en": "Move %s relative to camera by %.2fm",
+    "es": "Mover %s respecto a la cámara %.2fm",
+    "pt_BR": "Mover %s em relação à câmera por %.2fm",
+    "ru": "Смещение %s относительно камеры на %.2fm",
+    "zh_CN": "相对摄像机向%s移动 %.2fm"
+  },
+  "カメラ座標が不正です": {
+    "en": "Invalid camera coordinates",
+    "es": "Coordenadas de cámara no válidas",
+    "pt_BR": "Coordenadas da câmera inválidas",
+    "ru": "Недопустимые координаты камеры",
+    "zh_CN": "相机坐标无效"
+  },
+  "キャンセル": {
+    "en": "Cancel",
+    "es": "Cancelar",
+    "pt_BR": "Cancelar",
+    "ru": "Отмена",
+    "zh_CN": "取消"
+  },
+  "キー%dを調整（経路・区間秒数を維持）": {
+    "en": "Key %d adjusted (path and segment times retained)",
+    "es": "Clave %d ajustada (trayectoria y tiempos conservados)",
+    "pt_BR": "Chave %d ajustada (trajetória e tempos mantidos)",
+    "ru": "Ключ %d настроен (траектория и время участков сохранены)",
+    "zh_CN": "已调整关键帧%d（路径及区间时长不变）"
+  },
+  "キー%d件・距離等間隔 / 元の眼位置との差 最大%.1fm（同一画角は非保証）": {
+    "en": "%d equally spaced keys / Max %.1f m from original camera positions (same framing not guaranteed)",
+    "es": "%d claves equidistantes / diferencia máxima %.1f m de la posición original (encuadre no garantizado)",
+    "pt_BR": "%d chaves equidistantes / desvio máximo %.1f m da posição original (enquadramento não garantido)",
+    "ru": "%d равноудалённых ключей / отклонение от исходной позиции до %.1f м (тот же кадр не гарантирован)",
+    "zh_CN": "%d个等距关键帧 / 与原始视点最大相差%.1f米（不保证镜头一致）"
+  },
+  "キー%d件：キー適用・再生": {
+    "en": "%d keys: Apply keys & play",
+    "es": "%d claves: aplicar y reproducir",
+    "pt_BR": "%d chaves: aplicar e reproduzir",
+    "ru": "%d ключей: применить и воспроизвести",
+    "zh_CN": "%d个关键帧：应用并播放"
+  },
+  "キー%d：経路 %.1f%% ／ 地上高 %.2fm（全経路は離した時に検査）": {
+    "en": "Key %d: path %.1f%% / Height %.2f m (full path checked on release)",
+    "es": "Clave %d: trayectoria %.1f%% / altura %.2f m (se verifica al soltar)",
+    "pt_BR": "Chave %d: trajetória %.1f%% / altura %.2f m (verificação ao soltar)",
+    "ru": "Ключ %d: путь %.1f%% / высота %.2f м (проверка всего пути при отпускании)",
+    "zh_CN": "关键帧%d：路径 %.1f%% / 离地高度 %.2f米（松开时检查完整路径）"
+  },
+  "キー地上高が不正です": {
+    "en": "Invalid key height above ground",
+    "es": "Altura de clave no válida",
+    "pt_BR": "Altura da chave inválida",
+    "ru": "Неверная высота ключа над поверхностью",
+    "zh_CN": "关键帧离地高度无效"
+  },
+  "キー調整後地上高が不正です": {
+    "en": "Invalid height after key adjustment",
+    "es": "Altura tras ajustar la clave no válida",
+    "pt_BR": "Altura após ajuste da chave inválida",
+    "ru": "Неверная высота после настройки ключа",
+    "zh_CN": "关键帧调整后的高度无效"
+  },
+  "キー適用・再生": {
+    "en": "Apply keys & play",
+    "es": "Aplicar claves y reproducir",
+    "pt_BR": "Aplicar chaves e reproduzir",
+    "ru": "Ключи + пуск",
+    "zh_CN": "应用关键帧并播放"
+  },
+  "キー間の世界高さ": {
+    "en": "World height between keys",
+    "es": "Altura global entre claves",
+    "pt_BR": "Altura global entre chaves",
+    "ru": "Мировая высота между ключами",
+    "zh_CN": "关键帧间世界高度"
+  },
+  "クリック: 焦点のみ　ドラッグ: 視線方向　ホイール: 拡大　右ドラッグ: 移動": {
+    "en": "Click: focus · Drag: aim · Wheel: zoom · Right-drag: pan",
+    "es": "Clic: foco · Arrastrar: dirección · Rueda: zoom · Botón derecho: mover",
+    "pt_BR": "Clique: foco · Arraste: direção · Roda: zoom · Arraste direito: mover",
+    "ru": "Клик: фокус · Тянуть: направление · Колесо: зум · ПКМ: сдвиг",
+    "zh_CN": "点击：焦点 · 拖动：方向 · 滚轮：缩放 · 右键拖动：平移"
+  },
+  "クローズアップ（CU・頭部目安）": {
+    "en": "Close-up (CU, head guide)",
+    "es": "Primer plano (CU, cabeza)",
+    "pt_BR": "Primeiro plano (CU, cabeça)",
+    "ru": "Крупный план (CU, ориентир — голова)",
+    "zh_CN": "特写（CU，头部参考）"
+  },
+  "グループ": {
+    "en": "Group",
+    "es": "Grupo",
+    "pt_BR": "Grupo",
+    "ru": "Группа",
+    "zh_CN": "群像"
+  },
+  "ゲーム内カメラの出力中": {
+    "en": "Exporting gameplay cameras",
+    "es": "Exportando cámaras de juego",
+    "pt_BR": "Exportando câmeras de jogo",
+    "ru": "Экспорт игровых камер",
+    "zh_CN": "正在导出游戏摄像机"
+  },
+  "ゲーム内カメラの出力先を選択": {
+    "en": "Choose game camera export folder",
+    "es": "Elige carpeta de exportación",
+    "pt_BR": "Escolha pasta de exportação",
+    "ru": "Выберите папку экспорта камер",
+    "zh_CN": "选择游戏摄像机导出文件夹"
+  },
+  "ゲーム内カメラ出力": {
+    "en": "Export game cameras",
+    "es": "Exportar cámaras del juego",
+    "pt_BR": "Exportar câmeras do jogo",
+    "ru": "Экспорт камер игры",
+    "zh_CN": "导出游戏摄像机"
+  },
+  "ゲーム内カメラ出力 完了: ": {
+    "en": "Game camera export complete: ",
+    "es": "Exportación completada: ",
+    "pt_BR": "Exportação concluída: ",
+    "ru": "Экспорт камер завершён: ",
+    "zh_CN": "游戏摄像机导出完成："
+  },
+  "ゲーム内カメラ出力 完了: %s": {
+    "en": "Gameplay camera export complete: %s",
+    "es": "Exportación de cámaras de juego completada: %s",
+    "pt_BR": "Exportação de câmeras do jogo concluída: %s",
+    "ru": "Экспорт игровых камер завершён: %s",
+    "zh_CN": "游戏内相机导出完成：%s"
+  },
+  "ゲーム内カメラ出力: ": {
+    "en": "Game camera export: ",
+    "es": "Exportación de cámaras: ",
+    "pt_BR": "Exportar câmeras: ",
+    "ru": "Экспорт камер: ",
+    "zh_CN": "游戏摄像机导出："
+  },
+  "ゲーム内カメラ出力はローカルでのみ利用できます（処理中は待ってください）": {
+    "en": "Game camera export is local only (wait if processing).",
+    "es": "Exportación solo local (espera mientras procesa).",
+    "pt_BR": "Exportação disponível apenas localmente (aguarde processamento).",
+    "ru": "Экспорт камер доступен только локально (дождитесь обработки).",
+    "zh_CN": "游戏摄像机导出仅限本地（处理中请等待）。"
+  },
+  "ゲーム内カメラ出力失敗: ": {
+    "en": "Game camera export failed: ",
+    "es": "Error de exportación: ",
+    "pt_BR": "Falha na exportação: ",
+    "ru": "Ошибка экспорта камер: ",
+    "zh_CN": "游戏摄像机导出失败："
+  },
+  "ゲーム内カメラ出力失敗: %s": {
+    "en": "Gameplay camera export failed: %s",
+    "es": "Error al exportar cámaras de juego: %s",
+    "pt_BR": "Falha na exportação de câmeras do jogo: %s",
+    "ru": "Ошибка экспорта игровых камер: %s",
+    "zh_CN": "游戏内相机导出失败：%s"
+  },
+  "ゲーム内カメラ出力拒否: ": {
+    "en": "Game camera export denied: ",
+    "es": "Exportación rechazada: ",
+    "pt_BR": "Exportação recusada: ",
+    "ru": "Экспорт камер отклонён: ",
+    "zh_CN": "游戏摄像机导出被拒绝："
+  },
+  "ゲーム内カメラ（領域・追従）": {
+    "en": "Gameplay cameras (regions / follow)",
+    "es": "Cámaras de juego (regiones/seguimiento)",
+    "pt_BR": "Câmeras de jogo (regiões/seguimento)",
+    "ru": "Игровые камеры (зоны/слежение)",
+    "zh_CN": "游戏摄像机（区域／跟随）"
+  },
+  "ゲーム内領域": {
+    "en": "Gameplay regions",
+    "es": "Zonas de juego",
+    "pt_BR": "Regiões de jogo",
+    "ru": "Зоны игры",
+    "zh_CN": "游戏区域"
+  },
+  "ゲーム固有演出アダプタ未登録": {
+    "en": "Game effects adapter not installed",
+    "es": "Adaptador de efectos del juego no instalado",
+    "pt_BR": "Adaptador de efeitos do jogo não instalado",
+    "ru": "Адаптер эффектов игры не установлен",
+    "zh_CN": "未安装游戏特效适配器"
+  },
+  "ゲーム演出を利用できません: ": {
+    "en": "Game effects unavailable: ",
+    "es": "Efectos del juego no disponibles: ",
+    "pt_BR": "Efeitos do jogo indisponíveis: ",
+    "ru": "Игровые эффекты недоступны: ",
+    "zh_CN": "游戏效果不可用："
+  },
+  "ゲーム演出再生": {
+    "en": "Play game effects",
+    "es": "Reproducir efectos del juego",
+    "pt_BR": "Reproduzir efeitos do jogo",
+    "ru": "Игровые эффекты",
+    "zh_CN": "播放游戏效果"
+  },
+  "ゲーム用JSONとLean制約を生成・検証しています…": {
+    "en": "Generating and verifying gameplay JSON and Lean constraints…",
+    "es": "Generando y verificando JSON del juego y restricciones Lean…",
+    "pt_BR": "Gerando e verificando JSON do jogo e restrições Lean…",
+    "ru": "Создание и проверка JSON игры и ограничений Lean…",
+    "zh_CN": "正在生成并验证游戏 JSON 与 Lean 约束…"
+  },
+  "ゲーム用JSONとLean証明を出力・検証しました: ": {
+    "en": "Game JSON and Lean proof exported and verified: ",
+    "es": "JSON del juego y prueba Lean exportados y verificados: ",
+    "pt_BR": "JSON do jogo e prova Lean exportados e verificados: ",
+    "ru": "JSON игры и доказательство Lean экспортированы и проверены: ",
+    "zh_CN": "游戏 JSON 与 Lean 证明已导出并验证："
+  },
+  "ゲーム用JSONとLean証明を出力・検証しました: %s": {
+    "en": "Exported and verified game JSON and Lean certificate: %s",
+    "es": "JSON del juego y prueba Lean exportados y verificados: %s",
+    "pt_BR": "JSON do jogo e prova Lean exportados e verificados: %s",
+    "ru": "JSON игры и свидетельство Lean экспортированы и проверены: %s",
+    "zh_CN": "已导出并验证游戏 JSON 和 Lean 证明：%s"
+  },
+  "ゲーム音": {
+    "en": "Game sound",
+    "es": "Sonido del juego",
+    "pt_BR": "Som do jogo",
+    "ru": "Звук игры",
+    "zh_CN": "游戏音效"
+  },
+  "ゲーム音OFF": {
+    "en": "Game sound OFF",
+    "es": "Sonido del juego OFF",
+    "pt_BR": "Som do jogo OFF",
+    "ru": "Звук игры ВЫКЛ.",
+    "zh_CN": "游戏音效关"
+  },
+  "ゲーム音ON: 実ゲームのBGM・波音（プレビュー時）": {
+    "en": "Game sound ON: game music and waves (preview)",
+    "es": "Sonido ON: música y olas del juego (vista previa)",
+    "pt_BR": "Som ON: música e ondas do jogo (prévia)",
+    "ru": "Звук ВКЛ.: музыка и волны игры (предпросмотр)",
+    "zh_CN": "游戏音效开：游戏音乐及波浪声（预览）"
+  },
+  "ゲーム音を利用できません: ": {
+    "en": "Game sound unavailable: ",
+    "es": "Sonido del juego no disponible: ",
+    "pt_BR": "Som do jogo indisponível: ",
+    "ru": "Звук игры недоступен: ",
+    "zh_CN": "游戏音效不可用："
+  },
+  "ゲーム音アダプタ未登録": {
+    "en": "Game audio adapter not installed",
+    "es": "Adaptador de audio del juego no instalado",
+    "pt_BR": "Adaptador de áudio do jogo não instalado",
+    "ru": "Адаптер звука игры не установлен",
+    "zh_CN": "未安装游戏音频适配器"
+  },
+  "コピーできる有効なカットを選択してください": {
+    "en": "Select a valid cut to copy",
+    "es": "Selecciona un corte válido para copiar",
+    "pt_BR": "Selecione um corte válido para copiar",
+    "ru": "Выберите допустимый кадр для копирования",
+    "zh_CN": "请选择可复制的有效镜头"
+  },
+  "サンプルは色影表示のみ。実キャラクターはゲーム専用アダプタが必要です": {
+    "en": "Sample shows silhouettes only. Real characters require a game adapter.",
+    "es": "La muestra solo muestra siluetas. Los personajes reales requieren adaptador del juego.",
+    "pt_BR": "A amostra exibe apenas silhuetas. Personagens reais exigem adaptador do jogo.",
+    "ru": "В примере только силуэты. Реальные персонажи требуют адаптера игры.",
+    "zh_CN": "示例仅显示色影。实际角色需要游戏适配器。"
+  },
+  "ショット": {
+    "en": "Shot",
+    "es": "Plano",
+    "pt_BR": "Plano",
+    "ru": "План",
+    "zh_CN": "镜头"
+  },
+  "スリーショット": {
+    "en": "Three shot",
+    "es": "Plano triple",
+    "pt_BR": "Plano triplo",
+    "ru": "Тройной план",
+    "zh_CN": "三人镜头"
+  },
+  "ツーショット": {
+    "en": "Two shot",
+    "es": "Plano doble",
+    "pt_BR": "Plano duplo",
+    "ru": "Парный план",
+    "zh_CN": "双人镜头"
+  },
+  "テスト位置・時間が不正": {
+    "en": "Invalid test position or time",
+    "es": "Posición o tiempo de prueba no válidos",
+    "pt_BR": "Posição ou tempo de teste inválidos",
+    "ru": "Недопустимая позиция или время теста",
+    "zh_CN": "测试位置或时间无效"
+  },
+  "ドラッグ": {
+    "en": "Drag",
+    "es": "Arrastrar",
+    "pt_BR": "Arrastar",
+    "ru": "Перетащить",
+    "zh_CN": "拖动"
+  },
+  "ドラッグで矩形を作成": {
+    "en": "Drag to create rectangle",
+    "es": "Arrastra para crear rectángulo",
+    "pt_BR": "Arraste para criar retângulo",
+    "ru": "Перетащите для создания прямоугольника",
+    "zh_CN": "拖动创建矩形"
+  },
+  "ニー": {
+    "en": "Knee",
+    "es": "Americano",
+    "pt_BR": "Americano",
+    "ru": "До колен",
+    "zh_CN": "膝上"
+  },
+  "ニーショット（MLS）": {
+    "en": "Knee shot (MLS)",
+    "es": "Plano americano (MLS)",
+    "pt_BR": "Plano americano (MLS)",
+    "ru": "План до колен (MLS)",
+    "zh_CN": "膝上镜头（MLS）"
+  },
+  "ハイ": {
+    "en": "High",
+    "es": "Alto",
+    "pt_BR": "Alto",
+    "ru": "Верхний",
+    "zh_CN": "高角"
+  },
+  "ハイアングル": {
+    "en": "High angle",
+    "es": "Picado",
+    "pt_BR": "Ângulo alto",
+    "ru": "С верхнего ракурса",
+    "zh_CN": "高角度"
+  },
+  "バスト": {
+    "en": "Bust",
+    "es": "Busto",
+    "pt_BR": "Busto",
+    "ru": "По грудь",
+    "zh_CN": "胸部"
+  },
+  "バストショット（MCU）": {
+    "en": "Bust shot (MCU)",
+    "es": "Plano medio corto (MCU)",
+    "pt_BR": "Plano médio fechado (MCU)",
+    "ru": "Средне-крупный план (MCU)",
+    "zh_CN": "胸部镜头（MCU）"
+  },
+  "ファイルがないか大きすぎます": {
+    "en": "File missing or too large",
+    "es": "Archivo ausente o demasiado grande",
+    "pt_BR": "Arquivo ausente ou grande demais",
+    "ru": "Файл отсутствует или слишком большой",
+    "zh_CN": "文件不存在或过大"
+  },
+  "フル": {
+    "en": "Full",
+    "es": "Entero",
+    "pt_BR": "Inteiro",
+    "ru": "Ростовой",
+    "zh_CN": "全景"
+  },
+  "フルショット（FS）": {
+    "en": "Full shot (FS)",
+    "es": "Plano entero (FS)",
+    "pt_BR": "Plano inteiro (FS)",
+    "ru": "Ростовой план (FS)",
+    "zh_CN": "全景（FS）"
+  },
+  "プレビュー画像だけを640×360・20fps・無音MP4で保存（最大60秒）": {
+    "en": "Save only the preview as a silent 640×360, 20 fps MP4 (up to 60 s)",
+    "es": "Guardar solo la vista previa en MP4 sin audio, 640×360, 20 fps (hasta 60 s)",
+    "pt_BR": "Salvar apenas a prévia em MP4 sem áudio, 640×360, 20 fps (até 60 s)",
+    "ru": "Сохранить только предпросмотр в MP4 без звука, 640×360, 20 кадр/с (до 60 с)",
+    "zh_CN": "仅将预览画面保存为640×360、20fps的无声MP4（最长60秒）"
+  },
+  "プレビュー画面をドラッグして地面上にカメラ動線を描く": {
+    "en": "Drag in the preview to draw a camera path on the ground",
+    "es": "Arrastra en la vista previa para dibujar la trayectoria sobre el suelo",
+    "pt_BR": "Arraste na prévia para desenhar a trajetória sobre o terreno",
+    "ru": "Проведите по предпросмотру, чтобы нарисовать траекторию камеры на поверхности",
+    "zh_CN": "在预览画面上拖动，绘制地面上的相机路径"
+  },
+  "プレビュー速度": {
+    "en": "Preview speed",
+    "es": "Velocidad de vista previa",
+    "pt_BR": "Velocidade da prévia",
+    "ru": "Скорость предпросмотра",
+    "zh_CN": "预览速度"
+  },
+  "ベジェモードで点を指定してください": {
+    "en": "Set points in Bézier mode",
+    "es": "Define puntos en modo Bézier",
+    "pt_BR": "Defina pontos no modo Bézier",
+    "ru": "Укажите точки в режиме Безье",
+    "zh_CN": "请在贝塞尔模式指定点"
+  },
+  "ベジェ点が近すぎる": {
+    "en": "Bézier points too close",
+    "es": "Puntos Bézier demasiado próximos",
+    "pt_BR": "Pontos Bézier muito próximos",
+    "ru": "Точки Безье слишком близко",
+    "zh_CN": "贝塞尔点过近"
+  },
+  "ベジェ点は24個まで": {
+    "en": "Up to 24 Bézier points",
+    "es": "Hasta 24 puntos Bézier",
+    "pt_BR": "Até 24 pontos Bézier",
+    "ru": "До 24 точек Безье",
+    "zh_CN": "贝塞尔点最多24个"
+  },
+  "ベジェ点は3〜24個": {
+    "en": "Use 3–24 Bézier points",
+    "es": "Usa entre 3 y 24 puntos Bézier",
+    "pt_BR": "Use 3–24 pontos Bézier",
+    "ru": "От 3 до 24 точек Безье",
+    "zh_CN": "贝塞尔点须为3–24个"
+  },
+  "ベジェ点・ドラッグ": {
+    "en": "Bézier points · drag",
+    "es": "Puntos Bézier · arrastrar",
+    "pt_BR": "Pontos Bézier · arrastar",
+    "ru": "Точки Безье · перетаскивание",
+    "zh_CN": "贝塞尔点·拖动"
+  },
+  "ベジェ点・ハンドルが不正": {
+    "en": "Invalid Bézier point or handle",
+    "es": "Punto o manejador Bézier no válido",
+    "pt_BR": "Ponto ou alça Bézier inválidos",
+    "ru": "Недопустимая точка или ручка Безье",
+    "zh_CN": "贝塞尔点或控制柄无效"
+  },
+  "ペンで押したままドラッグ：0.1m以上の線を描く": {
+    "en": "Hold and drag the pen: draw a line at least 0.1 m long",
+    "es": "Mantén pulsado y arrastra el lápiz: traza al menos 0,1 m",
+    "pt_BR": "Mantenha a caneta pressionada e arraste: trace ao menos 0,1 m",
+    "ru": "Удерживайте перо и ведите: линия не короче 0,1 м",
+    "zh_CN": "按住画笔拖动：绘制至少0.1米的线"
+  },
+  "ペンで描く → 画角2件以上 → 適用・再生": {
+    "en": "Draw with pen → at least 2 shots → apply and play",
+    "es": "Dibuja → al menos 2 cortes → aplicar y reproducir",
+    "pt_BR": "Desenhe → pelo menos 2 cortes → aplicar e reproduzir",
+    "ru": "Рисовать → ≥2 кадра → применить/пуск",
+    "zh_CN": "用画笔绘制 → 至少两个镜头 → 应用并播放"
+  },
+  "マップIDまたは形状の版が一致しません": {
+    "en": "Map ID or geometry revision mismatch",
+    "es": "ID o versión de geometría del mapa no coincide",
+    "pt_BR": "ID ou versão da geometria do mapa divergente",
+    "ru": "ID карты или версия геометрии не совпадает",
+    "zh_CN": "地图ID或几何版本不一致"
+  },
+  "マップ歩行判定が未登録": {
+    "en": "Map walkability is not configured",
+    "es": "Transitabilidad del mapa sin configurar",
+    "pt_BR": "Navegabilidade do mapa não configurada",
+    "ru": "Проверка проходимости карты не настроена",
+    "zh_CN": "未配置地图可行走判定"
+  },
+  "マップ識別子が不正です": {
+    "en": "Invalid map ID",
+    "es": "ID de mapa no válido",
+    "pt_BR": "ID do mapa inválido",
+    "ru": "Недопустимый ID карты",
+    "zh_CN": "地图标识符无效"
+  },
+  "ロング": {
+    "en": "Long",
+    "es": "General",
+    "pt_BR": "Geral",
+    "ru": "Общий",
+    "zh_CN": "远景"
+  },
+  "ロングショット（LS）": {
+    "en": "Long shot (LS)",
+    "es": "Plano general (LS)",
+    "pt_BR": "Plano geral (LS)",
+    "ru": "Общий план (LS)",
+    "zh_CN": "远景（LS）"
+  },
+  "ロー": {
+    "en": "Low",
+    "es": "Bajo",
+    "pt_BR": "Baixo",
+    "ru": "Нижний",
+    "zh_CN": "低角"
+  },
+  "ローアングル": {
+    "en": "Low angle",
+    "es": "Contrapicado",
+    "pt_BR": "Ângulo baixo",
+    "ru": "С нижнего ракурса",
+    "zh_CN": "低角度"
+  },
+  "ローカル環境が必要": {
+    "en": "Local environment required",
+    "es": "Se requiere entorno local",
+    "pt_BR": "Ambiente local necessário",
+    "ru": "Нужно локальное окружение",
+    "zh_CN": "需要本地环境"
+  },
+  "・未保存": {
+    "en": " · Unsaved",
+    "es": " · Sin guardar",
+    "pt_BR": " · Não salvo",
+    "ru": " · Не сохранено",
+    "zh_CN": "·未保存"
+  },
+  "・未確定入力": {
+    "en": " · Pending input",
+    "es": " · Entrada pendiente",
+    "pt_BR": " · Entrada pendente",
+    "ru": " · Ввод не подтверждён",
+    "zh_CN": "·未确认输入"
+  },
+  "・登録画角": {
+    "en": " · Registered shot",
+    "es": " · Plano registrado",
+    "pt_BR": " · Plano registrado",
+    "ru": " · Записанный план",
+    "zh_CN": "·已登记镜头"
+  },
+  "一時ファイル作成失敗": {
+    "en": "Failed to create temporary file",
+    "es": "Error al crear archivo temporal",
+    "pt_BR": "Falha ao criar arquivo temporário",
+    "ru": "Не удалось создать временный файл",
+    "zh_CN": "创建临时文件失败"
+  },
+  "一致なし": {
+    "en": "No matches",
+    "es": "Sin coincidencias",
+    "pt_BR": "Sem resultados",
+    "ru": "Нет совпадений",
+    "zh_CN": "无匹配项"
+  },
+  "三分割・上": {
+    "en": "Thirds: top",
+    "es": "Tercios: arriba",
+    "pt_BR": "Terços: cima",
+    "ru": "Трети: сверху",
+    "zh_CN": "三分法·上"
+  },
+  "三分割・下": {
+    "en": "Thirds: bottom",
+    "es": "Tercios: abajo",
+    "pt_BR": "Terços: baixo",
+    "ru": "Трети: снизу",
+    "zh_CN": "三分法·下"
+  },
+  "三分割・右": {
+    "en": "Thirds: right",
+    "es": "Tercios: derecha",
+    "pt_BR": "Terços: direita",
+    "ru": "Трети: справа",
+    "zh_CN": "三分法·右"
+  },
+  "三分割・右上": {
+    "en": "Thirds: top right",
+    "es": "Tercios: sup. der.",
+    "pt_BR": "Terços: sup. dir.",
+    "ru": "Трети: сверху справа",
+    "zh_CN": "三分法·右上"
+  },
+  "三分割・右下": {
+    "en": "Thirds: bottom right",
+    "es": "Tercios: inf. der.",
+    "pt_BR": "Terços: inf. dir.",
+    "ru": "Трети: снизу справа",
+    "zh_CN": "三分法·右下"
+  },
+  "三分割・左": {
+    "en": "Thirds: left",
+    "es": "Tercios: izquierda",
+    "pt_BR": "Terços: esquerda",
+    "ru": "Трети: слева",
+    "zh_CN": "三分法·左"
+  },
+  "三分割・左上": {
+    "en": "Thirds: top left",
+    "es": "Tercios: sup. izq.",
+    "pt_BR": "Terços: sup. esq.",
+    "ru": "Трети: сверху слева",
+    "zh_CN": "三分法·左上"
+  },
+  "三分割・左下": {
+    "en": "Thirds: bottom left",
+    "es": "Tercios: inf. izq.",
+    "pt_BR": "Terços: inf. esq.",
+    "ru": "Трети: снизу слева",
+    "zh_CN": "三分法·左下"
+  },
+  "上": {
+    "en": "Up",
+    "es": "Arriba",
+    "pt_BR": "Cima",
+    "ru": "Вверх",
+    "zh_CN": "上"
+  },
+  "上下": {
+    "en": "Vertical",
+    "es": "Vertical",
+    "pt_BR": "Vertical",
+    "ru": "Вертикаль",
+    "zh_CN": "上下"
+  },
+  "上下°": {
+    "en": "Pitch °",
+    "es": "Inclinación °",
+    "pt_BR": "Inclinação °",
+    "ru": "Наклон °",
+    "zh_CN": "俯仰角 °"
+  },
+  "下": {
+    "en": "Down",
+    "es": "Abajo",
+    "pt_BR": "Baixo",
+    "ru": "Вниз",
+    "zh_CN": "下"
+  },
+  "下書き": {
+    "en": "Draft",
+    "es": "Borrador",
+    "pt_BR": "Rascunho",
+    "ru": "Черновик",
+    "zh_CN": "草稿"
+  },
+  "下書き %.1fm / 片道%.1f秒（移動）・キー2件以上を適用": {
+    "en": "Draft %.1f m / %.1f s one-way travel · Apply at least 2 keys",
+    "es": "Borrador %.1f m / %.1f s de ida · Aplica al menos 2 claves",
+    "pt_BR": "Rascunho %.1f m / %.1f s de ida · Aplique pelo menos 2 chaves",
+    "ru": "Черновик %.1f м / %.1f с в одну сторону · Примените не менее 2 ключей",
+    "zh_CN": "草稿 %.1f米 / 单程移动%.1f秒 · 应用至少2个关键帧"
+  },
+  "下書きはキー2件以上を適用するまで再生できません": {
+    "en": "Draft cannot play until at least 2 keys are applied",
+    "es": "El borrador solo se reproduce tras aplicar al menos 2 claves",
+    "pt_BR": "O rascunho só pode ser reproduzido após aplicar pelo menos 2 chaves",
+    "ru": "Черновик нельзя воспроизводить, пока не применены хотя бы 2 ключа",
+    "zh_CN": "草稿应用至少2个关键帧后才能播放"
+  },
+  "下書きを取消。確定済みの動線は変更なし": {
+    "en": "Draft discarded. Committed path unchanged.",
+    "es": "Borrador descartado. Trayectoria confirmada sin cambios.",
+    "pt_BR": "Rascunho descartado. Trajetória confirmada inalterada.",
+    "ru": "Черновик отменён. Утверждённая траектория не изменена.",
+    "zh_CN": "草稿已取消。已确定路径不变。"
+  },
+  "下書きを適用するか、下書き取消で描き直す": {
+    "en": "Apply the draft or discard it to redraw",
+    "es": "Aplica el borrador o descártalo para redibujar",
+    "pt_BR": "Aplique o rascunho ou descarte para redesenhar",
+    "ru": "Примените черновик или отмените его, чтобы перерисовать",
+    "zh_CN": "应用草稿，或取消后重绘"
+  },
+  "下書きを適用するか下書き取消してから並替": {
+    "en": "Apply or cancel draft before reordering",
+    "es": "Aplica o cancela el borrador antes de reordenar",
+    "pt_BR": "Aplique ou cancele o rascunho antes de reordenar",
+    "ru": "Примените или отмените черновик перед сортировкой",
+    "zh_CN": "应用或取消草稿后再排序"
+  },
+  "下書きを適用するか下書き取消してから別のカットを選択": {
+    "en": "Apply or cancel draft before choosing another cut",
+    "es": "Aplica o cancela el borrador antes de elegir otro corte",
+    "pt_BR": "Aplique ou cancele o rascunho antes de escolher outro corte",
+    "ru": "Примените или отмените черновик перед выбором другого кадра",
+    "zh_CN": "应用或取消草稿后再选择其他镜头"
+  },
+  "下書きを適用するか下書き取消してから焦点を変更": {
+    "en": "Apply or cancel draft before changing focus",
+    "es": "Aplica o cancela el borrador antes de cambiar el enfoque",
+    "pt_BR": "Aplique ou cancele o rascunho antes de mudar o foco",
+    "ru": "Примените или отмените черновик перед сменой фокуса",
+    "zh_CN": "应用或取消草稿后再更改焦点"
+  },
+  "下書きを適用するか下書き取消してから画角を採用": {
+    "en": "Apply or cancel draft before using shot",
+    "es": "Aplica o cancela el borrador antes de usar el corte",
+    "pt_BR": "Aplique ou cancele o rascunho antes de usar o corte",
+    "ru": "Примените или отмените черновик перед выбором кадра",
+    "zh_CN": "应用或取消草稿后再采用镜头"
+  },
+  "下書き保持中。画角選択をONにして続きを選ぶ": {
+    "en": "Draft retained. Enable shot selection to continue.",
+    "es": "Borrador conservado. Activa la selección de planos para continuar.",
+    "pt_BR": "Rascunho mantido. Ative a seleção de planos para continuar.",
+    "ru": "Черновик сохранён. Включите выбор кадров для продолжения.",
+    "zh_CN": "草稿已保留。开启镜头选择继续。"
+  },
+  "下書き取消": {
+    "en": "Discard draft",
+    "es": "Descartar borrador",
+    "pt_BR": "Descartar rascunho",
+    "ru": "Отменить черновик",
+    "zh_CN": "取消草稿"
+  },
+  "下書き取消してからカットを削除": {
+    "en": "Cancel draft before deleting cut",
+    "es": "Cancela el borrador antes de eliminar el corte",
+    "pt_BR": "Cancele o rascunho antes de excluir o corte",
+    "ru": "Отмените черновик перед удалением кадра",
+    "zh_CN": "取消草稿后再删除镜头"
+  },
+  "下書き取消してから焦点を削除": {
+    "en": "Cancel draft before deleting focus",
+    "es": "Cancela el borrador antes de eliminar el foco",
+    "pt_BR": "Cancele o rascunho antes de excluir o foco",
+    "ru": "Отмените черновик перед удалением фокуса",
+    "zh_CN": "取消草稿后再删除焦点"
+  },
+  "下書き片道": {
+    "en": "Draft one-way",
+    "es": "Borrador: ida",
+    "pt_BR": "Rascunho: ida",
+    "ru": "Черновик: в одну сторону",
+    "zh_CN": "草稿单程"
+  },
+  "不成立・最終有効画面保持: ": {
+    "en": "Invalid · last valid view held: ",
+    "es": "No válido · última vista válida: ",
+    "pt_BR": "Inválido · última vista válida: ",
+    "ru": "Недопустимо · последний допустимый кадр: ",
+    "zh_CN": "无效·保留最后有效画面："
+  },
+  "不採用: ": {
+    "en": "Rejected: ",
+    "es": "Rechazado: ",
+    "pt_BR": "Rejeitado: ",
+    "ru": "Отклонено: ",
+    "zh_CN": "未采用："
+  },
+  "不要な基準位置": {
+    "en": "Unexpected reference position",
+    "es": "Posición de referencia innecesaria",
+    "pt_BR": "Posição de referência desnecessária",
+    "ru": "Лишняя опорная позиция",
+    "zh_CN": "不需要的参考位置"
+  },
+  "不要な進行軸": {
+    "en": "Unexpected travel axis",
+    "es": "Eje de movimiento innecesario",
+    "pt_BR": "Eixo de movimento desnecessário",
+    "ru": "Лишняя ось движения",
+    "zh_CN": "不需要的行进轴"
+  },
+  "世界高さ区間: ": {
+    "en": "World-height segment: ",
+    "es": "Tramo de altura global: ",
+    "pt_BR": "Trecho de altura global: ",
+    "ru": "Участок мировой высоты: ",
+    "zh_CN": "世界高度区间："
+  },
+  "中央": {
+    "en": "Center",
+    "es": "Centro",
+    "pt_BR": "Centro",
+    "ru": "Центр",
+    "zh_CN": "居中"
+  },
+  "中央・三分割": {
+    "en": "Center / thirds",
+    "es": "Centro / tercios",
+    "pt_BR": "Centro / terços",
+    "ru": "Центр / трети",
+    "zh_CN": "居中／三分法"
+  },
+  "中央（日の丸）": {
+    "en": "Centered",
+    "es": "Centrado",
+    "pt_BR": "Central",
+    "ru": "Центр",
+    "zh_CN": "居中（中心构图）"
+  },
+  "中景": {
+    "en": "Mid",
+    "es": "Medio",
+    "pt_BR": "Médio",
+    "ru": "Средне",
+    "zh_CN": "中景"
+  },
+  "中間キー %d：経路 %.1f%%": {
+    "en": "Intermediate key %d: path %.1f%%",
+    "es": "Clave intermedia %d: trayectoria %.1f%%",
+    "pt_BR": "Chave intermediária %d: trajetória %.1f%%",
+    "ru": "Промежуточный ключ %d: путь %.1f%%",
+    "zh_CN": "中间关键帧 %d：路径 %.1f%%"
+  },
+  "中間キー%d 待機%.1f秒 / 片道%.1f秒・往復%.1f秒": {
+    "en": "Intermediate key %d: hold %.1f s / One-way %.1f s · Round trip %.1f s",
+    "es": "Clave intermedia %d: pausa %.1f s / ida %.1f s · ida y vuelta %.1f s",
+    "pt_BR": "Chave intermediária %d: pausa %.1f s / ida %.1f s · ida e volta %.1f s",
+    "ru": "Промежуточный ключ %d: пауза %.1f с / в одну сторону %.1f с · туда-обратно %.1f с",
+    "zh_CN": "中间关键帧%d 停留%.1f秒 / 单程%.1f秒 · 往返%.1f秒"
+  },
+  "中間キー%d 待機%.1f秒（キー適用で確定）": {
+    "en": "Intermediate key %d: hold %.1f s (apply keys to confirm)",
+    "es": "Clave intermedia %d: pausa %.1f s (aplica las claves)",
+    "pt_BR": "Chave intermediária %d: pausa %.1f s (aplique as chaves)",
+    "ru": "Промежуточный ключ %d: пауза %.1f с (примените ключи)",
+    "zh_CN": "中间关键帧%d 停留%.1f秒（应用关键帧确认）"
+  },
+  "中間キーの待機（秒）": {
+    "en": "Intermediate key hold (s)",
+    "es": "Pausa de clave intermedia (s)",
+    "pt_BR": "Pausa na chave intermediária (s)",
+    "ru": "Пауза на промежуточном ключе (с)",
+    "zh_CN": "中间关键帧停留（秒）"
+  },
+  "中間キー位置を更新（区間秒数維持）": {
+    "en": "Intermediate key updated (segment times retained)",
+    "es": "Clave intermedia actualizada (duración de tramos conservada)",
+    "pt_BR": "Chave intermediária atualizada (tempos dos trechos mantidos)",
+    "ru": "Позиция промежуточного ключа обновлена (время участков сохранено)",
+    "zh_CN": "中间关键帧位置已更新（区间时长不变）"
+  },
+  "中間キー位置を調整：キー適用で確定": {
+    "en": "Adjust intermediate key position, then apply keys",
+    "es": "Ajusta la posición de la clave intermedia y aplica",
+    "pt_BR": "Ajuste a posição da chave intermediária e aplique",
+    "ru": "Настройте позицию промежуточного ключа и примените ключи",
+    "zh_CN": "调整中间关键帧位置，应用后确认"
+  },
+  "中間キー待機 %.1f秒。クリックして変更（往復とも適用）": {
+    "en": "Intermediate key hold %.1f s. Click to change (both directions)",
+    "es": "Pausa intermedia %.1f s. Haz clic para cambiar (ambas direcciones)",
+    "pt_BR": "Pausa intermediária %.1f s. Clique para alterar (ambas as direções)",
+    "ru": "Пауза на ключе %.1f с. Щёлкните для изменения (в обе стороны)",
+    "zh_CN": "中间关键帧停留 %.1f秒。点击修改（往返均适用）"
+  },
+  "中間キー待機の片道合計は60秒までです": {
+    "en": "Total intermediate holds must not exceed 60 s one-way",
+    "es": "El total de pausas intermedias de ida no puede superar 60 s",
+    "pt_BR": "Total de pausas intermediárias na ida deve ser de até 60 s",
+    "ru": "Суммарные промежуточные паузы в одну сторону не должны превышать 60 с",
+    "zh_CN": "中间关键帧单程停留合计不超过60秒"
+  },
+  "中間キー待機は0〜30秒（0.1秒刻み）です": {
+    "en": "Intermediate key hold must be 0–30 s (0.1 s increments)",
+    "es": "La pausa intermedia debe ser de 0 a 30 s (pasos de 0,1 s)",
+    "pt_BR": "Pausa intermediária deve ser de 0 a 30 s (passos de 0,1 s)",
+    "ru": "Пауза промежуточного ключа должна быть 0–30 с (шаг 0,1 с)",
+    "zh_CN": "中间关键帧停留须为0–30秒（步长0.1秒）"
+  },
+  "中間キー移動不採用: ": {
+    "en": "Intermediate key move rejected: ",
+    "es": "Movimiento de clave intermedia rechazado: ",
+    "pt_BR": "Movimento da chave intermediária rejeitado: ",
+    "ru": "Перемещение промежуточного ключа отклонено: ",
+    "zh_CN": "中间关键帧移动未采用："
+  },
+  "主人公 約%.2fm / %s（構図判定は色影）": {
+    "en": "Protagonist approx. %.2fm / %s (composition uses placeholders)",
+    "es": "Protagonista aprox. %.2fm / %s (composición con marcadores)",
+    "pt_BR": "Protagonista aprox. %.2fm / %s (composição por marcadores)",
+    "ru": "Герой около %.2fm / %s (композиция по макетам)",
+    "zh_CN": "主角约 %.2fm／%s（构图使用替身）"
+  },
+  "人物": {
+    "en": "Character",
+    "es": "Personaje",
+    "pt_BR": "Personagem",
+    "ru": "Персонаж",
+    "zh_CN": "人物"
+  },
+  "人物と移動": {
+    "en": "Move with character",
+    "es": "Mover con personaje",
+    "pt_BR": "Mover com personagem",
+    "ru": "Двигаться с персонажем",
+    "zh_CN": "随人物移动"
+  },
+  "人物の移動に合わせてカメラ位置も移動": {
+    "en": "Move camera with character",
+    "es": "Mover cámara con personaje",
+    "pt_BR": "Mover câmera com personagem",
+    "ru": "Двигать камеру с персонажем",
+    "zh_CN": "摄像机随人物移动"
+  },
+  "人物の進行軸上の位置でカメラ動線を進める": {
+    "en": "Advance camera path by character position on axis",
+    "es": "Avanzar trayectoria según posición en el eje",
+    "pt_BR": "Avançar trajeto conforme posição no eixo",
+    "ru": "Продвигать камеру по позиции на оси",
+    "zh_CN": "按人物在进度轴上的位置推进摄像机路径"
+  },
+  "人物を追う": {
+    "en": "Track character",
+    "es": "Seguir personaje",
+    "pt_BR": "Seguir personagem",
+    "ru": "Следить за персонажем",
+    "zh_CN": "追踪人物"
+  },
+  "人物を追加": {
+    "en": "Add actor",
+    "es": "Añadir personaje",
+    "pt_BR": "Adicionar personagem",
+    "ru": "Добавить персонажа",
+    "zh_CN": "添加人物"
+  },
+  "人物進行軸の始点・終点を指定": {
+    "en": "Set both ends of actor travel axis",
+    "es": "Define los extremos del eje de movimiento",
+    "pt_BR": "Defina as extremidades do eixo de movimento",
+    "ru": "Укажите начало и конец оси движения",
+    "zh_CN": "指定人物行进轴起点与终点"
+  },
+  "人物（色影）": {
+    "en": "Actor",
+    "es": "Silueta",
+    "pt_BR": "Silhueta",
+    "ru": "Силуэт",
+    "zh_CN": "人物（色影）"
+  },
+  "人確認） / ": {
+    "en": " people found) / ",
+    "es": " personas detectadas) / ",
+    "pt_BR": " pessoas detectadas) / ",
+    "ru": " чел. найдено) / ",
+    "zh_CN": "人已确认） / "
+  },
+  "代表人物身長。初回は選択仮人物、未選択なら1.65m。段差抑制閾値はその1/4。": {
+    "en": "Reference character height. Initially uses the selected proxy, or 1.65 m. The damping threshold is one quarter.",
+    "es": "Altura de referencia del personaje. Inicialmente usa el personaje provisional seleccionado o 1,65 m. El umbral de atenuación es 1/4.",
+    "pt_BR": "Altura de referência do personagem. Inicialmente usa o personagem provisório selecionado ou 1,65 m. O limiar de atenuação é 1/4.",
+    "ru": "Опорный рост персонажа. Сначала берётся рост выбранного персонажа-заглушки или 1,65 м. Порог сглаживания — 1/4.",
+    "zh_CN": "参考人物身高。初次使用已选替身，未选择时为1.65米。高差抑制阈值为其1/4。"
+  },
+  "仮player": {
+    "en": "Stand-in player",
+    "es": "Jugador provisional",
+    "pt_BR": "Jogador provisório",
+    "ru": "Манекен игрока",
+    "zh_CN": "占位玩家"
+  },
+  "仮player %.1f,%.1f / 判定 %s / 最終 %s%s": {
+    "en": "Stand-in %.1f,%.1f / Detection %s / Last %s%s",
+    "es": "Jugador provisional %.1f,%.1f / Detección %s / Último %s%s",
+    "pt_BR": "Jogador provisório %.1f,%.1f / Detecção %s / Último %s%s",
+    "ru": "Манекен %.1f,%.1f / Проверка %s / Последний %s%s",
+    "zh_CN": "占位玩家 %.1f,%.1f / 检测 %s / 最终 %s%s"
+  },
+  "仮player判定": {
+    "en": "Stand-in detection",
+    "es": "Detección de jugador provisional",
+    "pt_BR": "Detecção de jogador provisório",
+    "ru": "Проверка манекена игрока",
+    "zh_CN": "占位玩家检测"
+  },
+  "仮人物": {
+    "en": "Stand-in",
+    "es": "Personaje provisional",
+    "pt_BR": "Personagem provisório",
+    "ru": "Манекен",
+    "zh_CN": "占位人物"
+  },
+  "仮人物IDが不正または重複しています": {
+    "en": "Invalid or duplicate actor ID",
+    "es": "ID de personaje no válido o duplicado",
+    "pt_BR": "ID de personagem inválido ou duplicado",
+    "ru": "Недопустимый или повторный ID персонажа",
+    "zh_CN": "代理人物ID无效或重复"
+  },
+  "仮人物の座標・身長・高さ・色が不正です": {
+    "en": "Invalid actor position, height, elevation or color",
+    "es": "Posición, altura, elevación o color no válidos",
+    "pt_BR": "Posição, altura, elevação ou cor inválida",
+    "ru": "Недопустимые координаты, рост, высота или цвет персонажа",
+    "zh_CN": "代理人物坐标、身高、浮高或颜色无效"
+  },
+  "仮人物の移動先・高さを確認できません": {
+    "en": "Cannot verify stand-in destination or height",
+    "es": "No se pudo comprobar destino/altura del personaje",
+    "pt_BR": "Não foi possível verificar destino/altura do personagem",
+    "ru": "Не удалось проверить позицию или рост макета",
+    "zh_CN": "无法确认替身目标位置或高度"
+  },
+  "仮人物の配列が不正です": {
+    "en": "Invalid proxy actor list",
+    "es": "Lista de personajes provisionales no válida",
+    "pt_BR": "Lista de personagens proxy inválida",
+    "ru": "Недопустимый список макетов персонажей",
+    "zh_CN": "代理人物数组无效"
+  },
+  "仮人物の配置を実マップで確認できません": {
+    "en": "Cannot verify actor placement on actual map",
+    "es": "No se puede validar la posición del personaje en el mapa",
+    "pt_BR": "Não foi possível validar a posição do personagem no mapa",
+    "ru": "Не удалось проверить положение персонажа на карте",
+    "zh_CN": "无法在实际地图验证人物位置"
+  },
+  "仮人物へカメラの視線を向ける": {
+    "en": "Aim camera at stand-in",
+    "es": "Orientar cámara al personaje provisional",
+    "pt_BR": "Mirar a câmera no personagem provisório",
+    "ru": "Направить камеру на манекен",
+    "zh_CN": "摄像机对准占位人物"
+  },
+  "仮人物をドラッグ": {
+    "en": "Drag stand-in",
+    "es": "Arrastra personaje provisional",
+    "pt_BR": "Arraste personagem provisório",
+    "ru": "Перетащите манекен",
+    "zh_CN": "拖动占位人物"
+  },
+  "仮人物をドラッグしてプレビュー": {
+    "en": "Drag stand-in to preview",
+    "es": "Arrastra el personaje para previsualizar",
+    "pt_BR": "Arraste personagem para prévia",
+    "ru": "Перетащите манекен для просмотра",
+    "zh_CN": "拖动占位人物预览"
+  },
+  "仮人物をドラッグして切替を検査": {
+    "en": "Drag stand-in to test camera switch",
+    "es": "Arrastra personaje para probar cambio",
+    "pt_BR": "Arraste personagem para testar troca",
+    "ru": "Перетащите манекен для проверки переключения",
+    "zh_CN": "拖动占位人物测试切换"
+  },
+  "仮人物を配置できません: 地面・建物を確認してください": {
+    "en": "Cannot place stand-in: check ground/buildings",
+    "es": "No se puede colocar: comprueba suelo y edificios",
+    "pt_BR": "Não foi possível posicionar: verifique solo e edifícios",
+    "ru": "Нельзя разместить макет: проверьте поверхность и здания",
+    "zh_CN": "无法放置替身：请检查地面及建筑"
+  },
+  "仮人物モード: 地図で追加、色丸をドラッグ": {
+    "en": "Stand-in mode: add on map, drag colored marker",
+    "es": "Modo prueba: añade y arrastra marcador",
+    "pt_BR": "Símbolo de teste: adicione no mapa e arraste o marcador",
+    "ru": "Режим макетов: добавьте на карте, перетащите маркер",
+    "zh_CN": "替身模式：地图添加，拖动色块"
+  },
+  "仰角": {
+    "en": "Upward",
+    "es": "Contrapicado",
+    "pt_BR": "Para cima",
+    "ru": "Снизу вверх",
+    "zh_CN": "仰视"
+  },
+  "位置": {
+    "en": "Position",
+    "es": "Posición",
+    "pt_BR": "Posição",
+    "ru": "Позиция",
+    "zh_CN": "位置"
+  },
+  "位置固定": {
+    "en": "Lock position",
+    "es": "Fijar posición",
+    "pt_BR": "Fixar posição",
+    "ru": "Фиксировать позицию",
+    "zh_CN": "固定位置"
+  },
+  "位置固定を解除すると実際のカメラ高さを変えられます": {
+    "en": "Unlock position to change actual camera height",
+    "es": "Desbloquea posición para cambiar altura real de cámara",
+    "pt_BR": "Desbloqueie posição para alterar altura real da câmera",
+    "ru": "Разблокируйте позицию для изменения высоты камеры",
+    "zh_CN": "解锁位置后可更改实际摄像机高度"
+  },
+  "位置固定を解除すると高さを変更できます": {
+    "en": "Unlock position to change height",
+    "es": "Desbloquea posición para cambiar altura",
+    "pt_BR": "Desbloqueie a posição para alterar a altura",
+    "ru": "Разблокируйте позицию для изменения высоты",
+    "zh_CN": "解锁位置后可更改高度"
+  },
+  "低": {
+    "en": "Low",
+    "es": "Bajo",
+    "pt_BR": "Baixo",
+    "ru": "Низко",
+    "zh_CN": "低"
+  },
+  "低位置": {
+    "en": "Low",
+    "es": "Bajo",
+    "pt_BR": "Baixo",
+    "ru": "Низко",
+    "zh_CN": "低位置"
+  },
+  "体格": {
+    "en": "Build",
+    "es": "Complexión",
+    "pt_BR": "Porte",
+    "ru": "Телосложение",
+    "zh_CN": "体型"
+  },
+  "余裕m": {
+    "en": "Margin (m)",
+    "es": "Margen (m)",
+    "pt_BR": "Margem (m)",
+    "ru": "Запас (м)",
+    "zh_CN": "余量米"
+  },
+  "保存": {
+    "en": "Save",
+    "es": "Guardar",
+    "pt_BR": "Salvar",
+    "ru": "Сохранить",
+    "zh_CN": "保存"
+  },
+  "保存しました: ": {
+    "en": "Saved: ",
+    "es": "Guardado: ",
+    "pt_BR": "Salvo: ",
+    "ru": "Сохранено: ",
+    "zh_CN": "已保存："
+  },
+  "保存しました: %s": {
+    "en": "Saved: %s",
+    "es": "Guardado: %s",
+    "pt_BR": "Salvo: %s",
+    "ru": "Сохранено: %s",
+    "zh_CN": "已保存：%s"
+  },
+  "保存しました: %s（動線下書きは未保存）": {
+    "en": "Saved: %s (path draft not saved)",
+    "es": "Guardado: %s (borrador de trayectoria sin guardar)",
+    "pt_BR": "Salvo: %s (rascunho da trajetória não salvo)",
+    "ru": "Сохранено: %s (черновик траектории не сохранён)",
+    "zh_CN": "已保存：%s（路径草稿未保存）"
+  },
+  "保存できません: ": {
+    "en": "Cannot save: ",
+    "es": "No se puede guardar: ",
+    "pt_BR": "Não foi possível salvar: ",
+    "ru": "Не удалось сохранить: ",
+    "zh_CN": "无法保存："
+  },
+  "保存失敗": {
+    "en": "Save failed",
+    "es": "Error al guardar",
+    "pt_BR": "Falha ao salvar",
+    "ru": "Ошибка сохранения",
+    "zh_CN": "保存失败"
+  },
+  "俯仰角が範囲外です": {
+    "en": "Pitch is out of range",
+    "es": "Inclinación fuera de rango",
+    "pt_BR": "Inclinação fora do intervalo",
+    "ru": "Угол наклона вне диапазона",
+    "zh_CN": "俯仰角超出范围"
+  },
+  "俯瞰": {
+    "en": "Overhead",
+    "es": "Vista cenital",
+    "pt_BR": "Vista superior",
+    "ru": "Вид сверху",
+    "zh_CN": "俯视"
+  },
+  "俯瞰ペン": {
+    "en": "Map pen",
+    "es": "Lápiz del mapa",
+    "pt_BR": "Caneta do mapa",
+    "ru": "Перо карты",
+    "zh_CN": "俯视图画笔"
+  },
+  "俯瞰図": {
+    "en": "Map view",
+    "es": "Vista del mapa",
+    "pt_BR": "Vista do mapa",
+    "ru": "Вид карты",
+    "zh_CN": "俯视图"
+  },
+  "俯瞰図で注視点を指定": {
+    "en": "Set map focus",
+    "es": "Definir foco",
+    "pt_BR": "Definir foco",
+    "ru": "Фокус на карте",
+    "zh_CN": "在地图指定焦点"
+  },
+  "俯瞰図をクリックして焦点、ドラッグして視線方向を指定": {
+    "en": "Click the map to set focus; drag to aim",
+    "es": "Haz clic en el mapa para enfocar; arrastra para orientar",
+    "pt_BR": "Clique no mapa para focar; arraste para mirar",
+    "ru": "Щелчок по карте — фокус; перетаскивание — направление",
+    "zh_CN": "点击俯视图设置焦点，拖动设置朝向"
+  },
+  "俯瞰図をドラッグしてカメラ動線を描く": {
+    "en": "Drag on the map to draw a camera path",
+    "es": "Arrastra en el mapa para dibujar la trayectoria de cámara",
+    "pt_BR": "Arraste no mapa para desenhar a trajetória da câmera",
+    "ru": "Проведите по карте, чтобы нарисовать траекторию камеры",
+    "zh_CN": "在俯视图上拖动来绘制相机路径"
+  },
+  "俯角": {
+    "en": "Downward",
+    "es": "Picado",
+    "pt_BR": "Para baixo",
+    "ru": "Сверху вниз",
+    "zh_CN": "俯角"
+  },
+  "候補を検索（画角・構図・人数）": {
+    "en": "Search candidates (shot, composition, people)",
+    "es": "Buscar opciones (corte, composición, personas)",
+    "pt_BR": "Buscar opções (corte, composição, pessoas)",
+    "ru": "Поиск вариантов (кадр, композиция, люди)",
+    "zh_CN": "搜索候选（镜头、构图、人数）"
+  },
+  "候補を確認中。画角選択をONにすると下書きの続きを選べます": {
+    "en": "Checking candidates. Enable shot selection to continue the draft.",
+    "es": "Comprobando candidatos. Activa la selección de planos para continuar el borrador.",
+    "pt_BR": "Verificando candidatos. Ative a seleção de planos para continuar o rascunho.",
+    "ru": "Проверка кандидатов. Включите выбор кадров для продолжения черновика.",
+    "zh_CN": "正在检查候选镜头。开启镜头选择可继续草稿。"
+  },
+  "候補を選ぶと実マップのプレビューを表示": {
+    "en": "Select a candidate to preview the map",
+    "es": "Selecciona una opción para previsualizar el mapa",
+    "pt_BR": "Selecione uma opção para pré-visualizar o mapa",
+    "ru": "Выберите вариант для предпросмотра карты",
+    "zh_CN": "选择候选以预览地图"
+  },
+  "候補タイルから画角を2件以上選び、キー適用・再生": {
+    "en": "Select at least 2 shots from candidates, then apply keys & play",
+    "es": "Selecciona al menos 2 planos candidatos y aplica las claves",
+    "pt_BR": "Selecione pelo menos 2 planos candidatos e aplique as chaves",
+    "ru": "Выберите не менее 2 кадров из кандидатов, затем примените ключи",
+    "zh_CN": "从候选卡片中选择至少2个镜头，再应用关键帧并播放"
+  },
+  "候補名がありません": {
+    "en": "Candidate name missing",
+    "es": "Falta el nombre del candidato",
+    "pt_BR": "Nome do candidato ausente",
+    "ru": "Нет имени варианта",
+    "zh_CN": "缺少候选镜头名称"
+  },
+  "停止": {
+    "en": "Stop",
+    "es": "Detener",
+    "pt_BR": "Parar",
+    "ru": "Стоп",
+    "zh_CN": "停止"
+  },
+  "停止して保存": {
+    "en": "Stop & save",
+    "es": "Detener y guardar",
+    "pt_BR": "Parar e salvar",
+    "ru": "Остановить и сохранить",
+    "zh_CN": "停止并保存"
+  },
+  "停止して保存 %.0f秒": {
+    "en": "Stop & save %.0f s",
+    "es": "Detener y guardar %.0f s",
+    "pt_BR": "Parar e salvar %.0f s",
+    "ru": "Остановить и сохранить %.0f с",
+    "zh_CN": "停止并保存 %.0f秒"
+  },
+  "優先": {
+    "en": "Priority",
+    "es": "Prioridad",
+    "pt_BR": "Prioridade",
+    "ru": "Приоритет",
+    "zh_CN": "优先级"
+  },
+  "優先度は整数0〜1000": {
+    "en": "Priority: integer 0–1000",
+    "es": "Prioridad: entero 0–1000",
+    "pt_BR": "Prioridade: inteiro 0–1000",
+    "ru": "Приоритет: целое 0–1000",
+    "zh_CN": "优先级须为0–1000整数"
+  },
+  "元に戻す": {
+    "en": "Reset",
+    "es": "Restablecer",
+    "pt_BR": "Restaurar",
+    "ru": "Сбросить",
+    "zh_CN": "恢复默认"
+  },
+  "元ゲームを変更せず新規出力フォルダーを作成": {
+    "en": "Create a new output folder without modifying the game",
+    "es": "Crear una carpeta sin modificar el juego",
+    "pt_BR": "Criar nova pasta sem alterar o jogo",
+    "ru": "Создать папку вывода без изменения игры",
+    "zh_CN": "创建新输出文件夹，不修改原游戏"
+  },
+  "先にカットを採用してください": {
+    "en": "Adopt a shot first",
+    "es": "Primero adopta un plano",
+    "pt_BR": "Primeiro adote um plano",
+    "ru": "Сначала примите кадр",
+    "zh_CN": "请先采用镜头"
+  },
+  "先にカメラ候補またはカットを選択してください": {
+    "en": "Select camera candidate or cut first",
+    "es": "Selecciona primero una opción de cámara o corte",
+    "pt_BR": "Selecione uma opção de câmera ou corte primeiro",
+    "ru": "Сначала выберите вариант камеры или кадр",
+    "zh_CN": "请先选择摄像机候选或镜头"
+  },
+  "先に採用カットへ動線を描いてください": {
+    "en": "Draw a path for an adopted shot first",
+    "es": "Primero dibuja una trayectoria para un plano adoptado",
+    "pt_BR": "Primeiro desenhe uma trajetória para um plano adotado",
+    "ru": "Сначала нарисуйте траекторию для принятого кадра",
+    "zh_CN": "请先为已采用的镜头绘制路径"
+  },
+  "先に有効なカメラプレビューを表示してください": {
+    "en": "Display a valid camera preview first",
+    "es": "Primero muestra una vista previa válida",
+    "pt_BR": "Exiba primeiro uma prévia válida da câmera",
+    "ru": "Сначала откройте допустимый предпросмотр камеры",
+    "zh_CN": "请先显示有效的相机预览"
+  },
+  "入った時": {
+    "en": "On enter",
+    "es": "Al entrar",
+    "pt_BR": "Ao entrar",
+    "ru": "При входе",
+    "zh_CN": "进入时"
+  },
+  "入域": {
+    "en": "Enter",
+    "es": "Entrada",
+    "pt_BR": "Entrada",
+    "ru": "Вход",
+    "zh_CN": "进入"
+  },
+  "全経路検査点が上限を超過": {
+    "en": "Total path sample limit exceeded",
+    "es": "Límite total de muestras superado",
+    "pt_BR": "Limite total de amostras excedido",
+    "ru": "Превышен общий лимит точек маршрутов",
+    "zh_CN": "所有路径检查点超出上限"
+  },
+  "全領域で固定／追従を設定": {
+    "en": "Set fixed/follow for all regions",
+    "es": "Define fijo/seguir en todas las regiones",
+    "pt_BR": "Defina fixo/seguir em todas as regiões",
+    "ru": "Задайте фикс./слежение для всех областей",
+    "zh_CN": "为全部区域设置固定／跟随"
+  },
+  "共通": {
+    "en": "Common",
+    "es": "Común",
+    "pt_BR": "Comum",
+    "ru": "Общий",
+    "zh_CN": "通用"
+  },
+  "内側": {
+    "en": "Inside",
+    "es": "Dentro",
+    "pt_BR": "Dentro",
+    "ru": "Внутри",
+    "zh_CN": "内部"
+  },
+  "再現窓の「録画開始」から映像を保存できます。静止・動線・追従のプレビューに対応します。": {
+    "en": "Save video using Start recording in the preview. Supports static, path and follow previews.",
+    "es": "Guarda vídeos con Iniciar grabación en la vista previa. Admite cortes estáticos, trayectorias y seguimiento.",
+    "pt_BR": "Salve vídeo com Iniciar gravação na prévia. Suporta cortes estáticos, trajetórias e seguimento.",
+    "ru": "Сохраните видео кнопкой записи в предпросмотре: статичные кадры, траектории и слежение.",
+    "zh_CN": "从预览的“开始录制”保存视频。支持静态、路径及跟随预览。"
+  },
+  "再生が終了しました": {
+    "en": "Playback finished",
+    "es": "Reproducción terminada",
+    "pt_BR": "Reprodução concluída",
+    "ru": "Воспроизведение завершено",
+    "zh_CN": "播放结束"
+  },
+  "再生だけの速度（待機も同率）。キー間秒数・待機設定は変更しません": {
+    "en": "Playback speed only, including holds. Key timing and hold settings remain unchanged.",
+    "es": "Solo velocidad de reproducción, incluidas las pausas. No cambia la duración entre claves ni las pausas.",
+    "pt_BR": "Somente a velocidade de reprodução, incluindo pausas. Tempos e pausas das chaves não mudam.",
+    "ru": "Только скорость воспроизведения, включая паузы. Время между ключами и настройки пауз не меняются.",
+    "zh_CN": "仅改变播放速度（停留同比例）。关键帧间时间和停留设置不变。"
+  },
+  "再生停止: ": {
+    "en": "Playback stopped: ",
+    "es": "Reproducción detenida: ",
+    "pt_BR": "Reprodução interrompida: ",
+    "ru": "Воспроизведение остановлено: ",
+    "zh_CN": "播放停止："
+  },
+  "処理中…": {
+    "en": "Processing…",
+    "es": "Procesando…",
+    "pt_BR": "Processando…",
+    "ru": "Обработка…",
+    "zh_CN": "正在处理…"
+  },
+  "出た時": {
+    "en": "On exit",
+    "es": "Al salir",
+    "pt_BR": "Ao sair",
+    "ru": "При выходе",
+    "zh_CN": "退出时"
+  },
+  "出力…": {
+    "en": "Export…",
+    "es": "Exportar…",
+    "pt_BR": "Exportar…",
+    "ru": "Экспорт…",
+    "zh_CN": "导出…"
+  },
+  "出力の検査が終わってから終了してください": {
+    "en": "Wait for export verification before exiting",
+    "es": "Espera a que termine la verificación antes de salir",
+    "pt_BR": "Aguarde a verificação da exportação antes de sair",
+    "ru": "Дождитесь проверки экспорта перед выходом",
+    "zh_CN": "请等待导出检查结束后退出"
+  },
+  "出力処理中です": {
+    "en": "Export in progress",
+    "es": "Exportación en curso",
+    "pt_BR": "Exportação em andamento",
+    "ru": "Выполняется экспорт",
+    "zh_CN": "正在导出"
+  },
+  "出力前に確認": {
+    "en": "Review before export",
+    "es": "Revisar antes de exportar",
+    "pt_BR": "Revisar antes de exportar",
+    "ru": "Проверить перед экспортом",
+    "zh_CN": "导出前确认"
+  },
+  "出力失敗: ": {
+    "en": "Export failed: ",
+    "es": "Error de exportación: ",
+    "pt_BR": "Falha ao exportar: ",
+    "ru": "Ошибка экспорта: ",
+    "zh_CN": "导出失败："
+  },
+  "出力失敗: %s": {
+    "en": "Export failed: %s",
+    "es": "Error de exportación: %s",
+    "pt_BR": "Falha na exportação: %s",
+    "ru": "Ошибка экспорта: %s",
+    "zh_CN": "导出失败：%s"
+  },
+  "切替領域": {
+    "en": "Trigger regions",
+    "es": "Regiones de cambio",
+    "pt_BR": "Regiões de troca",
+    "ru": "Области переключения",
+    "zh_CN": "切换区域"
+  },
+  "切替領域が変更されました。追従案を作り直してください": {
+    "en": "Regions changed. Rebuild tracking draft.",
+    "es": "Regiones modificadas. Recrea el seguimiento.",
+    "pt_BR": "Regiões alteradas. Recrie o seguimento.",
+    "ru": "Области изменены. Пересоздайте проект слежения.",
+    "zh_CN": "切换区域已更改，请重建跟随方案"
+  },
+  "切替領域で「内側」に変更": {
+    "en": "Set trigger region to Inside",
+    "es": "Cambia región a Dentro",
+    "pt_BR": "Mude região para Dentro",
+    "ru": "Задайте области «Внутри»",
+    "zh_CN": "将切换区域设为“内部”"
+  },
+  "切替領域で作成": {
+    "en": "Create in trigger regions",
+    "es": "Crear en regiones de cambio",
+    "pt_BR": "Criar em regiões de troca",
+    "ru": "Создать в областях переключения",
+    "zh_CN": "在切换区域中创建"
+  },
+  "切替領域を保存": {
+    "en": "Save trigger regions",
+    "es": "Guardar regiones de cambio",
+    "pt_BR": "Salvar regiões de troca",
+    "ru": "Сохранить области переключения",
+    "zh_CN": "保存切换区域"
+  },
+  "切替領域を読み込む": {
+    "en": "Load trigger regions",
+    "es": "Cargar regiones de cambio",
+    "pt_BR": "Carregar regiões de troca",
+    "ru": "Загрузить области переключения",
+    "zh_CN": "加载切换区域"
+  },
+  "切替領域タブで地図の領域を選び、条件を「内側」に変更": {
+    "en": "In Trigger Regions, select map region and set Inside",
+    "es": "En regiones, selecciona y define Dentro",
+    "pt_BR": "Nas regiões, selecione e defina Dentro",
+    "ru": "В областях выберите регион и условие «Внутри»",
+    "zh_CN": "在切换区域中选地图区域并设条件为“内部”"
+  },
+  "切替領域タブで矩形・内側に設定（曲線・入域／退出は非対応）": {
+    "en": "Set rectangle and Inside in Trigger Regions (curves/enter/exit unsupported)",
+    "es": "Define rectángulo y Dentro (curvas/entrada/salida no compatibles)",
+    "pt_BR": "Defina retângulo e Dentro (curvas/entrada/saída sem suporte)",
+    "ru": "Задайте прямоуг. и «Внутри» (кривые/вход/выход не поддерживаются)",
+    "zh_CN": "在切换区域设置矩形、内部（不支持曲线、进入/退出）"
+  },
+  "切替領域タブで矩形・内側を設定": {
+    "en": "Set rectangle and Inside in Trigger Regions",
+    "es": "Define rectángulo y Dentro en regiones",
+    "pt_BR": "Defina retângulo e Dentro nas regiões",
+    "ru": "Задайте прямоуг. и «Внутри» в областях",
+    "zh_CN": "在切换区域设置矩形、内部"
+  },
+  "切替領域タブで静止カットを選び、矩形を作成": {
+    "en": "In Trigger Regions, select static shot and create rectangle",
+    "es": "En regiones, elige plano estático y crea rectángulo",
+    "pt_BR": "Nas regiões, selecione plano estático e crie retângulo",
+    "ru": "В областях выберите статичный план и создайте прямоугольник",
+    "zh_CN": "在切换区域中选静止镜头并创建矩形"
+  },
+  "切替領域案": {
+    "en": "Region draft",
+    "es": "Borrador de región",
+    "pt_BR": "Rascunho de região",
+    "ru": "Черновик зоны",
+    "zh_CN": "区域草稿"
+  },
+  "切替領域案をJSON保存（カット文書・追従設定とは別）": {
+    "en": "Save region draft as JSON (shots and tracking separate)",
+    "es": "Guardar regiones JSON (planos y seguimiento separados)",
+    "pt_BR": "Salvar regiões em JSON (planos e seguimento separados)",
+    "ru": "Сохранить JSON областей (планы и слежение отдельно)",
+    "zh_CN": "保存切换区域草案 JSON（镜头与跟随独立）"
+  },
+  "初回描画を準備中…": {
+    "en": "Preparing first frame…",
+    "es": "Preparando primer fotograma…",
+    "pt_BR": "Preparando primeiro quadro…",
+    "ru": "Подготовка первого кадра…",
+    "zh_CN": "正在准备首帧…"
+  },
+  "判定リセット": {
+    "en": "Reset detection",
+    "es": "Reiniciar detección",
+    "pt_BR": "Resetar detecção",
+    "ru": "Сброс проверки",
+    "zh_CN": "重置检测"
+  },
+  "削除": {
+    "en": "Delete",
+    "es": "Eliminar",
+    "pt_BR": "Excluir",
+    "ru": "Удалить",
+    "zh_CN": "删除"
+  },
+  "前後配置": {
+    "en": "Depth staggered",
+    "es": "En profundidad",
+    "pt_BR": "Em profundidade",
+    "ru": "В глубину",
+    "zh_CN": "前后排列"
+  },
+  "動画保存の方法": {
+    "en": "How to save video",
+    "es": "Cómo guardar vídeo",
+    "pt_BR": "Como salvar vídeo",
+    "ru": "Как сохранить видео",
+    "zh_CN": "视频保存方法"
+  },
+  "動画保存はネイティブ描画環境で利用できます": {
+    "en": "Video saving is available in native rendering environments",
+    "es": "Guardar vídeo está disponible en el entorno de renderizado nativo",
+    "pt_BR": "Salvar vídeo está disponível no ambiente de renderização nativo",
+    "ru": "Сохранение видео доступно в нативной среде рендеринга",
+    "zh_CN": "视频保存仅在原生渲染环境中可用"
+  },
+  "動線": {
+    "en": "Path",
+    "es": "Trayectoria",
+    "pt_BR": "Trajeto",
+    "ru": "Траектория",
+    "zh_CN": "路径"
+  },
+  "動線に対して構図変更不可: ": {
+    "en": "Cannot change composition for a path: ",
+    "es": "No se puede cambiar composición de la trayectoria: ",
+    "pt_BR": "Não é possível alterar composição da trajetória: ",
+    "ru": "Нельзя менять композицию траектории: ",
+    "zh_CN": "无法更改路径构图："
+  },
+  "動線のゲーム適用は未実装。静止出力を拒否しました": {
+    "en": "Gameplay paths are not implemented. Static export rejected.",
+    "es": "Trayectorias en juego no implementadas. Exportación estática rechazada.",
+    "pt_BR": "Trajetórias no jogo não implementadas. Exportação estática rejeitada.",
+    "ru": "Игровые траектории не реализованы. Статичный экспорт отклонён.",
+    "zh_CN": "游戏内路径尚未实现。拒绝静态导出。"
+  },
+  "動線の下書きを適用または取消してから画角を登録": {
+    "en": "Apply or cancel path draft before registering a shot",
+    "es": "Aplica o cancela el borrador antes de registrar el corte",
+    "pt_BR": "Aplique ou cancele o rascunho antes de registrar o corte",
+    "ru": "Примените или отмените черновик пути перед регистрацией кадра",
+    "zh_CN": "应用或取消路径草稿后再登记镜头"
+  },
+  "動線の地上高が不正です": {
+    "en": "Invalid path height above ground",
+    "es": "Altura de trayectoria no válida",
+    "pt_BR": "Altura da trajetória inválida",
+    "ru": "Неверная высота траектории над поверхностью",
+    "zh_CN": "路径离地高度无效"
+  },
+  "動線の点数が不正です": {
+    "en": "Invalid number of path points",
+    "es": "Cantidad de puntos no válida",
+    "pt_BR": "Quantidade de pontos inválida",
+    "ru": "Неверное количество точек траектории",
+    "zh_CN": "路径点数无效"
+  },
+  "動線の片道尺は1〜60秒です": {
+    "en": "One-way path duration must be 1–60 s",
+    "es": "La duración de ida debe ser de 1 a 60 s",
+    "pt_BR": "Duração de ida deve ser de 1 a 60 s",
+    "ru": "Время в одну сторону должно быть 1–60 с",
+    "zh_CN": "路径单程时长须为1–60秒"
+  },
+  "動線ペンOFF：既存カット・キー・人物などの選択": {
+    "en": "Path pen OFF: select existing shots, keys, or characters",
+    "es": "Lápiz desactivado: selecciona planos, claves o personajes existentes",
+    "pt_BR": "Caneta desativada: selecione planos, chaves ou personagens existentes",
+    "ru": "Перо выключено: выбор существующих кадров, ключей или персонажей",
+    "zh_CN": "路径画笔关闭：选择现有镜头、关键帧或人物"
+  },
+  "動線上": {
+    "en": "Along path",
+    "es": "Por la trayectoria",
+    "pt_BR": "Ao longo do trajeto",
+    "ru": "По траектории",
+    "zh_CN": "沿路径"
+  },
+  "動線上は人物の進行位置で画角を決めます。中間キーの時間待機は適用しません": {
+    "en": "Path framing follows character progress. Intermediate key holds do not apply.",
+    "es": "El encuadre depende del avance; no se aplican pausas intermedias.",
+    "pt_BR": "O enquadramento segue o avanço do personagem; pausas intermediárias não se aplicam.",
+    "ru": "Кадр следует прогрессу персонажа; паузы между ключами не действуют.",
+    "zh_CN": "沿路径时按人物进度决定取景，不使用中间关键帧停留时间。"
+  },
+  "動線下書き": {
+    "en": "Path draft",
+    "es": "Borrador de trayectoria",
+    "pt_BR": "Rascunho de trajetória",
+    "ru": "Черновик траектории",
+    "zh_CN": "路径草稿"
+  },
+  "動線下書きを適用または取消": {
+    "en": "Apply or cancel path draft",
+    "es": "Aplicar o cancelar borrador",
+    "pt_BR": "Aplicar ou cancelar rascunho",
+    "ru": "Применить или отменить черновик",
+    "zh_CN": "应用或取消路径草稿"
+  },
+  "動線付きは選択カットの往復再生で確認してください": {
+    "en": "Check animated cuts using selected cut playback",
+    "es": "Comprueba cortes con trayectoria mediante reproducción de ida y vuelta",
+    "pt_BR": "Verifique cortes com trajetória pela reprodução de ida e volta",
+    "ru": "Проверьте кадры с траекторией при воспроизведении туда и обратно",
+    "zh_CN": "带路径镜头请通过所选镜头往返播放检查"
+  },
+  "動線付きカットが必要": {
+    "en": "Shot with motion path required",
+    "es": "Se requiere un plano con trayectoria",
+    "pt_BR": "Plano com trajetória necessário",
+    "ru": "Нужен кадр с траекторией",
+    "zh_CN": "需要带运动轨迹的镜头"
+  },
+  "動線付きカットは動画録画を使用": {
+    "en": "Use video recording for animated cuts",
+    "es": "Usa grabación de vídeo para cortes con trayectoria",
+    "pt_BR": "Use gravação de vídeo para cortes com trajetória",
+    "ru": "Для кадров с траекторией используйте запись видео",
+    "zh_CN": "带路径的镜头请使用视频录制"
+  },
+  "動線付きカットは非対応。静止カットで固定／追従を設定": {
+    "en": "Path shots unsupported; set fixed/follow with static shot",
+    "es": "Trayectoria no compatible; usa plano estático",
+    "pt_BR": "Planos com trajeto não compatíveis; use estático",
+    "ru": "Траектория не поддерживается; задайте статичный план",
+    "zh_CN": "不支持路径镜头；用静止镜头设置固定／跟随"
+  },
+  "動線付きカットは非対応。静止カットを領域に指定": {
+    "en": "Path shots unsupported; assign static shot to region",
+    "es": "Planos con trayectoria no compatibles; usa estático",
+    "pt_BR": "Planos com trajeto não compatíveis; use estático",
+    "ru": "Планы с траекторией не поддерживаются; задайте статичный",
+    "zh_CN": "不支持路径镜头；为区域指定静止镜头"
+  },
+  "動線削除": {
+    "en": "Delete path",
+    "es": "Eliminar trayectoria",
+    "pt_BR": "Excluir trajetória",
+    "ru": "Удалить траекторию",
+    "zh_CN": "删除路径"
+  },
+  "動線座標が不正です": {
+    "en": "Invalid path coordinates",
+    "es": "Coordenadas de trayectoria no válidas",
+    "pt_BR": "Coordenadas da trajetória inválidas",
+    "ru": "Неверные координаты траектории",
+    "zh_CN": "路径坐标无效"
+  },
+  "動線形式が不正です": {
+    "en": "Invalid path format",
+    "es": "Formato de trayectoria no válido",
+    "pt_BR": "Formato de trajetória inválido",
+    "ru": "Неверный формат траектории",
+    "zh_CN": "路径格式无效"
+  },
+  "動線往復 · %.1f / %.1f秒 · FOV %.1f° · 地上高%.1fm%s": {
+    "en": "Round trip · %.1f / %.1f s · FOV %.1f° · Height %.1f m%s",
+    "es": "Ida y vuelta · %.1f / %.1f s · FOV %.1f° · Altura %.1f m%s",
+    "pt_BR": "Ida e volta · %.1f / %.1f s · FOV %.1f° · Altura %.1f m%s",
+    "ru": "Туда-обратно · %.1f / %.1f с · FOV %.1f° · Высота %.1f м%s",
+    "zh_CN": "路径往返 · %.1f / %.1f秒 · FOV %.1f° · 离地高度%.1f米%s"
+  },
+  "動線方式が不正です": {
+    "en": "Invalid path mode",
+    "es": "Modo de trayectoria no válido",
+    "pt_BR": "Modo de trajetória inválido",
+    "ru": "Неверный режим траектории",
+    "zh_CN": "路径模式无效"
+  },
+  "動線確定には画角キーが2件必要です": {
+    "en": "Confirming a path requires 2 camera keys",
+    "es": "Confirmar la trayectoria requiere 2 claves de cámara",
+    "pt_BR": "Confirmar a trajetória requer 2 chaves de câmera",
+    "ru": "Для утверждения траектории нужны 2 ключа камеры",
+    "zh_CN": "确定路径需要2个镜头关键帧"
+  },
+  "動線長は0.1〜100mです": {
+    "en": "Path length must be 0.1–100 m",
+    "es": "La longitud de trayectoria debe ser de 0,1 a 100 m",
+    "pt_BR": "Comprimento da trajetória deve ser de 0,1 a 100 m",
+    "ru": "Длина траектории должна быть 0,1–100 м",
+    "zh_CN": "路径长度须为0.1–100米"
+  },
+  "北向き": {
+    "en": "North",
+    "es": "Norte",
+    "pt_BR": "Norte",
+    "ru": "Север",
+    "zh_CN": "朝北"
+  },
+  "南向き": {
+    "en": "South",
+    "es": "Sur",
+    "pt_BR": "Sul",
+    "ru": "Юг",
+    "zh_CN": "朝南"
+  },
+  "参照カット・注視点が変更されました": {
+    "en": "Referenced shot or focus changed",
+    "es": "Plano o foco de referencia modificado",
+    "pt_BR": "Plano ou foco referenciado alterado",
+    "ru": "Связанный кадр или точка внимания изменены",
+    "zh_CN": "引用镜头或焦点已更改"
+  },
+  "参照先の注視点がありません": {
+    "en": "Referenced focus missing",
+    "es": "Foco referenciado ausente",
+    "pt_BR": "Foco referenciado ausente",
+    "ru": "Связанная точка внимания отсутствует",
+    "zh_CN": "引用焦点不存在"
+  },
+  "取消": {
+    "en": "Cancel",
+    "es": "Cancelar",
+    "pt_BR": "Cancelar",
+    "ru": "Отмена",
+    "zh_CN": "取消"
+  },
+  "右": {
+    "en": "Right",
+    "es": "Derecha",
+    "pt_BR": "Direita",
+    "ru": "Вправо",
+    "zh_CN": "右"
+  },
+  "右寄せ（3/4）": {
+    "en": "Right offset (3/4)",
+    "es": "Derecha (3/4)",
+    "pt_BR": "Direita (3/4)",
+    "ru": "Справа (3/4)",
+    "zh_CN": "右偏置（3/4）"
+  },
+  "同じカット文書・切替領域用の追従JSONを読み込み": {
+    "en": "Load tracking JSON for same shot document and trigger regions",
+    "es": "Cargar JSON del mismo documento y regiones",
+    "pt_BR": "Carregar JSON para o mesmo documento e regiões",
+    "ru": "Загрузить JSON того же документа и областей",
+    "zh_CN": "加载同一镜头文档及切换区域的跟随 JSON"
+  },
+  "同じカット文書用の切替領域JSONを読み込み": {
+    "en": "Load trigger JSON for same shot document",
+    "es": "Cargar JSON de regiones del mismo documento",
+    "pt_BR": "Carregar JSON de regiões do mesmo documento",
+    "ru": "Загрузить JSON областей того же документа",
+    "zh_CN": "加载同一镜头文档的切换区域 JSON"
+  },
+  "同一注視点の画角のみ登録できます": {
+    "en": "Only shots with the same focus point can be registered",
+    "es": "Solo se pueden registrar planos con el mismo foco",
+    "pt_BR": "Só é possível registrar planos com o mesmo foco",
+    "ru": "Можно регистрировать только кадры с общей точкой взгляда",
+    "zh_CN": "仅能注册同一焦点的镜头"
+  },
+  "固定": {
+    "en": "Fixed",
+    "es": "Fija",
+    "pt_BR": "Fixa",
+    "ru": "Фикс.",
+    "zh_CN": "固定"
+  },
+  "固定/人物相対追従・矩形領域だけを実マップで検証し、別フォルダーへ出力します。編集用JSONの保存とは別です。元ゲームは変更しません。": {
+    "en": "Validate fixed/character-relative cameras and rectangular regions on actual map, then export to a separate folder. Editing JSON is separate. Original game is unchanged.",
+    "es": "Validar cámaras fijas/relativas y regiones rectangulares en mapa real; exportar a otra carpeta. JSON aparte. No se modifica el juego.",
+    "pt_BR": "Validar câmeras fixas/relativas ao personagem e regiões retangulares no mapa real; exportar em outra pasta. JSON separado. Jogo original intacto.",
+    "ru": "Проверить фиксированные/относительные камеры и прямоугольные области на карте; экспорт отдельно от JSON. Игра не меняется.",
+    "zh_CN": "在实际地图验证固定/相对人物跟随及矩形区域后导出至独立文件夹。编辑 JSON 单独保存，不修改原游戏。"
+  },
+  "固定位置から指定構図を作れません": {
+    "en": "Framing unavailable from fixed position",
+    "es": "Encuadre imposible desde la posición fija",
+    "pt_BR": "Enquadramento impossível na posição fixa",
+    "ru": "Композиция недоступна из фиксированной позиции",
+    "zh_CN": "固定位置无法实现指定构图"
+  },
+  "固定解除": {
+    "en": "Unlock",
+    "es": "Desbloquear",
+    "pt_BR": "Desbloquear",
+    "ru": "Разблок.",
+    "zh_CN": "解锁"
+  },
+  "固定／追従": {
+    "en": "Fixed / Follow",
+    "es": "Fija / Seguir",
+    "pt_BR": "Fixa / Seguir",
+    "ru": "Фиксация / Слежение",
+    "zh_CN": "固定／跟随"
+  },
+  "地図で焦点指定 → 候補選択 → 画角登録して領域へ": {
+    "en": "Set focus on map → select candidate → register shot",
+    "es": "Define foco → selecciona opción → registra corte",
+    "pt_BR": "Defina foco → selecione opção → registre corte",
+    "ru": "Фокус на карте → выбрать вариант → зарегистрировать",
+    "zh_CN": "地图设焦点 → 选择候选 → 登记镜头"
+  },
+  "地図で配置・移動": {
+    "en": "Place/move on map",
+    "es": "Colocar/mover en mapa",
+    "pt_BR": "Posicionar/mover no mapa",
+    "ru": "Разместить/двигать на карте",
+    "zh_CN": "在地图放置／移动"
+  },
+  "地図で領域をクリック。重なりは再クリック": {
+    "en": "Click region; click again to cycle overlaps",
+    "es": "Pulsa región; repite para solapadas",
+    "pt_BR": "Clique na região; repita para sobrepostas",
+    "ru": "Нажмите область; повторно — для перекрытий",
+    "zh_CN": "点击区域；重复点击切换重叠区域"
+  },
+  "地図で領域を選択 → 固定／追従を設定": {
+    "en": "Select region → set fixed/follow",
+    "es": "Selecciona región → fijo/seguir",
+    "pt_BR": "Selecione região → fixo/seguir",
+    "ru": "Выберите область → фикс./слежение",
+    "zh_CN": "选择地图区域 → 设置固定／跟随"
+  },
+  "地図の領域をクリック。重なりは繰返しクリックで選択": {
+    "en": "Click a map region; repeat to cycle overlaps",
+    "es": "Pulsa región; repite para elegir solapadas",
+    "pt_BR": "Clique na região; repita para selecionar sobrepostas",
+    "ru": "Нажмите область; повторно — для перекрытий",
+    "zh_CN": "点击地图区域；重复点击选择重叠区域"
+  },
+  "地図の領域をクリックするか、一覧から選択": {
+    "en": "Click a region on the map or select it from the list",
+    "es": "Pulsa una región del mapa o selecciónala en la lista",
+    "pt_BR": "Clique na região no mapa ou selecione na lista",
+    "ru": "Выберите область на карте или в списке",
+    "zh_CN": "点击地图区域或从列表选择"
+  },
+  "地図をクリックして人物を配置（ドラッグで視線方向）": {
+    "en": "Click map to place person (drag to aim)",
+    "es": "Haz clic en mapa para colocar persona (arrastra para orientar)",
+    "pt_BR": "Clique no mapa para posicionar pessoa (arraste para orientar)",
+    "ru": "Щёлкните по карте для размещения (перетащите для направления)",
+    "zh_CN": "点击地图放置人物（拖动设置朝向）"
+  },
+  "地図クリック": {
+    "en": "Click map",
+    "es": "Clic en mapa",
+    "pt_BR": "Clique no mapa",
+    "ru": "Щелчок по карте",
+    "zh_CN": "点击地图"
+  },
+  "地図クリック：追加／ドラッグ：移動": {
+    "en": "Click map: add / drag: move",
+    "es": "Clic en mapa: añadir / arrastrar: mover",
+    "pt_BR": "Clique no mapa: adicionar / arraste: mover",
+    "ru": "Щелчок: добавить / перетаскивание: переместить",
+    "zh_CN": "点击地图：添加／拖动：移动"
+  },
+  "地面の交点が画角の背後または範囲外です": {
+    "en": "Ground intersection is behind the camera or outside its range",
+    "es": "La intersección con el suelo está detrás de la cámara o fuera del alcance",
+    "pt_BR": "Interseção com o terreno atrás da câmera ou fora do alcance",
+    "ru": "Точка пересечения с поверхностью за камерой или вне диапазона",
+    "zh_CN": "地面交点位于相机后方或超出范围"
+  },
+  "地面高追従": {
+    "en": "Follow terrain height",
+    "es": "Seguir altura del terreno",
+    "pt_BR": "Seguir altura do terreno",
+    "ru": "Следовать высоте поверхности",
+    "zh_CN": "跟随地面高度"
+  },
+  "地面高追従・段差%.2fm抑制": {
+    "en": "Follow terrain · damp steps at %.2f m",
+    "es": "Seguir terreno · atenuar desniveles de %.2f m",
+    "pt_BR": "Seguir terreno · atenuar desníveis de %.2f m",
+    "ru": "Следовать рельефу · сгладить перепады %.2f м",
+    "zh_CN": "跟随地面 · 抑制%.2f米高差"
+  },
+  "地面高追従・段差抑制の指定が不正です": {
+    "en": "Invalid terrain-following or step-damping setting",
+    "es": "Ajuste de terreno o atenuación no válido",
+    "pt_BR": "Configuração de terreno ou atenuação inválida",
+    "ru": "Неверная настройка следования рельефу или сглаживания",
+    "zh_CN": "地面跟随或高差抑制设置无效"
+  },
+  "地面高追従＋微小段差補間": {
+    "en": "Follow terrain + small-step interpolation",
+    "es": "Seguir terreno + interpolar pequeños desniveles",
+    "pt_BR": "Seguir terreno + interpolar pequenos desníveis",
+    "ru": "Следовать рельефу + интерполировать малые перепады",
+    "zh_CN": "跟随地面＋微小高差插值"
+  },
+  "基準": {
+    "en": "Anchor",
+    "es": "Ancla",
+    "pt_BR": "Âncora",
+    "ru": "Опора",
+    "zh_CN": "基准"
+  },
+  "基準人物位置を領域内で指定": {
+    "en": "Place reference actor inside region",
+    "es": "Sitúa el personaje de referencia dentro de la región",
+    "pt_BR": "Posicione o personagem de referência na região",
+    "ru": "Поместите опорного персонажа в область",
+    "zh_CN": "在区域内指定参考人物位置"
+  },
+  "基準点": {
+    "en": "Anchor",
+    "es": "Ancla",
+    "pt_BR": "Âncora",
+    "ru": "Опора",
+    "zh_CN": "基准点"
+  },
+  "基準点をクリック": {
+    "en": "Click anchor",
+    "es": "Pulsa el ancla",
+    "pt_BR": "Clique na âncora",
+    "ru": "Нажмите опору",
+    "zh_CN": "点击基准点"
+  },
+  "基準点を地図で指定 → 設定": {
+    "en": "Set anchor on map → Apply",
+    "es": "Define ancla en mapa → Aplicar",
+    "pt_BR": "Defina âncora no mapa → Aplicar",
+    "ru": "Укажите опору на карте → Применить",
+    "zh_CN": "在地图指定基准点 → 应用"
+  },
+  "基準点を指定。設定を押してください": {
+    "en": "Anchor set. Press Apply.",
+    "es": "Ancla definida. Pulsa Aplicar.",
+    "pt_BR": "Âncora definida. Pressione Aplicar.",
+    "ru": "Опора задана. Нажмите «Применить».",
+    "zh_CN": "基准点已指定，点击应用。"
+  },
+  "基準点を領域内の地図でクリック → 設定": {
+    "en": "Click anchor inside region → Apply",
+    "es": "Pulsa el ancla en la región → Aplicar",
+    "pt_BR": "Clique na âncora na região → Aplicar",
+    "ru": "Выберите опору в области → Применить",
+    "zh_CN": "点击区域内基准点 → 应用"
+  },
+  "境界が接触・退化": {
+    "en": "Boundary touches or degenerates",
+    "es": "Límite en contacto o degenerado",
+    "pt_BR": "Limite em contato ou degenerado",
+    "ru": "Граница касается себя или вырождается",
+    "zh_CN": "边界接触或退化"
+  },
+  "境界が自己交差": {
+    "en": "Boundary self-intersects",
+    "es": "El límite se cruza consigo mismo",
+    "pt_BR": "Limite se cruza",
+    "ru": "Граница самопересекается",
+    "zh_CN": "边界自相交"
+  },
+  "境界余裕は0〜0.5m": {
+    "en": "Boundary margin: 0–0.5m",
+    "es": "Margen del límite: 0–0,5 m",
+    "pt_BR": "Margem do limite: 0–0,5 m",
+    "ru": "Отступ границы: 0–0,5 м",
+    "zh_CN": "边界余量须为0–0.5m"
+  },
+  "変更の確認": {
+    "en": "Confirm changes",
+    "es": "Confirmar cambios",
+    "pt_BR": "Confirmar alterações",
+    "ru": "Подтвердить изменения",
+    "zh_CN": "确认更改"
+  },
+  "変更可": {
+    "en": "Editable",
+    "es": "Editable",
+    "pt_BR": "Editável",
+    "ru": "Изменяемо",
+    "zh_CN": "可修改"
+  },
+  "大遠景": {
+    "en": "ELS",
+    "es": "GPG",
+    "pt_BR": "PGG",
+    "ru": "Дальний",
+    "zh_CN": "超远景"
+  },
+  "大遠景（ELS）": {
+    "en": "Extreme long shot (ELS)",
+    "es": "Gran plano general (ELS)",
+    "pt_BR": "Plano geral extremo (ELS)",
+    "ru": "Сверхдальний план (ELS)",
+    "zh_CN": "超远景（ELS）"
+  },
+  "奥": {
+    "en": "Away",
+    "es": "Alejarse",
+    "pt_BR": "Afastar",
+    "ru": "Вглубь",
+    "zh_CN": "远处"
+  },
+  "女性": {
+    "en": "Female",
+    "es": "Femenino",
+    "pt_BR": "Feminino",
+    "ru": "Женский",
+    "zh_CN": "女性"
+  },
+  "始点と終点キーは固定です": {
+    "en": "Start and end keys are fixed",
+    "es": "Las claves inicial y final son fijas",
+    "pt_BR": "Chaves inicial e final são fixas",
+    "ru": "Начальный и конечный ключи зафиксированы",
+    "zh_CN": "起始及终点关键帧固定"
+  },
+  "始点・終点には待機を設定できません": {
+    "en": "Start and end keys cannot have holds",
+    "es": "Las claves inicial y final no admiten pausas",
+    "pt_BR": "Chaves inicial e final não podem ter pausas",
+    "ru": "На начальном и конечном ключах паузы недопустимы",
+    "zh_CN": "起始及终点关键帧不能设置停留"
+  },
+  "始点・終点キーは固定です": {
+    "en": "Start and end keys are fixed",
+    "es": "Las claves inicial y final son fijas",
+    "pt_BR": "Chaves inicial e final são fixas",
+    "ru": "Начальный и конечный ключи зафиксированы",
+    "zh_CN": "起始及终点关键帧固定"
+  },
+  "実キャラ": {
+    "en": "Game character",
+    "es": "Personaje del juego",
+    "pt_BR": "Personagem do jogo",
+    "ru": "Игровой персонаж",
+    "zh_CN": "游戏角色"
+  },
+  "実キャラクター": {
+    "en": "Game character",
+    "es": "Personaje del juego",
+    "pt_BR": "Personagem do jogo",
+    "ru": "Игровой персонаж",
+    "zh_CN": "游戏角色"
+  },
+  "実キャラクターアダプタ未登録": {
+    "en": "Character adapter not installed",
+    "es": "Adaptador de personajes no instalado",
+    "pt_BR": "Adaptador de personagens não instalado",
+    "ru": "Адаптер персонажей не установлен",
+    "zh_CN": "未安装实际角色适配器"
+  },
+  "実ゲームの時刻・天候プリセット（即時切替）。サムネイルは取得時の静止画": {
+    "en": "In-game time and weather presets (instant). Thumbnails are still images.",
+    "es": "Hora y clima del juego (cambio inmediato). Miniaturas estáticas.",
+    "pt_BR": "Hora e clima do jogo (troca imediata). Miniaturas são imagens estáticas.",
+    "ru": "Время и погода игры (мгновенно). Миниатюры статичны.",
+    "zh_CN": "游戏时间与天气预设（即时切换）。缩略图为静态图。"
+  },
+  "実ゲームの波・泡・濡れ砂・海と空を再生。OFFは現在の演出を一時停止（地形判定は不変）": {
+    "en": "Play waves, foam, wet sand, sea and sky. OFF pauses effects; geometry checks stay unchanged.",
+    "es": "Reproduce olas, espuma, arena mojada, mar y cielo. OFF pausa los efectos; la geometría no cambia.",
+    "pt_BR": "Reproduz ondas, espuma, areia molhada, mar e céu. Desligar pausa os efeitos; a geometria não muda.",
+    "ru": "Волны, пена, мокрый песок, море и небо. Выключение ставит эффекты на паузу; геометрия неизменна.",
+    "zh_CN": "播放波浪、泡沫、湿沙、海与天空。关闭将暂停效果；地形检测不变。"
+  },
+  "実マップの遮蔽形状を準備中… %d / %d": {
+    "en": "Preparing map occlusion… %d / %d",
+    "es": "Preparando oclusión… %d / %d",
+    "pt_BR": "Preparando oclusão… %d / %d",
+    "ru": "Подготовка перекрытий… %d / %d",
+    "zh_CN": "正在准备地图遮挡… %d / %d"
+  },
+  "実マップを読み込んでいます…": {
+    "en": "Loading map…",
+    "es": "Cargando mapa…",
+    "pt_BR": "Carregando mapa…",
+    "ru": "Загрузка карты…",
+    "zh_CN": "正在加载地图…"
+  },
+  "実マップ検査合格、Lean検証中…": {
+    "en": "Map check passed; validating in Lean…",
+    "es": "Mapa comprobado; validando en Lean…",
+    "pt_BR": "Verificação do mapa aprovada; validando no Lean…",
+    "ru": "Проверка карты пройдена; проверка Lean…",
+    "zh_CN": "实际地图检查通过，正在 Lean 验证…"
+  },
+  "実マップ版が不一致": {
+    "en": "Map revision mismatch",
+    "es": "Versión del mapa no coincide",
+    "pt_BR": "Versão do mapa divergente",
+    "ru": "Версия карты не совпадает",
+    "zh_CN": "实际地图版本不一致"
+  },
+  "実線=入域 / 破線=維持 / 緑=階段補間 / 白=初期基準（追従前）": {
+    "en": "Solid=enter / dashed=hold / green=stairs / white=initial reference",
+    "es": "Continua=entrada / discontinua=mantener / verde=escalera / blanca=referencia inicial",
+    "pt_BR": "Contínua=entrada / tracejada=manter / verde=escada / branca=referência inicial",
+    "ru": "Сплошная=вход / пунктир=удержание / зелёная=ступени / белая=исходная опора",
+    "zh_CN": "实线=进入／虚线=保持／绿=阶梯插值／白=初始基准"
+  },
+  "実表示: 仮人物を選択": {
+    "en": "Game character: select stand-in",
+    "es": "Personaje del juego: selecciona marcador",
+    "pt_BR": "Personagem do jogo: selecione marcador",
+    "ru": "Игровой персонаж: выберите макет",
+    "zh_CN": "游戏角色显示：选择替身"
+  },
+  "対象人物が画面外": {
+    "en": "Subject is offscreen",
+    "es": "Sujeto fuera de cuadro",
+    "pt_BR": "Personagem fora do quadro",
+    "ru": "Персонаж за кадром",
+    "zh_CN": "目标人物在画外"
+  },
+  "対象人物が複数": {
+    "en": "Multiple subjects",
+    "es": "Varios sujetos",
+    "pt_BR": "Vários personagens-alvo",
+    "ru": "Несколько персонажей",
+    "zh_CN": "多个目标人物"
+  },
+  "対象人物なし": {
+    "en": "No subject",
+    "es": "Sin sujeto",
+    "pt_BR": "Sem personagem-alvo",
+    "ru": "Нет персонажа",
+    "zh_CN": "无目标人物"
+  },
+  "尺は0秒より長く600秒以下です": {
+    "en": "Duration must be >0 and ≤600s",
+    "es": "Duración >0 y ≤600 s",
+    "pt_BR": "Duração >0 e ≤600 s",
+    "ru": "Длительность >0 и ≤600 с",
+    "zh_CN": "时长须大于0且不超过600秒"
+  },
+  "尺（秒）": {
+    "en": "Duration (s)",
+    "es": "Duración (s)",
+    "pt_BR": "Duração (s)",
+    "ru": "Длительность (с)",
+    "zh_CN": "时长（秒）"
+  },
+  "左": {
+    "en": "Left",
+    "es": "Izquierda",
+    "pt_BR": "Esquerda",
+    "ru": "Влево",
+    "zh_CN": "左"
+  },
+  "左右": {
+    "en": "Horizontal",
+    "es": "Horizontal",
+    "pt_BR": "Horizontal",
+    "ru": "Горизонталь",
+    "zh_CN": "左右"
+  },
+  "左右°": {
+    "en": "Yaw °",
+    "es": "Giro °",
+    "pt_BR": "Giro °",
+    "ru": "Поворот °",
+    "zh_CN": "水平角 °"
+  },
+  "左右並び": {
+    "en": "Side by side",
+    "es": "Lado a lado",
+    "pt_BR": "Lado a lado",
+    "ru": "Рядом",
+    "zh_CN": "左右并排"
+  },
+  "左右寄せ": {
+    "en": "Off-center",
+    "es": "Descentrado",
+    "pt_BR": "Descentralizado",
+    "ru": "Смещение",
+    "zh_CN": "左右偏置"
+  },
+  "左寄せ（1/4）": {
+    "en": "Left offset (1/4)",
+    "es": "Izquierda (1/4)",
+    "pt_BR": "Esquerda (1/4)",
+    "ru": "Слева (1/4)",
+    "zh_CN": "左偏置（1/4）"
+  },
+  "座標・画角が不正です": {
+    "en": "Invalid coordinates or FOV",
+    "es": "Coordenadas o FOV no válidos",
+    "pt_BR": "Coordenadas ou FOV inválidos",
+    "ru": "Недопустимые координаты или угол обзора",
+    "zh_CN": "坐标或视场角无效"
+  },
+  "往復再生": {
+    "en": "Play round trip",
+    "es": "Reproducir ida y vuelta",
+    "pt_BR": "Reproduzir ida e volta",
+    "ru": "Воспроизвести туда и обратно",
+    "zh_CN": "往返播放"
+  },
+  "待機時間は0〜5秒": {
+    "en": "Wait time: 0–5s",
+    "es": "Espera: 0–5 s",
+    "pt_BR": "Espera: 0–5 s",
+    "ru": "Ожидание: 0–5 с",
+    "zh_CN": "等待时间须为0–5秒"
+  },
+  "待機秒": {
+    "en": "Delay (s)",
+    "es": "Espera (s)",
+    "pt_BR": "Espera (s)",
+    "ru": "Задержка (с)",
+    "zh_CN": "等待秒"
+  },
+  "微小段差": {
+    "en": "Small steps",
+    "es": "Desniveles pequeños",
+    "pt_BR": "Pequenos desníveis",
+    "ru": "Малые перепады",
+    "zh_CN": "微小高差"
+  },
+  "微小段差補間の支持面: ": {
+    "en": "Small-step interpolation surface: ",
+    "es": "Superficie de interpolación de desniveles: ",
+    "pt_BR": "Superfície de interpolação de desníveis: ",
+    "ru": "Опорная поверхность интерполяции перепадов: ",
+    "zh_CN": "微小高差插值支撑面："
+  },
+  "微調整値が不正です": {
+    "en": "Invalid fine adjustment",
+    "es": "Ajuste fino no válido",
+    "pt_BR": "Ajuste fino inválido",
+    "ru": "Недопустимая тонкая настройка",
+    "zh_CN": "微调值无效"
+  },
+  "急角部分の曲線ハンドルが不足しています": {
+    "en": "Missing curve handles at sharp corners",
+    "es": "Faltan controles en ángulos agudos",
+    "pt_BR": "Faltam alças nos cantos agudos",
+    "ru": "Не хватает ручек кривой на острых углах",
+    "zh_CN": "尖角处缺少曲线控制杆"
+  },
+  "手前": {
+    "en": "Toward",
+    "es": "Acercarse",
+    "pt_BR": "Aproximar",
+    "ru": "К себе",
+    "zh_CN": "近处"
+  },
+  "投影矩形の重なり %d組（遮蔽とは別）": {
+    "en": "Projected rectangle overlap: %d pairs (not occlusion)",
+    "es": "Solapamiento proyectado: %d pares (no oclusión)",
+    "pt_BR": "Sobreposição projetada: %d pares (não oclusão)",
+    "ru": "Перекрытие проекций: %d пар (не окклюзия)",
+    "zh_CN": "投影矩形重叠：%d 对（与遮挡不同）"
+  },
+  "投影矩形の重なり: カメラ未選択": {
+    "en": "Projected rectangle overlap: no camera selected",
+    "es": "Solapamiento de rectángulos proyectados: sin cámara",
+    "pt_BR": "Sobreposição projetada: nenhuma câmera selecionada",
+    "ru": "Перекрытие проекций: камера не выбрана",
+    "zh_CN": "投影矩形重叠：未选择摄像机"
+  },
+  "拡大（ホイール上と同じ、中央を基準）": {
+    "en": "Zoom in (scroll up, centered)",
+    "es": "Ampliar (rueda hacia arriba, centrado)",
+    "pt_BR": "Ampliar (rolar para cima, pelo centro)",
+    "ru": "Приблизить (колесо вверх, относительно центра)",
+    "zh_CN": "放大（同向上滚动，基于中心）"
+  },
+  "採用カットを選び、ペンでドラッグ": {
+    "en": "Select an adopted shot, then drag with the pen",
+    "es": "Selecciona un plano adoptado y arrastra con el lápiz",
+    "pt_BR": "Selecione um plano adotado e arraste com a caneta",
+    "ru": "Выберите принятый кадр и проведите пером",
+    "zh_CN": "选择已采用的镜头，再用画笔拖动"
+  },
+  "描画なし検証ではクリップボードを変更しません": {
+    "en": "Clipboard unchanged in headless verification",
+    "es": "La verificación headless no cambia el portapapeles",
+    "pt_BR": "A verificação headless não altera a área de transferência",
+    "ru": "Буфер обмена не изменяется при проверке headless",
+    "zh_CN": "无头检查不会修改剪贴板"
+  },
+  "描画不可: headless ドライバー（形状判定のみ利用可能）": {
+    "en": "No rendering: headless driver (geometry checks only)",
+    "es": "Sin renderizado: modo headless (solo geometría)",
+    "pt_BR": "Sem renderização: modo headless (só geometria)",
+    "ru": "Нет рендера: headless (только геометрия)",
+    "zh_CN": "无法渲染：无头模式（仅形状检测）"
+  },
+  "描画取消": {
+    "en": "Cancel drawing",
+    "es": "Cancelar dibujo",
+    "pt_BR": "Cancelar desenho",
+    "ru": "Отменить рисование",
+    "zh_CN": "取消绘制"
+  },
+  "新しいMP4ファイル名を指定してください（上書きしません）": {
+    "en": "Specify a new MP4 filename (no overwrite)",
+    "es": "Especifica un nuevo nombre de MP4 (sin sobrescribir)",
+    "pt_BR": "Informe um novo nome de MP4 (sem sobrescrever)",
+    "ru": "Укажите новое имя MP4 (без перезаписи)",
+    "zh_CN": "请指定新的MP4文件名（不覆盖）"
+  },
+  "新しいカット文書。領域案から設定": {
+    "en": "New shot document. Configure from region drafts.",
+    "es": "Nuevo documento. Configura desde regiones.",
+    "pt_BR": "Novo documento. Configure pelas regiões.",
+    "ru": "Новый документ. Настройте по областям.",
+    "zh_CN": "新镜头文档。从区域草案设置。"
+  },
+  "新規": {
+    "en": "New",
+    "es": "Nuevo",
+    "pt_BR": "Novo",
+    "ru": "Новый",
+    "zh_CN": "新建"
+  },
+  "新規カット文書。関連する切替領域・追従案は閉じます。": {
+    "en": "New cut document. Linked regions and follow drafts will close.",
+    "es": "Nuevo documento. Se cerrarán las regiones y borradores de seguimiento.",
+    "pt_BR": "Novo documento. Regiões e rascunhos de seguimento serão fechados.",
+    "ru": "Новый документ. Связанные зоны и черновики слежения будут закрыты.",
+    "zh_CN": "新建镜头文档。相关区域及跟随草稿将关闭。"
+  },
+  "新規ドキュメントを作成しました": {
+    "en": "New document created",
+    "es": "Nuevo documento creado",
+    "pt_BR": "Novo documento criado",
+    "ru": "Новый документ создан",
+    "zh_CN": "已创建新文档"
+  },
+  "新規・下書き動線の片道移動秒数。確定済みの動線は区間秒数で調整。待機は別。": {
+    "en": "One-way travel time for a new or draft path. Adjust committed paths by segment time. Holds are separate.",
+    "es": "Tiempo de ida de una trayectoria nueva o provisional. Ajusta las confirmadas por tramo. Las pausas van aparte.",
+    "pt_BR": "Tempo de ida de uma trajetória nova ou provisória. Ajuste trajetórias confirmadas por trecho. Pausas são separadas.",
+    "ru": "Время движения в одну сторону для новой или черновой траектории. Для утверждённой пути меняйте время участков. Паузы отдельно.",
+    "zh_CN": "新建或草稿路径的单程移动时间。已确定路径按区间时间调整，停留另计。"
+  },
+  "新規領域": {
+    "en": "New region",
+    "es": "Nueva región",
+    "pt_BR": "Nova região",
+    "ru": "Новая область",
+    "zh_CN": "新建区域"
+  },
+  "方向がゼロです": {
+    "en": "Zero direction",
+    "es": "Dirección nula",
+    "pt_BR": "Direção zero",
+    "ru": "Нулевое направление",
+    "zh_CN": "方向为零"
+  },
+  "既存カメラ": {
+    "en": "Existing cameras",
+    "es": "Cámaras existentes",
+    "pt_BR": "Câmeras existentes",
+    "ru": "Существующие камеры",
+    "zh_CN": "现有摄像机"
+  },
+  "既存カメラの未保存編集案があります。破棄して閉じますか？": {
+    "en": "Unsaved existing-camera edits. Discard and close?",
+    "es": "Cambios de cámaras sin guardar. ¿Descartar y cerrar?",
+    "pt_BR": "Há alterações de câmeras não salvas. Descartar e fechar?",
+    "ru": "Изменения камер не сохранены. Отбросить и закрыть?",
+    "zh_CN": "现有摄像机更改未保存。丢弃并关闭？"
+  },
+  "既存カメラの条件を選択し、変更案をプレビュー": {
+    "en": "Select an existing camera condition to preview changes",
+    "es": "Selecciona una condición para previsualizar cambios",
+    "pt_BR": "Selecione uma condição para pré-visualizar alterações",
+    "ru": "Выберите условие камеры для предпросмотра",
+    "zh_CN": "选择现有摄像机条件，预览更改"
+  },
+  "既存カメラを確認できません": {
+    "en": "Cannot verify existing cameras",
+    "es": "No se pudieron comprobar las cámaras existentes",
+    "pt_BR": "Não foi possível verificar câmeras existentes",
+    "ru": "Не удалось проверить существующие камеры",
+    "zh_CN": "无法确认现有摄像机"
+  },
+  "既存カメラ取込は対象ゲーム専用アダプタが必要です": {
+    "en": "Importing existing cameras requires a game adapter",
+    "es": "Importar cámaras existentes requiere un adaptador del juego",
+    "pt_BR": "Importar câmeras existentes exige adaptador do jogo",
+    "ru": "Импорт существующих камер требует адаптера игры",
+    "zh_CN": "导入现有相机需要专用游戏适配器"
+  },
+  "既存カメラ取込・編集は対象ゲーム専用アダプタが必要です": {
+    "en": "Import/edit existing cameras requires a game adapter",
+    "es": "Importar/editar cámaras existentes requiere adaptador del juego",
+    "pt_BR": "Importar/editar câmeras existentes exige adaptador do jogo",
+    "ru": "Импорт и правка существующих камер требуют адаптера игры",
+    "zh_CN": "导入或编辑现有相机需要专用游戏适配器"
+  },
+  "既存カメラ条件: 作業コピーの版のみ確認済み": {
+    "en": "Existing cameras: only working-copy version verified",
+    "es": "Cámaras existentes: solo se comprobó la copia de trabajo",
+    "pt_BR": "Câmeras existentes: só a cópia de trabalho foi verificada",
+    "ru": "Существующие камеры: проверена только рабочая копия",
+    "zh_CN": "现有摄像机：仅确认工作副本版本"
+  },
+  "既存カメラ条件: 実線=入域、破線=維持": {
+    "en": "Existing cameras: solid=enter, dashed=hold",
+    "es": "Cámaras existentes: continua=entrada, discontinua=mantener",
+    "pt_BR": "Câmeras existentes: contínua=entrada, tracejada=manter",
+    "ru": "Существующие камеры: сплошная=вход, пунктир=удержание",
+    "zh_CN": "现有摄像机：实线=进入，虚线=保持"
+  },
+  "既存カメラ編集": {
+    "en": "Edit existing cameras",
+    "es": "Editar cámaras existentes",
+    "pt_BR": "Editar câmeras existentes",
+    "ru": "Редактировать камеры",
+    "zh_CN": "编辑现有摄像机"
+  },
+  "既存ファイルは上書きしません": {
+    "en": "Existing files will not be overwritten",
+    "es": "No se sobrescriben archivos existentes",
+    "pt_BR": "Arquivos existentes não serão sobrescritos",
+    "ru": "Существующие файлы не перезаписываются",
+    "zh_CN": "不会覆盖现有文件"
+  },
+  "既存注視点": {
+    "en": "Existing target",
+    "es": "Objetivo actual",
+    "pt_BR": "Alvo atual",
+    "ru": "Текущая цель",
+    "zh_CN": "现有目标点"
+  },
+  "景観ショット / ": {
+    "en": "Scenery shot / ",
+    "es": "Plano de paisaje / ",
+    "pt_BR": "Plano de paisagem / ",
+    "ru": "Пейзажный план / ",
+    "zh_CN": "景观镜头 / "
+  },
+  "景観・": {
+    "en": "Scenery · ",
+    "es": "Paisaje · ",
+    "pt_BR": "Paisagem · ",
+    "ru": "Пейзаж · ",
+    "zh_CN": "景观·"
+  },
+  "曲線": {
+    "en": "Curve",
+    "es": "Curva",
+    "pt_BR": "Curva",
+    "ru": "Кривая",
+    "zh_CN": "曲线"
+  },
+  "曲線ハンドルが隣の線分を越えています": {
+    "en": "Curve handle extends beyond adjacent segment",
+    "es": "El control supera el segmento adyacente",
+    "pt_BR": "A alça ultrapassa o segmento adjacente",
+    "ru": "Ручка кривой выходит за соседний отрезок",
+    "zh_CN": "曲线控制杆超出相邻线段"
+  },
+  "曲線ハンドルの位置が不正です": {
+    "en": "Invalid curve handle position",
+    "es": "Posición del control de curva no válida",
+    "pt_BR": "Posição da alça da curva inválida",
+    "ru": "Неверная позиция ручки кривой",
+    "zh_CN": "曲线控制杆位置无效"
+  },
+  "曲線ハンドル調整中（未検査）": {
+    "en": "Adjusting curve handle (not verified)",
+    "es": "Ajustando control de curva (sin verificar)",
+    "pt_BR": "Ajustando alça da curva (não verificado)",
+    "ru": "Настройка ручки кривой (не проверено)",
+    "zh_CN": "正在调整曲线控制杆（未检查）"
+  },
+  "曲線ハンドル調整済み：キーを適用": {
+    "en": "Curve handle adjusted: apply keys",
+    "es": "Control de curva ajustado: aplica las claves",
+    "pt_BR": "Alça da curva ajustada: aplique as chaves",
+    "ru": "Ручка кривой настроена: примените ключи",
+    "zh_CN": "曲线控制杆已调整：应用关键帧"
+  },
+  "曲線ハンドル配列が不正です": {
+    "en": "Invalid curve handle list",
+    "es": "Lista de controles de curva no válida",
+    "pt_BR": "Lista de alças da curva inválida",
+    "ru": "Неверный массив ручек кривой",
+    "zh_CN": "曲线控制杆数组无效"
+  },
+  "曲線不採用: ": {
+    "en": "Curve rejected: ",
+    "es": "Curva rechazada: ",
+    "pt_BR": "Curva rejeitada: ",
+    "ru": "Кривая отклонена: ",
+    "zh_CN": "曲线未采用："
+  },
+  "曲線展開上限を超えています": {
+    "en": "Curve subdivision limit exceeded",
+    "es": "Límite de subdivisión de curva excedido",
+    "pt_BR": "Limite de subdivisão da curva excedido",
+    "ru": "Превышен предел разбиения кривой",
+    "zh_CN": "超过曲线展开上限"
+  },
+  "更新必要": {
+    "en": "Update needed",
+    "es": "Actualizar",
+    "pt_BR": "Atualização necessária",
+    "ru": "Нужно обновить",
+    "zh_CN": "需要更新"
+  },
+  "書出中…": {
+    "en": "Exporting…",
+    "es": "Exportando…",
+    "pt_BR": "Exportando…",
+    "ru": "Экспорт…",
+    "zh_CN": "正在导出…"
+  },
+  "最初の俯瞰位置と倍率へ戻す": {
+    "en": "Reset map position and zoom",
+    "es": "Restaurar posición y zoom del mapa",
+    "pt_BR": "Restaurar posição e zoom do mapa",
+    "ru": "Сбросить положение и масштаб карты",
+    "zh_CN": "恢复初始俯视位置及缩放"
+  },
+  "最後を外す": {
+    "en": "Remove last",
+    "es": "Quitar último",
+    "pt_BR": "Remover último",
+    "ru": "Убрать последний",
+    "zh_CN": "移除最后一个"
+  },
+  "有効 %d": {
+    "en": "Valid %d",
+    "es": "Válidas %d",
+    "pt_BR": "Válidas %d",
+    "ru": "Допустимых %d",
+    "zh_CN": "有效 %d"
+  },
+  "有効 %d / 棄却 %d": {
+    "en": "Valid %d / rejected %d",
+    "es": "Válidos %d / rechazados %d",
+    "pt_BR": "Válidos %d / rejeitados %d",
+    "ru": "Допустимых %d / отклонённых %d",
+    "zh_CN": "有效 %d／已拒绝 %d"
+  },
+  "有効な画角キーを2件以上指定してください": {
+    "en": "Specify at least 2 valid camera keys",
+    "es": "Especifica al menos 2 claves válidas",
+    "pt_BR": "Defina pelo menos 2 chaves válidas",
+    "ru": "Задайте не менее 2 действительных ключей",
+    "zh_CN": "请指定至少2个有效镜头关键帧"
+  },
+  "有効な録画フレームを保存できません": {
+    "en": "Cannot save valid recorded frames",
+    "es": "No se pueden guardar fotogramas válidos",
+    "pt_BR": "Não é possível salvar quadros válidos",
+    "ru": "Не удалось сохранить допустимые кадры записи",
+    "zh_CN": "无法保存有效录制帧"
+  },
+  "未保存の切替領域・追従案があります。他の未保存編集も含めて破棄し、閉じますか？": {
+    "en": "Unsaved regions/follow drafts. Discard all unsaved edits and close?",
+    "es": "Regiones/seguimiento sin guardar. ¿Descartar todo y cerrar?",
+    "pt_BR": "Regiões/seguimento não salvos. Descartar todas as alterações e fechar?",
+    "ru": "Зоны/слежение не сохранены. Отбросить все изменения и закрыть?",
+    "zh_CN": "区域／跟随草稿未保存。丢弃所有未保存更改并关闭？"
+  },
+  "未保存の変更を破棄して続けますか？": {
+    "en": "Discard unsaved changes and continue?",
+    "es": "¿Descartar cambios sin guardar y continuar?",
+    "pt_BR": "Descartar alterações não salvas e continuar?",
+    "ru": "Отбросить несохранённые изменения и продолжить?",
+    "zh_CN": "丢弃未保存更改并继续？"
+  },
+  "未保存の追従案を破棄しますか？": {
+    "en": "Discard unsaved tracking draft?",
+    "es": "¿Descartar borrador sin guardar?",
+    "pt_BR": "Descartar rascunho não salvo?",
+    "ru": "Отменить несохранённый черновик?",
+    "zh_CN": "放弃未保存的跟随草案？"
+  },
+  "未保存の領域案を破棄して読込みますか？": {
+    "en": "Discard unsaved region draft and load?",
+    "es": "¿Descartar borrador sin guardar y cargar?",
+    "pt_BR": "Descartar rascunho não salvo e carregar?",
+    "ru": "Отменить несохранённый черновик и загрузить?",
+    "zh_CN": "放弃未保存的区域草案并加载？"
+  },
+  "未定義カット: ": {
+    "en": "Undefined shot: ",
+    "es": "Plano no definido: ",
+    "pt_BR": "Plano não definido: ",
+    "ru": "Неопределённый кадр: ",
+    "zh_CN": "未定义镜头："
+  },
+  "未対応": {
+    "en": "Unavailable",
+    "es": "No disponible",
+    "pt_BR": "Indisponível",
+    "ru": "Недоступно",
+    "zh_CN": "未支持"
+  },
+  "未接続": {
+    "en": "Disconnected",
+    "es": "Sin conexión",
+    "pt_BR": "Desconectado",
+    "ru": "Не подключено",
+    "zh_CN": "未连接"
+  },
+  "未知の条件": {
+    "en": "Unknown condition",
+    "es": "Condición desconocida",
+    "pt_BR": "Condição desconhecida",
+    "ru": "Неизвестное условие",
+    "zh_CN": "未知条件"
+  },
+  "未知の領域形状": {
+    "en": "Unknown region shape",
+    "es": "Forma de región desconocida",
+    "pt_BR": "Forma de região desconhecida",
+    "ru": "Неизвестная форма области",
+    "zh_CN": "未知区域形状"
+  },
+  "未確定の設定があります。設定または取消": {
+    "en": "Pending settings: apply or cancel",
+    "es": "Ajustes pendientes: aplicar o cancelar",
+    "pt_BR": "Ajustes pendentes: aplicar ou cancelar",
+    "ru": "Настройки не подтверждены: применить или отменить",
+    "zh_CN": "有未确认设置：应用或取消"
+  },
+  "未確定の設定を設定または取消": {
+    "en": "Apply or cancel pending settings",
+    "es": "Aplicar o cancelar ajustes pendientes",
+    "pt_BR": "Aplicar ou cancelar ajustes pendentes",
+    "ru": "Применить или отменить настройки",
+    "zh_CN": "应用或取消未确认设置"
+  },
+  "未確定の追従設定を設定または取消": {
+    "en": "Apply or cancel pending tracking settings",
+    "es": "Aplicar o cancelar seguimiento pendiente",
+    "pt_BR": "Aplicar ou cancelar seguimento pendente",
+    "ru": "Применить или отменить настройки слежения",
+    "zh_CN": "应用或取消未确认跟随设置"
+  },
+  "未確定入力だけを取り消し、保存済みの設定に戻す": {
+    "en": "Discard pending input only and restore saved settings",
+    "es": "Descartar solo entrada pendiente y restaurar ajustes guardados",
+    "pt_BR": "Descartar só entrada pendente e restaurar configurações",
+    "ru": "Отменить только ввод и восстановить настройки",
+    "zh_CN": "仅取消未确认输入，恢复已保存设置"
+  },
+  "未設定": {
+    "en": "Unset",
+    "es": "Sin definir",
+    "pt_BR": "Não definido",
+    "ru": "Не задано",
+    "zh_CN": "未设置"
+  },
+  "東向き": {
+    "en": "East",
+    "es": "Este",
+    "pt_BR": "Leste",
+    "ru": "Восток",
+    "zh_CN": "朝东"
+  },
+  "案を保存": {
+    "en": "Save draft",
+    "es": "Guardar borrador",
+    "pt_BR": "Salvar rascunho",
+    "ru": "Сохранить черновик",
+    "zh_CN": "保存草案"
+  },
+  "案を読込": {
+    "en": "Load draft",
+    "es": "Cargar borrador",
+    "pt_BR": "Carregar rascunho",
+    "ru": "Загрузить черновик",
+    "zh_CN": "加载草案"
+  },
+  "案初期化": {
+    "en": "Reset draft",
+    "es": "Reiniciar borrador",
+    "pt_BR": "Reiniciar rascunho",
+    "ru": "Сброс черновика",
+    "zh_CN": "重置草案"
+  },
+  "棄却": {
+    "en": "Rejected",
+    "es": "Rechazado",
+    "pt_BR": "Rejeitado",
+    "ru": "Отклонено",
+    "zh_CN": "已拒绝"
+  },
+  "棄却: ": {
+    "en": "Rejected: ",
+    "es": "Rechazado: ",
+    "pt_BR": "Rejeitado: ",
+    "ru": "Отклонено: ",
+    "zh_CN": "已拒绝："
+  },
+  "棄却された候補です": {
+    "en": "Rejected candidate",
+    "es": "Opción rechazada",
+    "pt_BR": "Opção rejeitada",
+    "ru": "Отклонённый вариант",
+    "zh_CN": "已拒绝候选"
+  },
+  "棄却も表示": {
+    "en": "Show rejected",
+    "es": "Ver rechazados",
+    "pt_BR": "Ver rejeitados",
+    "ru": "Отклонённые",
+    "zh_CN": "显示拒绝项"
+  },
+  "構図": {
+    "en": "Frame",
+    "es": "Encuadre",
+    "pt_BR": "Enquadrar",
+    "ru": "Кадр",
+    "zh_CN": "构图"
+  },
+  "構図 ▾": {
+    "en": "Framing ▾",
+    "es": "Encuadre ▾",
+    "pt_BR": "Enquadrar ▾",
+    "ru": "Кадр ▾",
+    "zh_CN": "构图 ▾"
+  },
+  "構図が未定義です": {
+    "en": "Composition undefined",
+    "es": "Composición sin definir",
+    "pt_BR": "Composição indefinida",
+    "ru": "Композиция не определена",
+    "zh_CN": "构图未定义"
+  },
+  "構図を図で選択": {
+    "en": "Choose framing visually",
+    "es": "Elegir encuadre visualmente",
+    "pt_BR": "Selecionar enquadramento visualmente",
+    "ru": "Выбрать композицию на схеме",
+    "zh_CN": "图示选择构图"
+  },
+  "構図プリセットの識別子が不正です": {
+    "en": "Invalid framing preset ID",
+    "es": "ID de ajuste de encuadre no válido",
+    "pt_BR": "ID de predefinição de enquadramento inválido",
+    "ru": "Недопустимый ID пресета композиции",
+    "zh_CN": "构图预设标识符无效"
+  },
+  "構図未定義": {
+    "en": "Undefined composition",
+    "es": "Composición sin definir",
+    "pt_BR": "Composição indefinida",
+    "ru": "Композиция не определена",
+    "zh_CN": "未定义构图"
+  },
+  "次の下書き片道 %.1f秒（移動）": {
+    "en": "Next draft: %.1f s one-way travel",
+    "es": "Próximo borrador: %.1f s de ida",
+    "pt_BR": "Próximo rascunho: %.1f s de ida",
+    "ru": "Следующий черновик: %.1f с в одну сторону",
+    "zh_CN": "下一个草稿：单程移动%.1f秒"
+  },
+  "次の画角キー：": {
+    "en": "Next camera key:",
+    "es": "Siguiente clave de cámara:",
+    "pt_BR": "Próxima chave de câmera:",
+    "ru": "Следующий ключ камеры:",
+    "zh_CN": "下一个镜头关键帧："
+  },
+  "段差抑制の支持面: ": {
+    "en": "Step damping surface: ",
+    "es": "Superficie de atenuación de desniveles: ",
+    "pt_BR": "Superfície de atenuação de desníveis: ",
+    "ru": "Опорная поверхность сглаживания перепадов: ",
+    "zh_CN": "高差抑制支撑面："
+  },
+  "水平": {
+    "en": "Level",
+    "es": "Horizontal",
+    "pt_BR": "Horizontal",
+    "ru": "Горизонтально",
+    "zh_CN": "水平"
+  },
+  "水平の視線方向を決定できません": {
+    "en": "Cannot determine horizontal gaze",
+    "es": "No se puede determinar la dirección horizontal",
+    "pt_BR": "Não foi possível definir a direção horizontal",
+    "ru": "Нельзя определить горизонтальное направление взгляда",
+    "zh_CN": "无法确定水平视线方向"
+  },
+  "水平線では地面と交差しません": {
+    "en": "Horizontal ray does not intersect the ground",
+    "es": "El rayo horizontal no intersecta el suelo",
+    "pt_BR": "O raio horizontal não intercepta o terreno",
+    "ru": "Горизонтальный луч не пересекает поверхность",
+    "zh_CN": "水平射线不与地面相交"
+  },
+  "注視方向の指定有無が不正です": {
+    "en": "Invalid focus direction flag",
+    "es": "Indicador de dirección del foco no válido",
+    "pt_BR": "Indicador de direção do foco inválido",
+    "ru": "Недопустимый флаг направления взгляда",
+    "zh_CN": "焦点方向指定标志无效"
+  },
+  "注視点": {
+    "en": "Focus",
+    "es": "Foco",
+    "pt_BR": "Foco",
+    "ru": "Фокус",
+    "zh_CN": "注视点"
+  },
+  "注視点IDが空または重複しています": {
+    "en": "Focus ID is empty or duplicated",
+    "es": "ID de foco vacío o duplicado",
+    "pt_BR": "ID de foco vazio ou duplicado",
+    "ru": "ID точки внимания пуст или повторяется",
+    "zh_CN": "焦点ID为空或重复"
+  },
+  "注視点と、この点を参照する%dカットを削除しますか？": {
+    "en": "Delete focus point and %d cuts referencing it?",
+    "es": "¿Eliminar foco y %d cortes que lo referencian?",
+    "pt_BR": "Excluir foco e %d cortes que o referenciam?",
+    "ru": "Удалить точку фокуса и %d связанных кадров?",
+    "zh_CN": "删除注视点及引用它的 %d 个镜头？"
+  },
+  "注視点と、その点を参照するカットを削除しました": {
+    "en": "Focus point and linked cuts deleted",
+    "es": "Foco y cortes vinculados eliminados",
+    "pt_BR": "Foco e cortes vinculados excluídos",
+    "ru": "Фокус и связанные кадры удалены",
+    "zh_CN": "已删除注视点及相关镜头"
+  },
+  "注視点の座標が不正です": {
+    "en": "Invalid focus coordinates",
+    "es": "Coordenadas de foco no válidas",
+    "pt_BR": "Coordenadas do foco inválidas",
+    "ru": "Недопустимые координаты точки внимания",
+    "zh_CN": "焦点坐标无效"
+  },
+  "注視点を実マップで再確認できません: ": {
+    "en": "Cannot revalidate focus on actual map: ",
+    "es": "No se puede revalidar el foco en el mapa: ",
+    "pt_BR": "Não foi possível revalidar o foco no mapa: ",
+    "ru": "Не удалось повторно проверить точку на карте: ",
+    "zh_CN": "无法在实际地图重新验证焦点："
+  },
+  "注視点を指定してください": {
+    "en": "Set a focus point",
+    "es": "Define un punto de enfoque",
+    "pt_BR": "Defina um ponto de foco",
+    "ru": "Укажите точку фокуса",
+    "zh_CN": "请设置注视点"
+  },
+  "注視点モード": {
+    "en": "Focus mode",
+    "es": "Modo de enfoque",
+    "pt_BR": "Modo de foco",
+    "ru": "Режим фокуса",
+    "zh_CN": "注视点模式"
+  },
+  "注視点・カット配列が不正です": {
+    "en": "Invalid focus or shot list",
+    "es": "Lista de focos o planos no válida",
+    "pt_BR": "Lista de focos ou planos inválida",
+    "ru": "Недопустимый список точек или кадров",
+    "zh_CN": "焦点或镜头数组无效"
+  },
+  "浮上": {
+    "en": "Elevation",
+    "es": "Elevación",
+    "pt_BR": "Elevação",
+    "ru": "Подъём",
+    "zh_CN": "悬浮"
+  },
+  "滞在中の領域・カット参照が不正": {
+    "en": "Invalid inside region or shot reference",
+    "es": "Referencia de región interior o plano no válida",
+    "pt_BR": "Referência de região interna ou plano inválida",
+    "ru": "Недопустимая ссылка на область или кадр",
+    "zh_CN": "区域内条件或镜头引用无效"
+  },
+  "点を削除": {
+    "en": "Delete point",
+    "es": "Borrar punto",
+    "pt_BR": "Excluir ponto",
+    "ru": "Удалить",
+    "zh_CN": "删除点"
+  },
+  "点を順に置き、ドラッグで接線。閉じるで確定": {
+    "en": "Place points in order; drag tangents. Close to confirm.",
+    "es": "Coloca puntos en orden; arrastra tangentes. Cierra para confirmar.",
+    "pt_BR": "Insira pontos em ordem; arraste tangentes. Feche para confirmar.",
+    "ru": "Расставьте точки, перетащите касательные. Замкните для подтверждения.",
+    "zh_CN": "依次放置点，拖动切线，以闭合确认。"
+  },
+  "無効または別注視点の画角です": {
+    "en": "Invalid shot or different focus point",
+    "es": "Plano no válido o con otro foco",
+    "pt_BR": "Plano inválido ou com outro foco",
+    "ru": "Недопустимый кадр или другая точка взгляда",
+    "zh_CN": "镜头无效或焦点不同"
+  },
+  "焦点": {
+    "en": "Target",
+    "es": "Objetivo",
+    "pt_BR": "Alvo",
+    "ru": "Цель",
+    "zh_CN": "目标点"
+  },
+  "焦点のみの互換方向は [0, -1] 固定です": {
+    "en": "Focus-only legacy direction must be [0, -1]",
+    "es": "Dirección heredada de solo foco debe ser [0, -1]",
+    "pt_BR": "Direção legada só de foco deve ser [0, -1]",
+    "ru": "Устаревшее направление только фокуса должно быть [0, -1]",
+    "zh_CN": "仅焦点模式的兼容方向固定为 [0, -1]"
+  },
+  "焦点のみ：周囲の4方向から候補を表示します": {
+    "en": "Focus only: candidates from four directions",
+    "es": "Solo enfoque: opciones desde cuatro direcciones",
+    "pt_BR": "Só foco: opções de quatro direções",
+    "ru": "Только фокус: варианты с четырёх сторон",
+    "zh_CN": "仅焦点：显示四个方向的候选"
+  },
+  "焦点・構図": {
+    "en": "Composition",
+    "es": "Encuadre",
+    "pt_BR": "Composição",
+    "ru": "Кадр",
+    "zh_CN": "焦点／构图"
+  },
+  "片道 %.1f秒 / 往復 %.1f秒（区間速度調整・待機含む）": {
+    "en": "One-way %.1f s / Round trip %.1f s (with segment timing and holds)",
+    "es": "Ida %.1f s / ida y vuelta %.1f s (con tramos y pausas)",
+    "pt_BR": "Ida %.1f s / ida e volta %.1f s (com trechos e pausas)",
+    "ru": "В одну сторону %.1f с / туда-обратно %.1f с (с настройками участков и паузами)",
+    "zh_CN": "单程 %.1f秒 / 往返 %.1f秒（含区间调速及停留）"
+  },
+  "片道4.0秒": {
+    "en": "4.0s one-way",
+    "es": "4,0 s por trayecto",
+    "pt_BR": "4,0 s por trecho",
+    "ru": "4,0 с в одну сторону",
+    "zh_CN": "单程4.0秒"
+  },
+  "片道4.5秒": {
+    "en": "4.5s one-way",
+    "es": "4,5 s por trayecto",
+    "pt_BR": "4,5 s por trecho",
+    "ru": "4,5 с в одну сторону",
+    "zh_CN": "单程4.5秒"
+  },
+  "片道・復路で各1回": {
+    "en": "Once in each direction",
+    "es": "Una vez en cada dirección",
+    "pt_BR": "Uma vez em cada direção",
+    "ru": "Один раз в каждую сторону",
+    "zh_CN": "去程和回程各一次"
+  },
+  "片道・復路で各1回（0はなし）": {
+    "en": "Once in each direction (0 = no hold)",
+    "es": "Una vez en cada dirección (0 = sin pausa)",
+    "pt_BR": "Uma vez em cada direção (0 = sem pausa)",
+    "ru": "Один раз в каждую сторону (0 — без паузы)",
+    "zh_CN": "去程和回程各一次（0为无停留）"
+  },
+  "現在のカット文書を閉じます。": {
+    "en": "Close current cut document.",
+    "es": "Cerrar documento actual.",
+    "pt_BR": "Fechar documento atual.",
+    "ru": "Закрыть текущий документ.",
+    "zh_CN": "关闭当前镜头文档。"
+  },
+  "現行ゲームとエディタの参照版が一致しません。再取り込みが必要です。": {
+    "en": "Game and editor references differ. Reimport required.",
+    "es": "El juego y el editor tienen versiones distintas. Reimporta.",
+    "pt_BR": "Jogo e editor têm versões diferentes. Reimporte.",
+    "ru": "Версии игры и редактора различаются. Повторите импорт.",
+    "zh_CN": "游戏与编辑器参考版本不一致。需要重新导入。"
+  },
+  "男性": {
+    "en": "Male",
+    "es": "Masculino",
+    "pt_BR": "Masculino",
+    "ru": "Мужской",
+    "zh_CN": "男性"
+  },
+  "画角": {
+    "en": "Shot",
+    "es": "Corte",
+    "pt_BR": "Corte",
+    "ru": "Кадр",
+    "zh_CN": "镜头"
+  },
+  "画角°": {
+    "en": "FOV °",
+    "es": "Campo °",
+    "pt_BR": "Ângulo °",
+    "ru": "Поле зрения °",
+    "zh_CN": "视场角 °"
+  },
+  "画角から地面への変換不能区間あり：採用しません": {
+    "en": "Path contains segments that cannot project to the ground: rejected",
+    "es": "Hay tramos que no se proyectan en el suelo: rechazado",
+    "pt_BR": "Trechos não podem ser projetados no terreno: rejeitado",
+    "ru": "Есть участки без проекции на поверхность: отклонено",
+    "zh_CN": "部分区间无法从镜头投影到地面：未采用"
+  },
+  "画角は15〜100度です": {
+    "en": "FOV must be 15–100°",
+    "es": "FOV entre 15 y 100°",
+    "pt_BR": "FOV entre 15 e 100°",
+    "ru": "Угол обзора 15–100°",
+    "zh_CN": "视场角须为15–100°"
+  },
+  "画角を登録してから領域を作成": {
+    "en": "Register a shot before creating a region",
+    "es": "Registra plano antes de crear región",
+    "pt_BR": "Registre plano antes de criar região",
+    "ru": "Запишите план перед созданием области",
+    "zh_CN": "登记镜头后创建区域"
+  },
+  "画角を登録しました": {
+    "en": "Shot registered",
+    "es": "Corte registrado",
+    "pt_BR": "Corte registrado",
+    "ru": "Кадр зарегистрирован",
+    "zh_CN": "镜头已登记"
+  },
+  "画角キー": {
+    "en": "Camera keys",
+    "es": "Claves de cámara",
+    "pt_BR": "Chaves de câmera",
+    "ru": "Ключи камеры",
+    "zh_CN": "镜头关键帧"
+  },
+  "画角キー ": {
+    "en": "Camera key ",
+    "es": "Clave de cámara ",
+    "pt_BR": "Chave de câmera ",
+    "ru": "Ключ камеры ",
+    "zh_CN": "镜头关键帧 "
+  },
+  "画角キー %d · FOV %.1f° · 高さ%.2fm": {
+    "en": "Camera key %d · FOV %.1f° · Height %.2f m",
+    "es": "Clave %d · FOV %.1f° · Altura %.2f m",
+    "pt_BR": "Chave %d · FOV %.1f° · Altura %.2f m",
+    "ru": "Ключ %d · FOV %.1f° · Высота %.2f м",
+    "zh_CN": "镜头关键帧 %d · FOV %.1f° · 高度%.2f米"
+  },
+  "画角キー: ": {
+    "en": "Camera key: ",
+    "es": "Clave de cámara: ",
+    "pt_BR": "Chave de câmera: ",
+    "ru": "Ключ камеры: ",
+    "zh_CN": "镜头关键帧："
+  },
+  "画角キーIDが不正です": {
+    "en": "Invalid camera key ID",
+    "es": "ID de clave de cámara no válido",
+    "pt_BR": "ID da chave de câmera inválido",
+    "ru": "Неверный ID ключа камеры",
+    "zh_CN": "镜头关键帧ID无效"
+  },
+  "画角キーの元地面が未確認です": {
+    "en": "Camera key's source terrain is unverified",
+    "es": "Terreno de origen de la clave no verificado",
+    "pt_BR": "Terreno de origem da chave não verificado",
+    "ru": "Исходная поверхность ключа не проверена",
+    "zh_CN": "镜头关键帧的原始地面未确认"
+  },
+  "画角キーの元支持面と高さが一致しません": {
+    "en": "Camera key's height does not match its original support surface",
+    "es": "La altura de la clave no coincide con la superficie original",
+    "pt_BR": "A altura da chave não corresponde à superfície de origem",
+    "ru": "Высота ключа не совпадает с исходной опорной поверхностью",
+    "zh_CN": "镜头关键帧高度与原始支撑面不匹配"
+  },
+  "画角キーの経路支持面: ": {
+    "en": "Camera key path surface: ",
+    "es": "Superficie de la trayectoria de la clave: ",
+    "pt_BR": "Superfície da trajetória da chave: ",
+    "ru": "Опорная поверхность пути ключа: ",
+    "zh_CN": "镜头关键帧路径支撑面："
+  },
+  "画角キーの間隔が不足しています": {
+    "en": "Camera keys are too close together",
+    "es": "Las claves de cámara están demasiado juntas",
+    "pt_BR": "Chaves de câmera estão muito próximas",
+    "ru": "Ключи камеры слишком близко друг к другу",
+    "zh_CN": "镜头关键帧间距不足"
+  },
+  "画角キーは2〜12件です": {
+    "en": "Use 2–12 camera keys",
+    "es": "Usa de 2 a 12 claves de cámara",
+    "pt_BR": "Use de 2 a 12 chaves de câmera",
+    "ru": "Используйте 2–12 ключей камеры",
+    "zh_CN": "镜头关键帧须为2–12个"
+  },
+  "画角キーは最大12件": {
+    "en": "Maximum 12 camera keys",
+    "es": "Máximo de 12 claves de cámara",
+    "pt_BR": "Máximo de 12 chaves de câmera",
+    "ru": "Не более 12 ключей камеры",
+    "zh_CN": "最多12个镜头关键帧"
+  },
+  "画角キー不採用: ": {
+    "en": "Camera key rejected: ",
+    "es": "Clave de cámara rechazada: ",
+    "pt_BR": "Chave de câmera rejeitada: ",
+    "ru": "Ключ камеры отклонён: ",
+    "zh_CN": "镜头关键帧未采用："
+  },
+  "画角キー位置が不正です": {
+    "en": "Invalid camera key position",
+    "es": "Posición de clave no válida",
+    "pt_BR": "Posição da chave inválida",
+    "ru": "Неверная позиция ключа камеры",
+    "zh_CN": "镜头关键帧位置无效"
+  },
+  "画角キー位置だけを保存できません": {
+    "en": "Cannot save camera key positions alone",
+    "es": "No se pueden guardar solo posiciones de claves",
+    "pt_BR": "Não é possível salvar apenas posições das chaves",
+    "ru": "Нельзя сохранить только позиции ключей камеры",
+    "zh_CN": "不能仅保存镜头关键帧位置"
+  },
+  "画角キー位置を検査できません": {
+    "en": "Cannot verify camera key position",
+    "es": "No se puede verificar la posición de la clave",
+    "pt_BR": "Não é possível verificar a posição da chave",
+    "ru": "Невозможно проверить позицию ключа",
+    "zh_CN": "无法检查镜头关键帧位置"
+  },
+  "画角キー位置配列が不正です": {
+    "en": "Invalid camera key position list",
+    "es": "Lista de posiciones de claves no válida",
+    "pt_BR": "Lista de posições de chaves inválida",
+    "ru": "Неверный массив позиций ключей",
+    "zh_CN": "镜头关键帧位置数组无效"
+  },
+  "画角キー座標が不正です": {
+    "en": "Invalid camera key coordinates",
+    "es": "Coordenadas de clave no válidas",
+    "pt_BR": "Coordenadas da chave inválidas",
+    "ru": "Неверные координаты ключа камеры",
+    "zh_CN": "镜头关键帧坐标无效"
+  },
+  "画角キー未成立": {
+    "en": "Invalid shot key",
+    "es": "Clave de corte no válida",
+    "pt_BR": "Chave de corte inválida",
+    "ru": "Недопустимый ключ кадра",
+    "zh_CN": "无效镜头键"
+  },
+  "画角キー構図が不正です": {
+    "en": "Invalid camera key framing",
+    "es": "Encuadre de clave no válido",
+    "pt_BR": "Enquadramento da chave inválido",
+    "ru": "Неверная композиция ключа камеры",
+    "zh_CN": "镜头关键帧构图无效"
+  },
+  "画角キー角度が不正です": {
+    "en": "Invalid camera key angle",
+    "es": "Ángulo de clave de cámara no válido",
+    "pt_BR": "Ângulo da chave de câmera inválido",
+    "ru": "Неверный угол ключа камеры",
+    "zh_CN": "镜头关键帧角度无效"
+  },
+  "画角キー調整不採用: ": {
+    "en": "Camera key adjustment rejected: ",
+    "es": "Ajuste de clave rechazado: ",
+    "pt_BR": "Ajuste de chave rejeitado: ",
+    "ru": "Настройка ключа отклонена: ",
+    "zh_CN": "镜头关键帧调整未采用："
+  },
+  "画角キー間時間が不正です": {
+    "en": "Invalid time between camera keys",
+    "es": "Tiempo entre claves no válido",
+    "pt_BR": "Tempo entre chaves inválido",
+    "ru": "Неверное время между ключами камеры",
+    "zh_CN": "镜头关键帧间时间无效"
+  },
+  "画角キー間時間の合計が一致しません": {
+    "en": "Total camera key interval time does not match",
+    "es": "El tiempo total entre claves no coincide",
+    "pt_BR": "O tempo total entre chaves não corresponde",
+    "ru": "Суммарное время интервалов между ключами не совпадает",
+    "zh_CN": "镜头关键帧间总时间不匹配"
+  },
+  "画角キー間時間は0.1〜60秒です": {
+    "en": "Time between keys must be 0.1–60 s",
+    "es": "El tiempo entre claves debe ser de 0,1 a 60 s",
+    "pt_BR": "Tempo entre chaves deve ser de 0,1 a 60 s",
+    "ru": "Время между ключами должно быть 0,1–60 с",
+    "zh_CN": "镜头关键帧间时间须为0.1–60秒"
+  },
+  "画角キー：左右で経路上の中間位置、上下で高さ ／ クリックで復元": {
+    "en": "Camera key: left/right for path position, up/down for height / click to reset",
+    "es": "Clave de cámara: izquierda/derecha para posición, arriba/abajo para altura / clic para restaurar",
+    "pt_BR": "Chave de câmera: esquerda/direita para posição, cima/baixo para altura / clique para restaurar",
+    "ru": "Ключ камеры: влево/вправо — позиция на пути, вверх/вниз — высота / щелчок для сброса",
+    "zh_CN": "镜头关键帧：左右调整路径位置，上下调整高度 / 点击恢复"
+  },
+  "画角キー：未設定（同一注視点）": {
+    "en": "Camera keys: unset (same focus)",
+    "es": "Claves de cámara: sin definir (mismo foco)",
+    "pt_BR": "Chaves de câmera: não definidas (mesmo foco)",
+    "ru": "Ключи камеры: не заданы (общая точка взгляда)",
+    "zh_CN": "镜头关键帧：未设置（同一焦点）"
+  },
+  "画角ペン": {
+    "en": "View pen",
+    "es": "Lápiz de cámara",
+    "pt_BR": "Caneta da câmera",
+    "ru": "Перо вида",
+    "zh_CN": "镜头画笔"
+  },
+  "画角・構図が範囲外です": {
+    "en": "FOV or framing out of range",
+    "es": "FOV o encuadre fuera de rango",
+    "pt_BR": "FOV ou enquadramento fora do intervalo",
+    "ru": "Угол обзора или композиция вне диапазона",
+    "zh_CN": "视场角或构图超出范围"
+  },
+  "画角不成立": {
+    "en": "Invalid shot",
+    "es": "Plano inválido",
+    "pt_BR": "Plano inválido",
+    "ru": "Недопустимый кадр",
+    "zh_CN": "镜头无效"
+  },
+  "画角動線": {
+    "en": "Camera paths",
+    "es": "Trayectorias",
+    "pt_BR": "Trajetórias",
+    "ru": "Траектории",
+    "zh_CN": "镜头路径"
+  },
+  "画角変更後に追従設定を更新": {
+    "en": "Update tracking after shot changes",
+    "es": "Actualiza seguimiento al cambiar plano",
+    "pt_BR": "Atualize seguimento após mudar plano",
+    "ru": "Обновите слежение после смены плана",
+    "zh_CN": "镜头更改后更新跟随"
+  },
+  "画角未成立": {
+    "en": "Invalid shot",
+    "es": "Plano inválido",
+    "pt_BR": "Plano inválido",
+    "ru": "Кадр недопустим",
+    "zh_CN": "镜头无效"
+  },
+  "画角未登録": {
+    "en": "No shots yet",
+    "es": "Sin planos",
+    "pt_BR": "Sem planos",
+    "ru": "Нет ракурсов",
+    "zh_CN": "尚无机位"
+  },
+  "画角登録済み。矩形を選んで地図をドラッグ": {
+    "en": "Shot registered. Select Rectangle and drag on map.",
+    "es": "Corte registrado. Selecciona Rectángulo y arrastra.",
+    "pt_BR": "Corte registrado. Selecione Retângulo e arraste no mapa.",
+    "ru": "Кадр зарегистрирован. Выберите прямоугольник и перетащите по карте.",
+    "zh_CN": "镜头已登记。选择矩形并在地图上拖动。"
+  },
+  "画角登録済み：矩形を選んで地図をドラッグ": {
+    "en": "Shot registered: select Rectangle and drag on map",
+    "es": "Plano registrado: elige Rectángulo y arrastra en mapa",
+    "pt_BR": "Plano registrado: selecione Retângulo e arraste no mapa",
+    "ru": "План записан: выберите прямоугольник и рисуйте",
+    "zh_CN": "镜头已登记：选择矩形并拖动地图"
+  },
+  "画角登録：地図で焦点を指定 → 候補を選ぶ → 採用": {
+    "en": "Register shot: map focus → candidate → use",
+    "es": "Registrar corte: foco en mapa → opción → usar",
+    "pt_BR": "Registrar corte: foco no mapa → opção → usar",
+    "ru": "Регистрация: фокус на карте → вариант → принять",
+    "zh_CN": "登记镜头：地图焦点 → 候选 → 采用"
+  },
+  "画角選択": {
+    "en": "Select camera shot",
+    "es": "Seleccionar plano",
+    "pt_BR": "Selecionar plano",
+    "ru": "Выбрать кадр",
+    "zh_CN": "选择镜头"
+  },
+  "画角選択 %d/2+": {
+    "en": "Camera shots %d/2+",
+    "es": "Planos %d/2+",
+    "pt_BR": "Planos %d/2+",
+    "ru": "Кадры %d/2+",
+    "zh_CN": "镜头选择 %d/2+"
+  },
+  "画面外": {
+    "en": "Offscreen",
+    "es": "Fuera de cuadro",
+    "pt_BR": "Fora do quadro",
+    "ru": "За кадром",
+    "zh_CN": "画外"
+  },
+  "登録画角": {
+    "en": "Saved shots",
+    "es": "Planos",
+    "pt_BR": "Cortes",
+    "ru": "Кадры",
+    "zh_CN": "已登记镜头"
+  },
+  "登録画角 ": {
+    "en": "Registered shot ",
+    "es": "Plano registrado ",
+    "pt_BR": "Plano registrado ",
+    "ru": "Записанный план ",
+    "zh_CN": "已登记镜头 "
+  },
+  "目線": {
+    "en": "Eye level",
+    "es": "A la altura de los ojos",
+    "pt_BR": "Nível dos olhos",
+    "ru": "Уровень глаз",
+    "zh_CN": "平视"
+  },
+  "矩形": {
+    "en": "Rectangle",
+    "es": "Rectángulo",
+    "pt_BR": "Retângulo",
+    "ru": "Прямоугольник",
+    "zh_CN": "矩形"
+  },
+  "矩形の幅・高さは0.2m以上": {
+    "en": "Rectangle width/height ≥0.2m",
+    "es": "Ancho/alto del rectángulo ≥0,2 m",
+    "pt_BR": "Largura/altura do retângulo ≥0,2 m",
+    "ru": "Ширина/высота прямоугольника ≥0,2 м",
+    "zh_CN": "矩形宽高须≥0.2m"
+  },
+  "矩形の重なり: 未測定（遮蔽とは別）": {
+    "en": "Rectangle overlap: not measured (not occlusion)",
+    "es": "Solapamiento de rectángulos: sin medir (no oclusión)",
+    "pt_BR": "Sobreposição de retângulos: não medida (não oclusão)",
+    "ru": "Перекрытие прямоугольников: не измерено (не окклюзия)",
+    "zh_CN": "矩形重叠：未检测（与遮挡不同）"
+  },
+  "矩形を選び地図をドラッグ → 固定／追従": {
+    "en": "Choose Rectangle, drag on map → Fixed/Follow",
+    "es": "Selecciona Rectángulo, arrastra en mapa → Fija/Seguir",
+    "pt_BR": "Selecione Retângulo, arraste no mapa → Fixa/Seguir",
+    "ru": "Выберите прямоугольник, перетащите по карте → Фиксация/Слежение",
+    "zh_CN": "选择矩形，在地图上拖动 → 固定／跟随"
+  },
+  "矩形ドラッグ": {
+    "en": "Drag rectangle",
+    "es": "Arrastrar rectángulo",
+    "pt_BR": "Arrastar retângulo",
+    "ru": "Рисовать прямоугольник",
+    "zh_CN": "拖动矩形"
+  },
+  "矩形・内側・静止カットを確認": {
+    "en": "Check rectangle, inside, static shot",
+    "es": "Comprueba rectángulo, dentro, plano estático",
+    "pt_BR": "Verifique retângulo, dentro, plano estático",
+    "ru": "Проверьте прямоуг., внутри, статичный план",
+    "zh_CN": "确认矩形、内部、静止镜头"
+  },
+  "矩形・曲線で作成。ゲーム内カメラには「矩形」「内側」を選択": {
+    "en": "Create rectangle/curve. For game cameras use Rectangle and Inside.",
+    "es": "Crea rectángulo/curva. Cámaras del juego: Rectángulo y Dentro.",
+    "pt_BR": "Crie retângulo/curva. Câmera do jogo: Retângulo e Dentro.",
+    "ru": "Создайте прямоуг./кривую. Для игры: «Прямоуг.» и «Внутри».",
+    "zh_CN": "创建矩形／曲线。游戏摄像机选择矩形与内部。"
+  },
+  "矩形座標が不正": {
+    "en": "Invalid rectangle coordinates",
+    "es": "Coordenadas del rectángulo no válidas",
+    "pt_BR": "Coordenadas do retângulo inválidas",
+    "ru": "Недопустимые координаты прямоугольника",
+    "zh_CN": "矩形坐标无效"
+  },
+  "矩形領域の歩行・カメラを実マップで検査中…": {
+    "en": "Checking movement and cameras in rectangular regions on actual map…",
+    "es": "Comprobando movimiento y cámaras en regiones rectangulares…",
+    "pt_BR": "Verificando movimento e câmeras em regiões retangulares…",
+    "ru": "Проверка движения и камер в прямоугольных областях…",
+    "zh_CN": "正在实际地图检查矩形区域的行走与摄像机…"
+  },
+  "破棄": {
+    "en": "Discard",
+    "es": "Descartar",
+    "pt_BR": "Descartar",
+    "ru": "Удалить",
+    "zh_CN": "丢弃"
+  },
+  "確定動線は変更なし": {
+    "en": "Accepted path unchanged",
+    "es": "Trayectoria confirmada sin cambios",
+    "pt_BR": "Trajetória aprovada inalterada",
+    "ru": "Утверждённая траектория без изменений",
+    "zh_CN": "已确认轨迹不变"
+  },
+  "確認済み": {
+    "en": "Verified",
+    "es": "Verificado",
+    "pt_BR": "Verificado",
+    "ru": "Проверено",
+    "zh_CN": "已确认"
+  },
+  "確認済み（headless描画不可）": {
+    "en": "Verified (headless, no rendering)",
+    "es": "Verificado (headless, sin renderizado)",
+    "pt_BR": "Verificado (headless, sem renderização)",
+    "ru": "Проверено (headless, без рендера)",
+    "zh_CN": "已确认（无头模式，无渲染）"
+  },
+  "秒": {
+    "en": "s",
+    "es": "s",
+    "pt_BR": "s",
+    "ru": "с",
+    "zh_CN": "秒"
+  },
+  "移動%.1f＋待機%.1f＝片道%.1f秒 / 往復%.1f秒": {
+    "en": "Travel %.1f + holds %.1f = one-way %.1f s / Round trip %.1f s",
+    "es": "Movimiento %.1f + pausas %.1f = ida %.1f s / ida y vuelta %.1f s",
+    "pt_BR": "Movimento %.1f + pausas %.1f = ida %.1f s / ida e volta %.1f s",
+    "ru": "Движение %.1f + паузы %.1f = в одну сторону %.1f с / туда-обратно %.1f с",
+    "zh_CN": "移动%.1f＋停留%.1f＝单程%.1f秒 / 往返%.1f秒"
+  },
+  "移動が大きすぎます。仮人物を置き直してください": {
+    "en": "Move too large. Reposition actor.",
+    "es": "Movimiento excesivo. Recoloca el personaje.",
+    "pt_BR": "Movimento excessivo. Reposicione o personagem.",
+    "ru": "Слишком большое перемещение. Переместите макет персонажа.",
+    "zh_CN": "移动过大，请重新放置代理人物"
+  },
+  "移動先の地面を確認できません": {
+    "en": "Cannot verify ground at destination",
+    "es": "No se pudo comprobar el suelo",
+    "pt_BR": "Não foi possível verificar o solo",
+    "ru": "Не удалось проверить поверхность",
+    "zh_CN": "无法确认目标地面"
+  },
+  "終点 B を指定": {
+    "en": "Set endpoint B",
+    "es": "Define punto final B",
+    "pt_BR": "Defina ponto final B",
+    "ru": "Укажите конец B",
+    "zh_CN": "指定终点 B"
+  },
+  "経路に未定義の間隙: ": {
+    "en": "Undefined gap in path: ",
+    "es": "Hueco sin definir en ruta: ",
+    "pt_BR": "Lacuna não definida no trajeto: ",
+    "ru": "Неопределённый разрыв маршрута: ",
+    "zh_CN": "路径存在未定义间隙："
+  },
+  "経路は歩行不能: ": {
+    "en": "Path is not walkable: ",
+    "es": "Ruta no transitable: ",
+    "pt_BR": "Trajeto não navegável: ",
+    "ru": "Маршрут непроходим: ",
+    "zh_CN": "路径不可行走："
+  },
+  "経路上の画角キー未成立": {
+    "en": "Camera key cannot be placed on path",
+    "es": "Clave de cámara no válida en la trayectoria",
+    "pt_BR": "Chave de câmera inválida na trajetória",
+    "ru": "Невозможно разместить ключ на траектории",
+    "zh_CN": "路径上的镜头关键帧不成立"
+  },
+  "経路検査数が上限を超過": {
+    "en": "Path check limit exceeded",
+    "es": "Límite de comprobaciones de ruta superado",
+    "pt_BR": "Limite de verificações de trajeto excedido",
+    "ru": "Превышен лимит проверок маршрута",
+    "zh_CN": "路径检查数超出上限"
+  },
+  "経路検査点が上限を超過": {
+    "en": "Path sample limit exceeded",
+    "es": "Límite de muestras de ruta superado",
+    "pt_BR": "Limite de amostras do trajeto excedido",
+    "ru": "Превышен лимит точек проверки маршрута",
+    "zh_CN": "路径检查点超出上限"
+  },
+  "経路画角不成立: ": {
+    "en": "Path shot invalid: ",
+    "es": "Plano de ruta no válido: ",
+    "pt_BR": "Plano inválido no trajeto: ",
+    "ru": "Недопустимый кадр маршрута: ",
+    "zh_CN": "路径镜头无效："
+  },
+  "続行": {
+    "en": "Continue",
+    "es": "Continuar",
+    "pt_BR": "Continuar",
+    "ru": "Продолжить",
+    "zh_CN": "继续"
+  },
+  "編集中 ": {
+    "en": "Editing ",
+    "es": "Editando ",
+    "pt_BR": "Editando ",
+    "ru": "Редактирование ",
+    "zh_CN": "编辑中 "
+  },
+  "縮小（ホイール下と同じ、中央を基準）": {
+    "en": "Zoom out (scroll down, centered)",
+    "es": "Reducir (rueda hacia abajo, centrado)",
+    "pt_BR": "Reduzir (rolar para baixo, pelo centro)",
+    "ru": "Отдалить (колесо вниз, относительно центра)",
+    "zh_CN": "缩小（同向下滚动，基于中心）"
+  },
+  "自由": {
+    "en": "Free",
+    "es": "Libre",
+    "pt_BR": "Livre",
+    "ru": "Свободно",
+    "zh_CN": "自由"
+  },
+  "色影": {
+    "en": "Placeholder",
+    "es": "Marcador",
+    "pt_BR": "Marcador",
+    "ru": "Макет",
+    "zh_CN": "色块替身"
+  },
+  "色影のみ・ゲーム機能未接続": {
+    "en": "Silhouettes only · game not linked",
+    "es": "Siluetas · juego no vinculado",
+    "pt_BR": "Silhuetas · jogo não vinculado",
+    "ru": "Силуэты · без игры",
+    "zh_CN": "仅色影 · 未连接游戏"
+  },
+  "表示言語": {
+    "en": "Language",
+    "es": "Idioma",
+    "pt_BR": "Idioma",
+    "ru": "Язык интерфейса",
+    "zh_CN": "显示语言"
+  },
+  "補正なし": {
+    "en": "No correction",
+    "es": "Sin corrección",
+    "pt_BR": "Sem correção",
+    "ru": "Без коррекции",
+    "zh_CN": "无修正"
+  },
+  "複数位置": {
+    "en": "Multiple positions",
+    "es": "Varias posiciones",
+    "pt_BR": "Várias posições",
+    "ru": "Несколько позиций",
+    "zh_CN": "多位置"
+  },
+  "西向き": {
+    "en": "West",
+    "es": "Oeste",
+    "pt_BR": "Oeste",
+    "ru": "Запад",
+    "zh_CN": "朝西"
+  },
+  "視線": {
+    "en": "Aim",
+    "es": "Mirada",
+    "pt_BR": "Direção",
+    "ru": "Взгляд",
+    "zh_CN": "视线"
+  },
+  "視線方向がゼロです": {
+    "en": "Zero gaze direction",
+    "es": "Dirección de mirada nula",
+    "pt_BR": "Direção de olhar zero",
+    "ru": "Нулевое направление взгляда",
+    "zh_CN": "视线方向为零"
+  },
+  "視線（光軸・下書きキー）": {
+    "en": "View direction (optical axis · draft key)",
+    "es": "Dirección de cámara (eje óptico · clave del borrador)",
+    "pt_BR": "Direção da câmera (eixo óptico · chave do rascunho)",
+    "ru": "Направление взгляда (оптическая ось · ключ черновика)",
+    "zh_CN": "视线（光轴 · 草稿关键帧）"
+  },
+  "視線（光軸・下書き基準構図）": {
+    "en": "View direction (optical axis · draft framing)",
+    "es": "Dirección de cámara (eje óptico · encuadre del borrador)",
+    "pt_BR": "Direção da câmera (eixo óptico · enquadramento do rascunho)",
+    "ru": "Направление взгляда (оптическая ось · композиция черновика)",
+    "zh_CN": "视线（光轴 · 草稿基准构图）"
+  },
+  "視線（光軸）": {
+    "en": "View direction (optical axis)",
+    "es": "Dirección de cámara (eje óptico)",
+    "pt_BR": "Direção da câmera (eixo óptico)",
+    "ru": "Направление взгляда (оптическая ось)",
+    "zh_CN": "视线（光轴）"
+  },
+  "視線（光軸）・進行方向とは別": {
+    "en": "View direction (optical axis), separate from travel direction",
+    "es": "Dirección de cámara (eje óptico), independiente del movimiento",
+    "pt_BR": "Direção da câmera (eixo óptico), independente do movimento",
+    "ru": "Направление взгляда (оптическая ось), отдельно от движения",
+    "zh_CN": "视线（光轴）与移动方向独立"
+  },
+  "解除": {
+    "en": "Clear",
+    "es": "Eliminar",
+    "pt_BR": "Limpar",
+    "ru": "Снять",
+    "zh_CN": "清除"
+  },
+  "設定": {
+    "en": "Apply",
+    "es": "Aplicar",
+    "pt_BR": "Aplicar",
+    "ru": "Применить",
+    "zh_CN": "应用"
+  },
+  "設定完了。別領域を選択／試すで動作確認": {
+    "en": "Applied. Select another region or test.",
+    "es": "Aplicado. Selecciona otra región o prueba.",
+    "pt_BR": "Aplicado. Selecione outra região ou teste.",
+    "ru": "Применено. Выберите область или тестируйте.",
+    "zh_CN": "已应用。选择其他区域或测试。"
+  },
+  "試す": {
+    "en": "Test",
+    "es": "Probar",
+    "pt_BR": "Testar",
+    "ru": "Проверить",
+    "zh_CN": "测试"
+  },
+  "試す：仮人物をドラッグ ／ 別領域の編集は「選択」": {
+    "en": "Test: drag stand-in / Select to edit another region",
+    "es": "Prueba: arrastra personaje / Selecciona otra región",
+    "pt_BR": "Teste: arraste personagem / Selecionar outra região",
+    "ru": "Тест: перетащите манекен / выбрать другую область",
+    "zh_CN": "测试：拖动占位人物／选择可编辑其他区域"
+  },
+  "試用中 ": {
+    "en": "Testing ",
+    "es": "Prueba ",
+    "pt_BR": "Teste ",
+    "ru": "Тест ",
+    "zh_CN": "测试中 "
+  },
+  "試用中：領域外・元のカット": {
+    "en": "Testing: outside region · original shot",
+    "es": "Prueba: fuera · plano original",
+    "pt_BR": "Teste: fora da região · plano original",
+    "ru": "Тест: вне области · исходный план",
+    "zh_CN": "测试中：区域外·原镜头"
+  },
+  "詳細調整": {
+    "en": "Fine tuning",
+    "es": "Ajuste fino",
+    "pt_BR": "Ajuste fino",
+    "ru": "Точная настройка",
+    "zh_CN": "精细调整"
+  },
+  "読込不可": {
+    "en": "Cannot load",
+    "es": "No se puede cargar",
+    "pt_BR": "Falha ao carregar",
+    "ru": "Не удалось загрузить",
+    "zh_CN": "无法加载"
+  },
+  "読込失敗（現在の編集内容は保持）: ": {
+    "en": "Load failed (edits retained): ",
+    "es": "Error al cargar (se conservan cambios): ",
+    "pt_BR": "Falha ao carregar (edições mantidas): ",
+    "ru": "Ошибка загрузки (изменения сохранены): ",
+    "zh_CN": "加载失败（保留当前更改）："
+  },
+  "路地経路座標が不正": {
+    "en": "Invalid alley path coordinates",
+    "es": "Coordenadas de ruta de callejón no válidas",
+    "pt_BR": "Coordenadas do trajeto inválidas",
+    "ru": "Недопустимые координаты маршрута переулка",
+    "zh_CN": "巷道路径坐标无效"
+  },
+  "路地経路形式が不正": {
+    "en": "Invalid alley path format",
+    "es": "Formato de ruta de callejón no válido",
+    "pt_BR": "Formato de trajeto inválido",
+    "ru": "Недопустимый формат маршрута переулка",
+    "zh_CN": "巷道路径格式无效"
+  },
+  "身長": {
+    "en": "Height",
+    "es": "Altura",
+    "pt_BR": "Altura",
+    "ru": "Рост",
+    "zh_CN": "身高"
+  },
+  "身長1/4抑制": {
+    "en": "Quarter-height damping",
+    "es": "Atenuar a 1/4 de la altura",
+    "pt_BR": "Atenuar a 1/4 da altura",
+    "ru": "Сглаживание на 1/4 роста",
+    "zh_CN": "身高1/4抑制"
+  },
+  "身長目安": {
+    "en": "Approx. height",
+    "es": "Altura aproximada",
+    "pt_BR": "Altura aproximada",
+    "ru": "Примерный рост",
+    "zh_CN": "参考身高"
+  },
+  "近すぎる境界点": {
+    "en": "Boundary points too close",
+    "es": "Puntos de límite demasiado próximos",
+    "pt_BR": "Pontos de limite muito próximos",
+    "ru": "Точки границы слишком близко",
+    "zh_CN": "边界点过近"
+  },
+  "近似精度または点数上限を超過": {
+    "en": "Approximation or point limit exceeded",
+    "es": "Límite de aproximación o puntos superado",
+    "pt_BR": "Limite de aproximação ou pontos excedido",
+    "ru": "Превышен предел аппроксимации или точек",
+    "zh_CN": "超出近似精度或点数上限"
+  },
+  "近景": {
+    "en": "Near",
+    "es": "Cerca",
+    "pt_BR": "Perto",
+    "ru": "Близко",
+    "zh_CN": "近景"
+  },
+  "追加で配置を開始": {
+    "en": "Start adding people",
+    "es": "Empezar a añadir personas",
+    "pt_BR": "Começar a adicionar personas",
+    "ru": "Начать добавление персонажей",
+    "zh_CN": "开始添加人物"
+  },
+  "追従": {
+    "en": "Follow",
+    "es": "Seguimiento",
+    "pt_BR": "Seguir",
+    "ru": "Слежение",
+    "zh_CN": "跟随"
+  },
+  "追従 ": {
+    "en": "Follow ",
+    "es": "Seguimiento ",
+    "pt_BR": "Seguir ",
+    "ru": "Слежение ",
+    "zh_CN": "跟随 "
+  },
+  "追従ON時の段差補正。身長1/4は開始キーからの累積差をゆるやかに反映し、終点キーへ厳密に戻します": {
+    "en": "Step correction when terrain following is ON. Quarter-height damping gradually applies cumulative differences from the start key and returns exactly to the end key.",
+    "es": "Corrección de desniveles al seguir el terreno. La opción de 1/4 de altura aplica gradualmente la diferencia acumulada y vuelve exactamente a la clave final.",
+    "pt_BR": "Correção de desníveis ao seguir o terreno. A opção de 1/4 da altura aplica gradualmente a diferença acumulada e retorna exatamente à chave final.",
+    "ru": "Коррекция перепадов при следовании рельефу. Сглаживание на 1/4 роста постепенно учитывает накопленную разницу и точно возвращается к конечному ключу.",
+    "zh_CN": "开启地面跟随后进行高差修正。身高1/4抑制逐渐反映起始关键帧的累积差值，并准确回到终点关键帧。"
+  },
+  "追従は別形式です。追従タブの「ゲーム内カメラ出力」を使用してください": {
+    "en": "Follow uses another format. Use Gameplay camera export in the Follow tab.",
+    "es": "Seguimiento usa otro formato. Usa Exportar cámaras de juego en Seguimiento.",
+    "pt_BR": "Seguimento usa outro formato. Use Exportar câmeras de jogo na aba Seguimento.",
+    "ru": "Слежение имеет другой формат. Используйте экспорт игровых камер во вкладке слежения.",
+    "zh_CN": "跟随使用其他格式。请在跟随标签中使用“游戏摄像机导出”。"
+  },
+  "追従プレビュー（仮人物）": {
+    "en": "Tracking preview (stand-in)",
+    "es": "Vista de seguimiento (provisional)",
+    "pt_BR": "Prévia de seguimento (provisório)",
+    "ru": "Просмотр слежения (манекен)",
+    "zh_CN": "跟随预览（占位人物）"
+  },
+  "追従ルール配列が不正": {
+    "en": "Invalid tracking rules",
+    "es": "Reglas de seguimiento no válidas",
+    "pt_BR": "Regras de seguimento inválidas",
+    "ru": "Недопустимые правила слежения",
+    "zh_CN": "跟随规则数组无效"
+  },
+  "追従位置不成立": {
+    "en": "Invalid tracking position",
+    "es": "Posición de seguimiento no válida",
+    "pt_BR": "Posição de seguimento inválida",
+    "ru": "Недопустимая позиция слежения",
+    "zh_CN": "跟随位置无效"
+  },
+  "追従保存": {
+    "en": "Save tracking",
+    "es": "Guardar seguimiento",
+    "pt_BR": "Salvar seguimento",
+    "ru": "Сохранить слежение",
+    "zh_CN": "保存跟随"
+  },
+  "追従対象なし・元のカット表示": {
+    "en": "No tracking target · original shot",
+    "es": "Sin objetivo · plano original",
+    "pt_BR": "Sem alvo · plano original",
+    "ru": "Нет цели · исходный план",
+    "zh_CN": "无跟随目标·显示原镜头"
+  },
+  "追従方式が不正": {
+    "en": "Invalid tracking mode",
+    "es": "Modo de seguimiento no válido",
+    "pt_BR": "Modo de seguimento inválido",
+    "ru": "Недопустимый режим слежения",
+    "zh_CN": "跟随方式无效"
+  },
+  "追従案": {
+    "en": "Follow draft",
+    "es": "Borrador de seguimiento",
+    "pt_BR": "Rascunho de seguimento",
+    "ru": "Черновик слежения",
+    "zh_CN": "跟随草稿"
+  },
+  "追従案を初期化": {
+    "en": "Reset tracking draft",
+    "es": "Reiniciar borrador de seguimiento",
+    "pt_BR": "Reiniciar rascunho de seguimento",
+    "ru": "Сбросить черновик слежения",
+    "zh_CN": "重置跟随草案"
+  },
+  "追従案・マップ版が不一致": {
+    "en": "Tracking draft/map revision mismatch",
+    "es": "Versión de seguimiento/mapa no coincide",
+    "pt_BR": "Versão do plano de seguimento/mapa divergente",
+    "ru": "Версия проекта слежения/карты не совпадает",
+    "zh_CN": "跟随方案与地图版本不一致"
+  },
+  "追従設定をJSON保存（領域とカット文書は別）": {
+    "en": "Save tracking JSON (regions and shots are separate)",
+    "es": "Guardar JSON de seguimiento (regiones y planos aparte)",
+    "pt_BR": "Salvar JSON de seguimento (regiões e planos separados)",
+    "ru": "Сохранить JSON слежения (области и планы отдельно)",
+    "zh_CN": "保存跟随 JSON（区域与镜头文档独立）"
+  },
+  "追従設定を保存": {
+    "en": "Save tracking settings",
+    "es": "Guardar ajustes de seguimiento",
+    "pt_BR": "Salvar ajustes de seguimento",
+    "ru": "Сохранить настройки слежения",
+    "zh_CN": "保存跟随设置"
+  },
+  "追従設定を解除": {
+    "en": "Clear tracking settings",
+    "es": "Eliminar ajustes de seguimiento",
+    "pt_BR": "Limpar ajustes de seguimento",
+    "ru": "Снять настройки слежения",
+    "zh_CN": "清除跟随设置"
+  },
+  "追従設定を読み込む": {
+    "en": "Load tracking settings",
+    "es": "Cargar ajustes de seguimiento",
+    "pt_BR": "Carregar ajustes de seguimento",
+    "ru": "Загрузить настройки слежения",
+    "zh_CN": "加载跟随设置"
+  },
+  "追従読込": {
+    "en": "Load tracking",
+    "es": "Cargar seguimiento",
+    "pt_BR": "Carregar seguimento",
+    "ru": "Загрузить слежение",
+    "zh_CN": "加载跟随"
+  },
+  "退出": {
+    "en": "Exit",
+    "es": "Salida",
+    "pt_BR": "Saída",
+    "ru": "Выход",
+    "zh_CN": "退出"
+  },
+  "通常速度へ戻す": {
+    "en": "Reset to normal speed",
+    "es": "Volver a velocidad normal",
+    "pt_BR": "Voltar à velocidade normal",
+    "ru": "Вернуть обычную скорость",
+    "zh_CN": "恢复正常速度"
+  },
+  "進行軸 A→B": {
+    "en": "Progress axis A→B",
+    "es": "Eje A→B",
+    "pt_BR": "Eixo A→B",
+    "ru": "Ось A→B",
+    "zh_CN": "进度轴 A→B"
+  },
+  "進行軸 A→B を地図で指定 → 設定": {
+    "en": "Set progress axis A→B on map → Apply",
+    "es": "Define eje A→B en mapa → Aplicar",
+    "pt_BR": "Defina eixo A→B no mapa → Aplicar",
+    "ru": "Задайте ось A→B на карте → Применить",
+    "zh_CN": "在地图指定进度轴 A→B → 应用"
+  },
+  "進行軸 A→B を領域内の地図で指定 → 設定": {
+    "en": "Set progress axis A→B inside region → Apply",
+    "es": "Define eje A→B en la región → Aplicar",
+    "pt_BR": "Defina eixo A→B na região → Aplicar",
+    "ru": "Задайте ось A→B в области → Применить",
+    "zh_CN": "在区域内指定进度轴 A→B → 应用"
+  },
+  "進行軸の両端を領域内で指定": {
+    "en": "Place both axis ends inside region",
+    "es": "Sitúa ambos extremos del eje dentro de la región",
+    "pt_BR": "Posicione os dois extremos do eixo na região",
+    "ru": "Поместите оба конца оси в область",
+    "zh_CN": "在区域内指定轴两端"
+  },
+  "進行軸は0.5m以上": {
+    "en": "Travel axis must be ≥0.5m",
+    "es": "Eje de movimiento ≥0,5 m",
+    "pt_BR": "Eixo de movimento ≥0,5 m",
+    "ru": "Ось движения не менее 0,5 м",
+    "zh_CN": "行进轴须≥0.5m"
+  },
+  "進行軸を指定。設定を押してください": {
+    "en": "Axis set. Press Apply.",
+    "es": "Eje definido. Pulsa Aplicar.",
+    "pt_BR": "Eixo definido. Pressione Aplicar.",
+    "ru": "Ось задана. Нажмите «Применить».",
+    "zh_CN": "进度轴已指定，点击应用。"
+  },
+  "遠景": {
+    "en": "Far",
+    "es": "Lejos",
+    "pt_BR": "Longe",
+    "ru": "Далеко",
+    "zh_CN": "远景"
+  },
+  "適用": {
+    "en": "Apply",
+    "es": "Aplicar",
+    "pt_BR": "Aplicar",
+    "ru": "Применить",
+    "zh_CN": "应用"
+  },
+  "選択": {
+    "en": "Select",
+    "es": "Seleccionar",
+    "pt_BR": "Selecionar",
+    "ru": "Выбрать",
+    "zh_CN": "选择"
+  },
+  "選択が変わりました": {
+    "en": "Selection changed",
+    "es": "Selección cambiada",
+    "pt_BR": "Seleção alterada",
+    "ru": "Выбор изменён",
+    "zh_CN": "选择已改变"
+  },
+  "選択したカメラ・注視点・仮人物の現在のJSONをコピー": {
+    "en": "Copy current camera, focus and stand-ins as JSON",
+    "es": "Copiar cámara, foco y personajes de prueba en JSON",
+    "pt_BR": "Copiar câmera, foco e personagens de teste em JSON",
+    "ru": "Копировать камеру, фокус и тестовых персонажей в JSON",
+    "zh_CN": "复制当前摄像机、注视点和替身 JSON"
+  },
+  "選択した画角が順に並びます": {
+    "en": "Selected shots appear in order",
+    "es": "Los cortes aparecen en orden",
+    "pt_BR": "Os cortes aparecem em ordem",
+    "ru": "Выбранные кадры идут по порядку",
+    "zh_CN": "所选镜头按顺序排列"
+  },
+  "選択した領域が切り替えるカット": {
+    "en": "Shot activated by selected region",
+    "es": "Plano activado por la región",
+    "pt_BR": "Plano ativado pela região",
+    "ru": "План выбранной области",
+    "zh_CN": "所选区域触发的镜头"
+  },
+  "選択した領域へ": {
+    "en": "To selected region",
+    "es": "A región seleccionada",
+    "pt_BR": "Para região selecionada",
+    "ru": "К выбранной области",
+    "zh_CN": "到所选区域"
+  },
+  "選択カットを前へ": {
+    "en": "Move selected cut up",
+    "es": "Subir corte seleccionado",
+    "pt_BR": "Subir corte selecionado",
+    "ru": "Переместить кадр вверх",
+    "zh_CN": "上移所选镜头"
+  },
+  "選択カットを後へ": {
+    "en": "Move selected cut down",
+    "es": "Bajar corte seleccionado",
+    "pt_BR": "Descer corte selecionado",
+    "ru": "Переместить кадр вниз",
+    "zh_CN": "下移所选镜头"
+  },
+  "選択中の仮人物1体（追従中は試験人物）を実ゲームの主人公で再現。場面データは変更しません。": {
+    "en": "Show the selected stand-in (test character while following) as the game protagonist. Scene data is unchanged.",
+    "es": "Muestra el personaje de prueba seleccionado como protagonista. No cambia la escena.",
+    "pt_BR": "Exibe o personagem de teste selecionado como protagonista do jogo. Não altera a cena.",
+    "ru": "Показывает выбранного тестового персонажа как героя игры. Данные сцены не меняются.",
+    "zh_CN": "用游戏主角显示选中的替身（跟随时为测试角色）。不修改场景数据。"
+  },
+  "選択領域の内側を指定": {
+    "en": "Point inside selected region",
+    "es": "Marca dentro de la región",
+    "pt_BR": "Aponte dentro da região",
+    "ru": "Укажите внутри выбранной области",
+    "zh_CN": "指定所选区域内部"
+  },
+  "部分": {
+    "en": "Partial",
+    "es": "Parcial",
+    "pt_BR": "Parcial",
+    "ru": "Частичный",
+    "zh_CN": "局部"
+  },
+  "部分カット（体の切れ方が定型外）": {
+    "en": "Partial shot (nonstandard crop)",
+    "es": "Plano parcial (recorte no estándar)",
+    "pt_BR": "Plano parcial (corte não padrão)",
+    "ru": "Частичный план (нестандартная обрезка)",
+    "zh_CN": "局部镜头（非标准裁切）"
+  },
+  "部分・": {
+    "en": "Partial · ",
+    "es": "Parcial · ",
+    "pt_BR": "Parcial · ",
+    "ru": "Частичный · ",
+    "zh_CN": "局部·"
+  },
+  "配置・構図は色影の設計値": {
+    "en": "Placement and composition use placeholder values",
+    "es": "Posición y composición usan valores del marcador",
+    "pt_BR": "Posição e composição usam valores do marcador",
+    "ru": "Положение и композиция берутся по макетам",
+    "zh_CN": "位置与构图采用替身设计值"
+  },
+  "配置・移動を有効にして地図をクリックまたはドラッグ": {
+    "en": "Enable placement/movement, then click or drag on map",
+    "es": "Activa colocación/movimiento y haz clic o arrastra",
+    "pt_BR": "Ative colocação/movimento e clique ou arraste no mapa",
+    "ru": "Включите размещение/движение и щёлкните или перетащите",
+    "zh_CN": "启用放置／移动后点击或拖动地图"
+  },
+  "録画 %.1f秒：保存先を指定してください": {
+    "en": "Recording %.1f s: choose a save location",
+    "es": "Grabación %.1f s: elige dónde guardar",
+    "pt_BR": "Gravação %.1f s: escolha o local para salvar",
+    "ru": "Запись %.1f с: выберите место сохранения",
+    "zh_CN": "录制 %.1f秒：请选择保存位置"
+  },
+  "録画は保持しています。「保存」または「破棄」を選択": {
+    "en": "Recording retained. Choose Save or Discard.",
+    "es": "Grabación conservada. Elige Guardar o Descartar.",
+    "pt_BR": "Gravação mantida. Escolha Salvar ou Descartar.",
+    "ru": "Запись сохранена. Выберите «Сохранить» или «Удалить».",
+    "zh_CN": "录制内容已保留。请选择保存或丢弃。"
+  },
+  "録画を停止して保存または破棄してから終了してください": {
+    "en": "Stop recording and save or discard before exiting",
+    "es": "Detén la grabación y guarda o descarta antes de salir",
+    "pt_BR": "Pare a gravação e salve ou descarte antes de sair",
+    "ru": "Перед выходом остановите запись и сохраните или отмените",
+    "zh_CN": "退出前停止录制并保存或丢弃"
+  },
+  "録画を破棄しました": {
+    "en": "Recording discarded",
+    "es": "Grabación descartada",
+    "pt_BR": "Gravação descartada",
+    "ru": "Запись удалена",
+    "zh_CN": "录制已丢弃"
+  },
+  "録画スレッドを開始できません": {
+    "en": "Cannot start recording thread",
+    "es": "No se puede iniciar el hilo de grabación",
+    "pt_BR": "Não é possível iniciar a thread de gravação",
+    "ru": "Не удалось запустить поток записи",
+    "zh_CN": "无法启动录制线程"
+  },
+  "録画フレームを保存中…": {
+    "en": "Saving recorded frames…",
+    "es": "Guardando fotogramas grabados…",
+    "pt_BR": "Salvando quadros gravados…",
+    "ru": "Сохранение записанных кадров…",
+    "zh_CN": "正在保存录制帧…"
+  },
+  "録画・動画保存中": {
+    "en": "Recording/saving video",
+    "es": "Grabando/guardando vídeo",
+    "pt_BR": "Gravando/salvando vídeo",
+    "ru": "Запись/сохранение видео",
+    "zh_CN": "正在录制／保存视频"
+  },
+  "録画中：プレビューのみ・20fps・最大60秒": {
+    "en": "Recording: preview only · 20 fps · max 60 s",
+    "es": "Grabando: solo vista previa · 20 fps · máx. 60 s",
+    "pt_BR": "Gravando: apenas prévia · 20 fps · até 60 s",
+    "ru": "Запись: только предпросмотр · 20 кадр/с · до 60 с",
+    "zh_CN": "正在录制：仅预览 · 20fps · 最长60秒"
+  },
+  "録画用一時フォルダを作成できません": {
+    "en": "Cannot create temporary recording folder",
+    "es": "No se puede crear la carpeta temporal de grabación",
+    "pt_BR": "Não é possível criar a pasta temporária de gravação",
+    "ru": "Не удалось создать временную папку записи",
+    "zh_CN": "无法创建临时录制文件夹"
+  },
+  "録画開始": {
+    "en": "Record",
+    "es": "Grabar",
+    "pt_BR": "Gravar",
+    "ru": "Запись",
+    "zh_CN": "录制"
+  },
+  "閉じる": {
+    "en": "Close",
+    "es": "Cerrar",
+    "pt_BR": "Fechar",
+    "ru": "Замкнуть",
+    "zh_CN": "闭合"
+  },
+  "静止カットの出力中": {
+    "en": "Exporting static shots",
+    "es": "Exportando cortes estáticos",
+    "pt_BR": "Exportando cortes estáticos",
+    "ru": "Экспорт статичных кадров",
+    "zh_CN": "正在导出静态镜头"
+  },
+  "静止カットの演出用出力、ゲーム内カメラの出力、動画保存の違い": {
+    "en": "Static shot export, gameplay cameras, and video saving",
+    "es": "Diferencias: corte estático, cámara del juego y vídeo",
+    "pt_BR": "Diferenças: corte estático, câmera de jogo e vídeo",
+    "ru": "Различия: статичный кадр, игровая камера и видео",
+    "zh_CN": "静态镜头导出、游戏摄像机与视频保存的区别"
+  },
+  "静止カットの編集タブで操作してください": {
+    "en": "Use the static shot editing tab",
+    "es": "Usa la pestaña de cortes estáticos",
+    "pt_BR": "Use a aba de cortes estáticos",
+    "ru": "Используйте вкладку статичных кадров",
+    "zh_CN": "请在静态镜头编辑标签中操作"
+  },
+  "静止カットを先に採用 → カットを選択 →「矩形」で地図をドラッグ →「内側」": {
+    "en": "Use a static shot → select cut → drag rectangle → Inside",
+    "es": "Usa corte estático → selecciona → arrastra rectángulo → Dentro",
+    "pt_BR": "Use corte estático → selecione → arraste retângulo → Dentro",
+    "ru": "Статичный кадр → выбрать → нарисовать прямоугольник → Внутри",
+    "zh_CN": "先采用静态镜头 → 选择镜头 → 拖动矩形 → 内部"
+  },
+  "静止カット出力: ": {
+    "en": "Static shot export: ",
+    "es": "Exportar corte estático: ",
+    "pt_BR": "Exportar corte estático: ",
+    "ru": "Экспорт статичных кадров: ",
+    "zh_CN": "静态镜头导出："
+  },
+  "静止カット出力: カット未登録": {
+    "en": "Static shot export: no cuts registered",
+    "es": "Exportación de cortes estáticos: sin cortes registrados",
+    "pt_BR": "Exportação de cortes estáticos: nenhum corte registrado",
+    "ru": "Экспорт статичных кадров: нет зарегистрированных кадров",
+    "zh_CN": "静态镜头导出：未登记镜头"
+  },
+  "静止カット（演出用JSON）": {
+    "en": "Static shot (cinematic JSON)",
+    "es": "Corte estático (JSON de escena)",
+    "pt_BR": "Corte estático (JSON de cena)",
+    "ru": "Статичный кадр (JSON сцены)",
+    "zh_CN": "静态镜头（演出 JSON）"
+  },
+  "静止・矩形・内側／固定・追従": {
+    "en": "Static · rectangle · inside / fixed · follow",
+    "es": "Estático · rectángulo · dentro / fijo · seguir",
+    "pt_BR": "Estático · retângulo · dentro / fixo · seguir",
+    "ru": "Статично · прямоуг. · внутри / фикс. · слежение",
+    "zh_CN": "静止·矩形·内部／固定·跟随"
+  },
+  "領域": {
+    "en": "Regions",
+    "es": "Regiones",
+    "pt_BR": "Regiões",
+    "ru": "Зоны",
+    "zh_CN": "区域"
+  },
+  "領域 %s 作成 → 固定／追従で画角を設定": {
+    "en": "Region %s created → set shot via fixed/follow",
+    "es": "Región %s creada → define plano fijo/seguir",
+    "pt_BR": "Região %s criada → defina plano fixo/seguir",
+    "ru": "Область %s создана → задайте фикс./слежение",
+    "zh_CN": "区域 %s 已创建 → 设置固定／跟随镜头"
+  },
+  "領域IDが不正・重複": {
+    "en": "Invalid or duplicate region ID",
+    "es": "ID de región no válido o duplicado",
+    "pt_BR": "ID de região inválido ou duplicado",
+    "ru": "Недопустимый или повторный ID области",
+    "zh_CN": "区域ID无效或重复"
+  },
+  "領域から出た時だけ": {
+    "en": "Only when leaving region",
+    "es": "Solo al salir",
+    "pt_BR": "Somente ao sair",
+    "ru": "Только при выходе",
+    "zh_CN": "仅退出区域时"
+  },
+  "領域に入った時だけ": {
+    "en": "Only when entering region",
+    "es": "Solo al entrar",
+    "pt_BR": "Somente ao entrar",
+    "ru": "Только при входе",
+    "zh_CN": "仅进入区域时"
+  },
+  "領域は1〜256件": {
+    "en": "Use 1–256 regions",
+    "es": "Usa entre 1 y 256 regiones",
+    "pt_BR": "Use 1–256 regiões",
+    "ru": "От 1 до 256 областей",
+    "zh_CN": "区域数量须为1–256"
+  },
+  "領域を選択": {
+    "en": "Select region",
+    "es": "Seleccionar región",
+    "pt_BR": "Selecionar região",
+    "ru": "Выбрать область",
+    "zh_CN": "选择区域"
+  },
+  "領域を選択 → 固定／追従（基準点を地図で指定）→ 設定 → 試す": {
+    "en": "Select region → Fixed/Follow (set reference on map) → Apply → Test",
+    "es": "Selecciona región → Fija/Seguir (referencia en mapa) → Aplicar → Probar",
+    "pt_BR": "Selecione região → Fixa/Seguir (referência no mapa) → Aplicar → Testar",
+    "ru": "Зона → Фиксация/Слежение (опора на карте) → Применить → Тест",
+    "zh_CN": "选择区域 → 固定／跟随（地图设基准点）→ 应用 → 试用"
+  },
+  "領域を選択、または矩形で追加": {
+    "en": "Select a region or add a rectangle",
+    "es": "Selecciona una región o añade un rectángulo",
+    "pt_BR": "Selecione uma região ou adicione um retângulo",
+    "ru": "Выберите зону или добавьте прямоугольник",
+    "zh_CN": "选择区域或添加矩形"
+  },
+  "領域を選択して追従設定": {
+    "en": "Select region to configure tracking",
+    "es": "Selecciona región para seguimiento",
+    "pt_BR": "Selecione região para seguimento",
+    "ru": "Выберите область для слежения",
+    "zh_CN": "选择区域以设置跟随"
+  },
+  "領域保存": {
+    "en": "Save regions",
+    "es": "Guardar regiones",
+    "pt_BR": "Salvar regiões",
+    "ru": "Сохранить области",
+    "zh_CN": "保存区域"
+  },
+  "領域内": {
+    "en": "Inside region",
+    "es": "Dentro de región",
+    "pt_BR": "Dentro da região",
+    "ru": "Внутри области",
+    "zh_CN": "区域内"
+  },
+  "領域内で追従の基準位置を指定": {
+    "en": "Set tracking anchor inside region",
+    "es": "Define ancla de seguimiento en región",
+    "pt_BR": "Defina âncora de seguimento na região",
+    "ru": "Укажите опору слежения в области",
+    "zh_CN": "在区域内指定跟随基准位置"
+  },
+  "領域内で進行軸の始点と終点を指定": {
+    "en": "Set progress axis start and end inside region",
+    "es": "Define inicio y fin del eje en región",
+    "pt_BR": "Defina início e fim do eixo na região",
+    "ru": "Укажите начало и конец оси в области",
+    "zh_CN": "在区域内指定进度轴起点与终点"
+  },
+  "領域内にいる間": {
+    "en": "While inside region",
+    "es": "Mientras esté dentro",
+    "pt_BR": "Enquanto dentro da região",
+    "ru": "Пока внутри области",
+    "zh_CN": "在区域内期间"
+  },
+  "領域内をクリック": {
+    "en": "Click inside region",
+    "es": "Pulsa dentro de la región",
+    "pt_BR": "Clique dentro da região",
+    "ru": "Нажмите внутри области",
+    "zh_CN": "点击区域内部"
+  },
+  "領域内条件の領域を選択": {
+    "en": "Select region with Inside condition",
+    "es": "Selecciona región con condición Dentro",
+    "pt_BR": "Selecione região com condição Dentro",
+    "ru": "Выберите область с условием «Внутри»",
+    "zh_CN": "选择条件为内部的区域"
+  },
+  "領域変更後に追従設定を更新": {
+    "en": "Update tracking after region changes",
+    "es": "Actualiza seguimiento al cambiar región",
+    "pt_BR": "Atualize seguimento após mudar região",
+    "ru": "Обновите слежение после изменения области",
+    "zh_CN": "区域变化后更新跟随设置"
+  },
+  "領域形式が不正": {
+    "en": "Invalid region format",
+    "es": "Formato de región no válido",
+    "pt_BR": "Formato de região inválido",
+    "ru": "Недопустимый формат области",
+    "zh_CN": "区域格式无效"
+  },
+  "領域形式・実マップ版が不一致": {
+    "en": "Region format or map revision mismatch",
+    "es": "Formato de región o versión del mapa no coincide",
+    "pt_BR": "Formato de região ou versão do mapa divergente",
+    "ru": "Формат области или версия карты не совпадает",
+    "zh_CN": "区域格式或实际地图版本不一致"
+  },
+  "領域数上限": {
+    "en": "Region count limit",
+    "es": "Límite de regiones",
+    "pt_BR": "Limite de regiões",
+    "ru": "Лимит областей",
+    "zh_CN": "区域数量上限"
+  },
+  "領域条件を変更": {
+    "en": "Change region condition",
+    "es": "Cambiar condición de región",
+    "pt_BR": "Alterar condição da região",
+    "ru": "Изменить условие области",
+    "zh_CN": "更改区域条件"
+  },
+  "領域案JSON保存": {
+    "en": "Save region draft JSON",
+    "es": "Guardar JSON de regiones",
+    "pt_BR": "Salvar JSON de regiões",
+    "ru": "Сохранить JSON областей",
+    "zh_CN": "保存区域草案 JSON"
+  },
+  "領域案未設定": {
+    "en": "No regions configured",
+    "es": "Sin regiones configuradas",
+    "pt_BR": "Sem regiões configuradas",
+    "ru": "Зоны не настроены",
+    "zh_CN": "未设置区域"
+  },
+  "領域案検査失敗": {
+    "en": "Region draft validation failed",
+    "es": "Error de validación de regiones",
+    "pt_BR": "Falha na validação de regiões",
+    "ru": "Ошибка проверки черновика областей",
+    "zh_CN": "区域草案验证失败"
+  },
+  "領域検査点が上限を超過": {
+    "en": "Region sample limit exceeded",
+    "es": "Límite de muestras de región superado",
+    "pt_BR": "Limite de amostras da região excedido",
+    "ru": "Превышен лимит точек проверки области",
+    "zh_CN": "区域检查点超出上限"
+  },
+  "領域行が不正": {
+    "en": "Invalid region entry",
+    "es": "Entrada de región no válida",
+    "pt_BR": "Entrada de região inválida",
+    "ru": "Недопустимая запись области",
+    "zh_CN": "区域条目无效"
+  },
+  "領域読込": {
+    "en": "Load regions",
+    "es": "Cargar regiones",
+    "pt_BR": "Carregar regiões",
+    "ru": "Загрузить области",
+    "zh_CN": "加载区域"
+  },
+  "領域選択（地図の領域クリックでも選択）": {
+    "en": "Select region (or click map region)",
+    "es": "Seleccionar región (o pulsar en mapa)",
+    "pt_BR": "Selecionar região (ou clicar no mapa)",
+    "ru": "Выберите область (или нажмите на карте)",
+    "zh_CN": "选择区域（也可点击地图区域）"
+  },
+  "領域面積が小さすぎる": {
+    "en": "Region area too small",
+    "es": "Área de región demasiado pequeña",
+    "pt_BR": "Área da região muito pequena",
+    "ru": "Область слишком мала",
+    "zh_CN": "区域面积过小"
+  },
+  "高": {
+    "en": "High",
+    "es": "Alto",
+    "pt_BR": "Alto",
+    "ru": "Высоко",
+    "zh_CN": "高"
+  },
+  "高さ": {
+    "en": "Height",
+    "es": "Altura",
+    "pt_BR": "Altura",
+    "ru": "Высота",
+    "zh_CN": "高度"
+  },
+  "高さ方式: ": {
+    "en": "Height mode: ",
+    "es": "Modo de altura: ",
+    "pt_BR": "Modo de altura: ",
+    "ru": "Режим высоты: ",
+    "zh_CN": "高度模式："
+  },
+  "高さ方式が不正です": {
+    "en": "Invalid height mode",
+    "es": "Modo de altura no válido",
+    "pt_BR": "Modo de altura inválido",
+    "ru": "Неверный режим высоты",
+    "zh_CN": "高度模式无效"
+  },
+  "高さ方式と準備データが一致しません": {
+    "en": "Height mode does not match prepared data",
+    "es": "Modo de altura no coincide con los datos preparados",
+    "pt_BR": "Modo de altura não corresponde aos dados preparados",
+    "ru": "Режим высоты не соответствует подготовленным данным",
+    "zh_CN": "高度模式与准备数据不匹配"
+  },
+  "高さ方式には有効な経路・画角キーが必要です": {
+    "en": "Height mode requires a valid path and camera keys",
+    "es": "El modo de altura requiere trayectoria y claves válidas",
+    "pt_BR": "O modo de altura requer trajetória e chaves válidas",
+    "ru": "Режим высоты требует допустимой траектории и ключей камеры",
+    "zh_CN": "高度模式需要有效路径和镜头关键帧"
+  },
+  "高さ方式には画角キーが必要です": {
+    "en": "Height mode requires camera keys",
+    "es": "El modo de altura requiere claves de cámara",
+    "pt_BR": "O modo de altura requer chaves de câmera",
+    "ru": "Режим высоты требует ключей камеры",
+    "zh_CN": "高度模式需要镜头关键帧"
+  },
+  "高さ方式不採用: ": {
+    "en": "Height mode rejected: ",
+    "es": "Modo de altura rechazado: ",
+    "pt_BR": "Modo de altura rejeitado: ",
+    "ru": "Режим высоты отклонён: ",
+    "zh_CN": "高度模式未采用："
+  },
+  "高さ方式不採用: 指定が不正です": {
+    "en": "Height mode rejected: invalid setting",
+    "es": "Modo de altura rechazado: ajuste no válido",
+    "pt_BR": "Modo de altura rejeitado: configuração inválida",
+    "ru": "Режим высоты отклонён: неверная настройка",
+    "zh_CN": "高度模式未采用：设置无效"
+  },
+  "高さ：固定解除で変更": {
+    "en": "Unlock to change height",
+    "es": "Desbloquear altura",
+    "pt_BR": "Destrave p/ altura",
+    "ru": "Снять фикс. для высоты",
+    "zh_CN": "高度：解锁后编辑"
+  },
+  "高さ：変更可": {
+    "en": "Height: editable",
+    "es": "Altura: editable",
+    "pt_BR": "Altura: editável",
+    "ru": "Высота: можно менять",
+    "zh_CN": "高度：可编辑"
+  },
+  "高位置": {
+    "en": "High",
+    "es": "Alto",
+    "pt_BR": "Alto",
+    "ru": "Высоко",
+    "zh_CN": "高位"
+  },
+  "黄金分割": {
+    "en": "Golden ratio",
+    "es": "Proporción áurea",
+    "pt_BR": "Proporção áurea",
+    "ru": "Золотое сечение",
+    "zh_CN": "黄金分割"
+  },
+  "黄金比・上": {
+    "en": "Golden: top",
+    "es": "Áurea: arriba",
+    "pt_BR": "Áurea: cima",
+    "ru": "Золотое: сверху",
+    "zh_CN": "黄金比·上"
+  },
+  "黄金比・下": {
+    "en": "Golden: bottom",
+    "es": "Áurea: abajo",
+    "pt_BR": "Áurea: baixo",
+    "ru": "Золотое: снизу",
+    "zh_CN": "黄金比·下"
+  },
+  "黄金比・右": {
+    "en": "Golden: right",
+    "es": "Áurea: derecha",
+    "pt_BR": "Áurea: direita",
+    "ru": "Золотое: справа",
+    "zh_CN": "黄金比·右"
+  },
+  "黄金比・右上": {
+    "en": "Golden: top right",
+    "es": "Áurea: sup. der.",
+    "pt_BR": "Áurea: sup. dir.",
+    "ru": "Золотое: сверху справа",
+    "zh_CN": "黄金比·右上"
+  },
+  "黄金比・右下": {
+    "en": "Golden: bottom right",
+    "es": "Áurea: inf. der.",
+    "pt_BR": "Áurea: inf. dir.",
+    "ru": "Золотое: снизу справа",
+    "zh_CN": "黄金比·右下"
+  },
+  "黄金比・左": {
+    "en": "Golden: left",
+    "es": "Áurea: izquierda",
+    "pt_BR": "Áurea: esquerda",
+    "ru": "Золотое: слева",
+    "zh_CN": "黄金比·左"
+  },
+  "黄金比・左上": {
+    "en": "Golden: top left",
+    "es": "Áurea: sup. izq.",
+    "pt_BR": "Áurea: sup. esq.",
+    "ru": "Золотое: сверху слева",
+    "zh_CN": "黄金比·左上"
+  },
+  "黄金比・左下": {
+    "en": "Golden: bottom left",
+    "es": "Áurea: inf. izq.",
+    "pt_BR": "Áurea: inf. esq.",
+    "ru": "Золотое: снизу слева",
+    "zh_CN": "黄金比·左下"
+  },
+  "（headless未コピー）": {
+    "en": " (not copied in headless mode)",
+    "es": " (no copiado sin interfaz)",
+    "pt_BR": " (não copiado sem interface)",
+    "ru": " (не скопировано без интерфейса)",
+    "zh_CN": "（无界面模式未复制）"
+  },
+  "（クリックで構図一覧）": {
+    "en": " (click for presets)",
+    "es": " (clic para opciones)",
+    "pt_BR": " (clique para opções)",
+    "ru": " (нажмите для вариантов)",
+    "zh_CN": "（点击查看构图）"
+  },
+  "（仮人物の投影推定・遮蔽未判定）": {
+    "en": " (proxy projection; occlusion unchecked)",
+    "es": " (proyección provisional; oclusión no verificada)",
+    "pt_BR": " (projeção proxy; oclusão não verificada)",
+    "ru": " (проекция макета; перекрытие не проверено)",
+    "zh_CN": "（代理人物投影估计，未判定遮挡）"
+  },
+  "（仮人物・可視点サンプル推定）": {
+    "en": " (proxy actors, sampled visibility)",
+    "es": " (actores provisionales, visibilidad estimada)",
+    "pt_BR": " (personagens proxy, visibilidade estimada)",
+    "ru": " (макеты, оценка видимости)",
+    "zh_CN": "（代理人物，采样可见性估计）"
+  },
+  "（動線下書きは未保存）": {
+    "en": " (Path draft not saved)",
+    "es": " (Borrador sin guardar)",
+    "pt_BR": " (Rascunho não salvo)",
+    "ru": " (Черновик пути не сохранён)",
+    "zh_CN": "（路径草稿未保存）"
+  },
+  "（対象人物の可視点を確認できない）": {
+    "en": " (subject visibility unconfirmed)",
+    "es": " (visibilidad no confirmada)",
+    "pt_BR": " (visibilidade não confirmada)",
+    "ru": " (видимость персонажа не подтверждена)",
+    "zh_CN": "（未确认目标人物可见性）"
+  },
+  "（頭部の左右が切れているため推定なし）": {
+    "en": " (head cropped at sides; no estimate)",
+    "es": " (cabeza recortada a los lados; sin estimación)",
+    "pt_BR": " (lados da cabeça cortados; sem estimativa)",
+    "ru": " (голова обрезана по бокам; без оценки)",
+    "zh_CN": "（头部左右裁切，无法估计）"
+  },
+  "＋ 画角を登録": {
+    "en": "＋ Register shot",
+    "es": "＋ Registrar plano",
+    "pt_BR": "＋ Registrar plano",
+    "ru": "＋ Записать план",
+    "zh_CN": "＋ 登记镜头"
+  },
+  "＋ 画角登録して領域へ": {
+    "en": "＋ Register & regions",
+    "es": "＋ Registrar e ir a zona",
+    "pt_BR": "＋ Registrar e ir à região",
+    "ru": "＋ К зонам",
+    "zh_CN": "＋ 登记镜头并转到区域"
+  },
+  "＋ 選択画角を採用": {
+    "en": "＋ Add shot",
+    "es": "＋ Añadir plano",
+    "pt_BR": "＋ Adotar plano",
+    "ru": "＋ Добавить кадр",
+    "zh_CN": "＋ 采用所选镜头"
+  },
+  "：境界余裕で矩形の入域が消えます": {
+    "en": ": margin removes the rectangle entry area",
+    "es": ": el margen elimina la zona de entrada",
+    "pt_BR": ": margem elimina a área de entrada do retângulo",
+    "ru": ": отступ устраняет зону входа прямоугольника",
+    "zh_CN": "：边界余量导致矩形进入区消失"
+  }
+}
